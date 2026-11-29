@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-11-29T17:00:23.1376012Z",
+    "updated":  "2026-11-29T17:01:16.5590022Z",
     "channels":  {
                      "1":  {
                                "number":  1,
@@ -227,7 +227,7 @@
                                                 {
                                                     "title":  "ROBOCOP 2",
                                                     "start":  "2026-11-29T20:51:19.0000000Z",
-                                                    "stop":  "2026-11-29T22:48:28.0000000Z",
+                                                    "stop":  "2026-11-29T22:48:08.0000000Z",
                                                     "itemId":  "ed168cd8ea7f8fe92d65fc7fcafe4ce2",
                                                     "poster":  "http://127.0.0.1:8096/Items/ed168cd8ea7f8fe92d65fc7fcafe4ce2/Images/Primary",
                                                     "description":  "After a successful deployment of the RoboCop Law Enforcement unit, OCP sees its goal of urban pacification come closer and closer, but as this develops, a new narcotic known as \"Nuke\" invades the streets led by God-delirious leader Cane. As this menace grows, it may prove to be too much for Murphy to handle. OCP tries to replicate the success of the first unit, but ends up with failed prototypes with suicidal issues... until Dr. Faxx, a scientist straying away from OCP\u0027s path, uses Cane as the new subject for the RoboCop 2 project, a living God.",
@@ -236,7 +236,7 @@
                                                 {
                                                     "title":  "ROBOCOP 3",
                                                     "start":  "2026-11-29T22:48:08.0000000Z",
-                                                    "stop":  "2026-11-30T00:32:59.0000000Z",
+                                                    "stop":  "2026-11-30T00:33:19.0000000Z",
                                                     "itemId":  "f702ea47ed0b775642c709d33df0fbb7",
                                                     "poster":  "http://127.0.0.1:8096/Items/f702ea47ed0b775642c709d33df0fbb7/Images/Primary",
                                                     "description":  "The mega corporation Omni Consumer Products is still bent on creating their pet project, Delta City, to replace the rotting city of Detroit. Unfortunately, the inhabitants of the area have no intention of abandoning their homes simply for desires of the company. To this end, OCP have decided to force them to leave by employing a ruthless mercenary army to attack and harass them. An underground resistance begins and in this fight, RoboCop must decide where his loyalties lie.",
@@ -272,7 +272,7 @@
                                                 {
                                                     "title":  "Fast N Furious",
                                                     "start":  "2026-11-30T05:34:38.0000000Z",
-                                                    "stop":  "2026-11-30T07:21:54.0000000Z",
+                                                    "stop":  "2026-11-30T07:21:44.0000000Z",
                                                     "itemId":  null,
                                                     "poster":  null,
                                                     "description":  null,
@@ -281,7 +281,7 @@
                                                 {
                                                     "title":  "Brightburn",
                                                     "start":  "2026-11-30T07:21:44.0000000Z",
-                                                    "stop":  "2026-11-30T08:52:14.0000000Z",
+                                                    "stop":  "2026-11-30T08:52:24.0000000Z",
                                                     "itemId":  "a562e465a7ff31b0113aee613a779bf2",
                                                     "poster":  "http://127.0.0.1:8096/Items/a562e465a7ff31b0113aee613a779bf2/Images/Primary",
                                                     "description":  "What if a child from another world crash-landed on Earth, but instead of becoming a hero to mankind, he proved to be something far more sinister?",
@@ -581,18 +581,18 @@
                                "number":  7,
                                "name":  "FIRMELAB MIXTAPE",
                                "nowPlaying":  {
-                                                  "title":  "XocoBruja",
-                                                  "start":  "2026-11-29T16:40:53.0000000Z",
-                                                  "stop":  "2026-11-29T17:20:28.0000000Z",
-                                                  "itemId":  "6e690f4cd06924a9d194727a9eedc39e",
-                                                  "poster":  "http://127.0.0.1:8096/Items/6e690f4cd06924a9d194727a9eedc39e/Images/Primary",
+                                                  "title":  "Duende",
+                                                  "start":  "2026-11-29T16:59:58.0000000Z",
+                                                  "stop":  "2026-11-29T17:10:11.0000000Z",
+                                                  "itemId":  "80d6feb8f0c835e935a80db3275c5412",
+                                                  "poster":  "http://127.0.0.1:8096/Items/80d6feb8f0c835e935a80db3275c5412/Images/Primary",
                                                   "description":  null,
-                                                  "year":  2026
+                                                  "year":  null
                                               },
                                "upNext":  {
                                               "title":  "JamminG",
                                               "start":  "2026-11-29T17:01:39.0000000Z",
-                                              "stop":  "2026-11-29T17:21:40.0000000Z",
+                                              "stop":  "2026-11-29T17:05:36.0000000Z",
                                               "itemId":  "b2cecf0dccc5ae5acdccd615e14dc5a3",
                                               "poster":  "http://127.0.0.1:8096/Items/b2cecf0dccc5ae5acdccd615e14dc5a3/Images/Primary",
                                               "description":  null,
@@ -602,7 +602,7 @@
                                                 {
                                                     "title":  "JamminG",
                                                     "start":  "2026-11-29T17:01:39.0000000Z",
-                                                    "stop":  "2026-11-29T17:21:40.0000000Z",
+                                                    "stop":  "2026-11-29T17:05:36.0000000Z",
                                                     "itemId":  "b2cecf0dccc5ae5acdccd615e14dc5a3",
                                                     "poster":  "http://127.0.0.1:8096/Items/b2cecf0dccc5ae5acdccd615e14dc5a3/Images/Primary",
                                                     "description":  null,
@@ -611,7 +611,7 @@
                                                 {
                                                     "title":  "Never 3Nding",
                                                     "start":  "2026-11-29T17:05:36.0000000Z",
-                                                    "stop":  "2026-11-29T17:23:59.0000000Z",
+                                                    "stop":  "2026-11-29T17:07:48.0000000Z",
                                                     "itemId":  "b0bd5e4d3bc1b6e8bf514feea3ca14b6",
                                                     "poster":  "http://127.0.0.1:8096/Items/b0bd5e4d3bc1b6e8bf514feea3ca14b6/Images/Primary",
                                                     "description":  null,
@@ -620,7 +620,7 @@
                                                 {
                                                     "title":  "Ninja Now",
                                                     "start":  "2026-11-29T17:07:48.0000000Z",
-                                                    "stop":  "2026-11-29T17:39:59.0000000Z",
+                                                    "stop":  "2026-11-29T17:08:31.0000000Z",
                                                     "itemId":  "f25fab92641c380c3ad5f0e4bd8f564f",
                                                     "poster":  "http://127.0.0.1:8096/Items/f25fab92641c380c3ad5f0e4bd8f564f/Images/Primary",
                                                     "description":  null,
@@ -629,7 +629,7 @@
                                                 {
                                                     "title":  "SSBI4649",
                                                     "start":  "2026-11-29T17:08:31.0000000Z",
-                                                    "stop":  "2026-11-29T17:33:01.0000000Z",
+                                                    "stop":  "2026-11-29T17:28:00.0000000Z",
                                                     "itemId":  null,
                                                     "poster":  null,
                                                     "description":  null,
@@ -647,7 +647,7 @@
                                                 {
                                                     "title":  "0Ld Sc00L",
                                                     "start":  "2026-11-29T17:10:47.0000000Z",
-                                                    "stop":  "2026-11-29T17:35:01.0000000Z",
+                                                    "stop":  "2026-11-29T17:20:09.0000000Z",
                                                     "itemId":  "1cfb20978adb7b78ed63d2c4e73b3499",
                                                     "poster":  "http://127.0.0.1:8096/Items/1cfb20978adb7b78ed63d2c4e73b3499/Images/Primary",
                                                     "description":  null,
@@ -656,7 +656,7 @@
                                                 {
                                                     "title":  "After H0uRs",
                                                     "start":  "2026-11-29T17:11:36.0000000Z",
-                                                    "stop":  "2026-11-29T17:53:03.0000000Z",
+                                                    "stop":  "2026-11-29T17:20:58.0000000Z",
                                                     "itemId":  "150bbae732cd647eeed3060cd67b032f",
                                                     "poster":  "http://127.0.0.1:8096/Items/150bbae732cd647eeed3060cd67b032f/Images/Primary",
                                                     "description":  null,
@@ -665,7 +665,7 @@
                                                 {
                                                     "title":  "Ass Kicker Bruce",
                                                     "start":  "2026-11-29T17:12:25.0000000Z",
-                                                    "stop":  "2026-11-29T18:06:32.0000000Z",
+                                                    "stop":  "2026-11-29T17:26:53.0000000Z",
                                                     "itemId":  "96ef399026bee200d406b0d57e3e2b4c",
                                                     "poster":  "http://127.0.0.1:8096/Items/96ef399026bee200d406b0d57e3e2b4c/Images/Primary",
                                                     "description":  null,
