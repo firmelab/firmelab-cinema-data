@@ -1,37 +1,28 @@
 {
-    "updated":  "2026-11-29T01:33:54.5506333Z",
+    "updated":  "2026-11-29T01:34:42.9823941Z",
     "channels":  {
                      "1":  {
                                "number":  1,
                                "name":  "FIRMELAB CINEMA",
                                "nowPlaying":  {
-                                                  "title":  "Blade",
-                                                  "start":  "2026-11-28T23:33:33.0000000Z",
-                                                  "stop":  "2026-11-29T01:33:59.0000000Z",
-                                                  "itemId":  "b15fb14f946bc7e00478a81aa4943fdf",
-                                                  "poster":  "http://127.0.0.1:8096/Items/b15fb14f946bc7e00478a81aa4943fdf/Images/Primary",
-                                                  "description":  "The Daywalker known as \"Blade\" - a half-vampire, half-mortal man - becomes the protector of humanity against an underground army of vampires.",
-                                                  "year":  1998
+                                                  "title":  "Sherlock Holmes",
+                                                  "start":  "2026-11-29T01:33:59.0000000Z",
+                                                  "stop":  "2026-11-29T03:42:40.0000000Z",
+                                                  "itemId":  "13f15ebe16c0eb3f08c61c87a837dbf9",
+                                                  "poster":  "http://127.0.0.1:8096/Items/13f15ebe16c0eb3f08c61c87a837dbf9/Images/Primary",
+                                                  "description":  "Eccentric consulting detective Sherlock Holmes and Doctor John Watson battle to bring down a new nemesis and unravel a deadly plot that could destroy England.",
+                                                  "year":  2009
                                               },
                                "upNext":  {
-                                              "title":  "Sherlock Holmes",
-                                              "start":  "2026-11-29T01:33:59.0000000Z",
-                                              "stop":  "2026-11-29T03:42:40.0000000Z",
-                                              "itemId":  "13f15ebe16c0eb3f08c61c87a837dbf9",
-                                              "poster":  "http://127.0.0.1:8096/Items/13f15ebe16c0eb3f08c61c87a837dbf9/Images/Primary",
-                                              "description":  "Eccentric consulting detective Sherlock Holmes and Doctor John Watson battle to bring down a new nemesis and unravel a deadly plot that could destroy England.",
-                                              "year":  2009
+                                              "title":  "Resident Evil- Apocalypse",
+                                              "start":  "2026-11-29T03:42:40.0000000Z",
+                                              "stop":  "2026-11-29T05:16:38.0000000Z",
+                                              "itemId":  null,
+                                              "poster":  null,
+                                              "description":  null,
+                                              "year":  null
                                           },
                                "upcoming":  [
-                                                {
-                                                    "title":  "Sherlock Holmes",
-                                                    "start":  "2026-11-29T01:33:59.0000000Z",
-                                                    "stop":  "2026-11-29T03:42:40.0000000Z",
-                                                    "itemId":  "13f15ebe16c0eb3f08c61c87a837dbf9",
-                                                    "poster":  "http://127.0.0.1:8096/Items/13f15ebe16c0eb3f08c61c87a837dbf9/Images/Primary",
-                                                    "description":  "Eccentric consulting detective Sherlock Holmes and Doctor John Watson battle to bring down a new nemesis and unravel a deadly plot that could destroy England.",
-                                                    "year":  2009
-                                                },
                                                 {
                                                     "title":  "Resident Evil- Apocalypse",
                                                     "start":  "2026-11-29T03:42:40.0000000Z",
@@ -90,6 +81,15 @@
                                                     "title":  "A1_t00",
                                                     "start":  "2026-11-29T15:46:08.0000000Z",
                                                     "stop":  "2026-11-29T17:22:23.0000000Z",
+                                                    "itemId":  null,
+                                                    "poster":  null,
+                                                    "description":  null,
+                                                    "year":  null
+                                                },
+                                                {
+                                                    "title":  "Fast N Furious",
+                                                    "start":  "2026-11-29T17:22:23.0000000Z",
+                                                    "stop":  "2026-11-29T19:09:29.0000000Z",
                                                     "itemId":  null,
                                                     "poster":  null,
                                                     "description":  null,
