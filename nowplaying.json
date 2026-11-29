@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-11-29T18:40:14.7866627Z",
+    "updated":  "2026-11-29T18:41:14.7272888Z",
     "channels":  {
                      "1":  {
                                "number":  1,
@@ -101,33 +101,24 @@
                                "number":  2,
                                "name":  "HELLA HORROR",
                                "nowPlaying":  {
-                                                  "title":  "Blade II",
-                                                  "start":  "2026-11-29T16:43:06.0000000Z",
-                                                  "stop":  "2026-11-29T18:40:16.0000000Z",
-                                                  "itemId":  "74e7a571bdb0578b253598a3f8b45f12",
-                                                  "poster":  "http://127.0.0.1:8096/Items/74e7a571bdb0578b253598a3f8b45f12/Images/Primary",
-                                                  "description":  "Blade forms an uneasy alliance with the vampire council in order to combat the Reapers, who are feeding on vampires.",
-                                                  "year":  2002
+                                                  "title":  "DEMON KNIGHT",
+                                                  "start":  "2026-11-29T18:40:16.0000000Z",
+                                                  "stop":  "2026-11-29T20:12:38.0000000Z",
+                                                  "itemId":  "a5a1f15c45eb562ac5f7621a94c12742",
+                                                  "poster":  "http://127.0.0.1:8096/Items/a5a1f15c45eb562ac5f7621a94c12742/Images/Primary",
+                                                  "description":  "Ex-soldier Frank Brayker is the guardian of an ancient key that can unlock tremendous evil; the sinister Collector is a demon who wants the key so he can initiate the apocalypse. On the run from wicked mercenaries for almost 90 years, Brayker finally stops in at a boarding house in New Mexico where — with the help of its residents — he plans to face off against the Collector and his band of ghouls, preventing them from ever seizing the key.",
+                                                  "year":  1995
                                               },
                                "upNext":  {
-                                              "title":  "DEMON KNIGHT",
-                                              "start":  "2026-11-29T18:40:16.0000000Z",
-                                              "stop":  "2026-11-29T20:12:38.0000000Z",
-                                              "itemId":  "a5a1f15c45eb562ac5f7621a94c12742",
-                                              "poster":  "http://127.0.0.1:8096/Items/a5a1f15c45eb562ac5f7621a94c12742/Images/Primary",
-                                              "description":  "Ex-soldier Frank Brayker is the guardian of an ancient key that can unlock tremendous evil; the sinister Collector is a demon who wants the key so he can initiate the apocalypse. On the run from wicked mercenaries for almost 90 years, Brayker finally stops in at a boarding house in New Mexico where — with the help of its residents — he plans to face off against the Collector and his band of ghouls, preventing them from ever seizing the key.",
-                                              "year":  1995
+                                              "title":  "Nightmare on Elm Street 4 Dream Master",
+                                              "start":  "2026-11-29T20:12:38.0000000Z",
+                                              "stop":  "2026-11-29T21:46:09.0000000Z",
+                                              "itemId":  null,
+                                              "poster":  null,
+                                              "description":  null,
+                                              "year":  null
                                           },
                                "upcoming":  [
-                                                {
-                                                    "title":  "DEMON KNIGHT",
-                                                    "start":  "2026-11-29T18:40:16.0000000Z",
-                                                    "stop":  "2026-11-29T20:12:38.0000000Z",
-                                                    "itemId":  "a5a1f15c45eb562ac5f7621a94c12742",
-                                                    "poster":  "http://127.0.0.1:8096/Items/a5a1f15c45eb562ac5f7621a94c12742/Images/Primary",
-                                                    "description":  "Ex-soldier Frank Brayker is the guardian of an ancient key that can unlock tremendous evil; the sinister Collector is a demon who wants the key so he can initiate the apocalypse. On the run from wicked mercenaries for almost 90 years, Brayker finally stops in at a boarding house in New Mexico where — with the help of its residents — he plans to face off against the Collector and his band of ghouls, preventing them from ever seizing the key.",
-                                                    "year":  1995
-                                                },
                                                 {
                                                     "title":  "Nightmare on Elm Street 4 Dream Master",
                                                     "start":  "2026-11-29T20:12:38.0000000Z",
@@ -190,6 +181,15 @@
                                                     "poster":  "http://127.0.0.1:8096/Items/b03986ae5fac22e258cf02b8c89bc7a4/Images/Primary",
                                                     "description":  "Private eye Rafe Guttman is hired by repressed, born-again Katherine to find her missing bad-boy brother. The trail leads him to a whorehouse run by a thousand-year-old vampire and secretly backed by Katherine\u0027s boss, televangelist Jimmy Current.",
                                                     "year":  1996
+                                                },
+                                                {
+                                                    "title":  "World War Z",
+                                                    "start":  "2026-11-30T07:34:16.0000000Z",
+                                                    "stop":  "2026-11-30T09:37:19.0000000Z",
+                                                    "itemId":  "f06f1c3339ca4b03a2778cabeda70a50",
+                                                    "poster":  "http://127.0.0.1:8096/Items/f06f1c3339ca4b03a2778cabeda70a50/Images/Primary",
+                                                    "description":  "Life for former United Nations investigator Gerry Lane and his family seems content. Suddenly, the world is plagued by a mysterious infection turning whole human populations into rampaging mindless zombies. After barely escaping the chaos, Lane is persuaded to go on a mission to investigate this disease. What follows is a perilous trek around the world where Lane must brave horrific dangers and long odds to find answers before human civilization falls.",
+                                                    "year":  2013
                                                 }
                                             ]
                            },
@@ -197,33 +197,24 @@
                                "number":  3,
                                "name":  "FIRMELAB ACTION",
                                "nowPlaying":  {
-                                                  "title":  "DEATH PROOF",
-                                                  "start":  "2026-11-29T16:47:24.0000000Z",
-                                                  "stop":  "2026-11-29T18:40:57.0000000Z",
-                                                  "itemId":  "5220d04d46ddf5fa55aacae5d4916919",
-                                                  "poster":  "http://127.0.0.1:8096/Items/5220d04d46ddf5fa55aacae5d4916919/Images/Primary",
-                                                  "description":  "Austin\u0027s hottest DJ, Jungle Julia, sets out into the night to unwind with her two friends Shanna and Arlene. Covertly tracking their moves is Stuntman Mike, a scarred rebel leering from behind the wheel of his muscle car, revving just feet away.",
-                                                  "year":  2007
+                                                  "title":  "Conan The Barbarian",
+                                                  "start":  "2026-11-29T18:40:57.0000000Z",
+                                                  "stop":  "2026-11-29T20:51:19.0000000Z",
+                                                  "itemId":  "d0a933c7f9688726a8f9a30f309399ad",
+                                                  "poster":  "http://127.0.0.1:8096/Items/d0a933c7f9688726a8f9a30f309399ad/Images/Primary",
+                                                  "description":  "A horde of rampaging warriors massacre the parents of young Conan and enslave the young child for years on The Wheel of Pain. As the sole survivor of the childhood massacre, Conan is released from slavery and taught the ancient arts of fighting. Transforming himself into a killing machine, Conan travels into the wilderness to seek vengeance on Thulsa Doom, the man responsible for killing his family. In the wilderness, Conan takes up with the thieves Valeria and Subotai. The group comes upon King Osric, who wants the trio of warriors to help rescue his daughter who has joined Doom in the hills.",
+                                                  "year":  1982
                                               },
                                "upNext":  {
-                                              "title":  "Conan The Barbarian",
-                                              "start":  "2026-11-29T18:40:57.0000000Z",
-                                              "stop":  "2026-11-29T20:51:19.0000000Z",
-                                              "itemId":  "d0a933c7f9688726a8f9a30f309399ad",
-                                              "poster":  "http://127.0.0.1:8096/Items/d0a933c7f9688726a8f9a30f309399ad/Images/Primary",
-                                              "description":  "A horde of rampaging warriors massacre the parents of young Conan and enslave the young child for years on The Wheel of Pain. As the sole survivor of the childhood massacre, Conan is released from slavery and taught the ancient arts of fighting. Transforming himself into a killing machine, Conan travels into the wilderness to seek vengeance on Thulsa Doom, the man responsible for killing his family. In the wilderness, Conan takes up with the thieves Valeria and Subotai. The group comes upon King Osric, who wants the trio of warriors to help rescue his daughter who has joined Doom in the hills.",
-                                              "year":  1982
+                                              "title":  "ROBOCOP 2",
+                                              "start":  "2026-11-29T20:51:19.0000000Z",
+                                              "stop":  "2026-11-29T22:48:08.0000000Z",
+                                              "itemId":  "ed168cd8ea7f8fe92d65fc7fcafe4ce2",
+                                              "poster":  "http://127.0.0.1:8096/Items/ed168cd8ea7f8fe92d65fc7fcafe4ce2/Images/Primary",
+                                              "description":  "After a successful deployment of the RoboCop Law Enforcement unit, OCP sees its goal of urban pacification come closer and closer, but as this develops, a new narcotic known as \"Nuke\" invades the streets led by God-delirious leader Cane. As this menace grows, it may prove to be too much for Murphy to handle. OCP tries to replicate the success of the first unit, but ends up with failed prototypes with suicidal issues... until Dr. Faxx, a scientist straying away from OCP\u0027s path, uses Cane as the new subject for the RoboCop 2 project, a living God.",
+                                              "year":  1990
                                           },
                                "upcoming":  [
-                                                {
-                                                    "title":  "Conan The Barbarian",
-                                                    "start":  "2026-11-29T18:40:57.0000000Z",
-                                                    "stop":  "2026-11-29T20:51:19.0000000Z",
-                                                    "itemId":  "d0a933c7f9688726a8f9a30f309399ad",
-                                                    "poster":  "http://127.0.0.1:8096/Items/d0a933c7f9688726a8f9a30f309399ad/Images/Primary",
-                                                    "description":  "A horde of rampaging warriors massacre the parents of young Conan and enslave the young child for years on The Wheel of Pain. As the sole survivor of the childhood massacre, Conan is released from slavery and taught the ancient arts of fighting. Transforming himself into a killing machine, Conan travels into the wilderness to seek vengeance on Thulsa Doom, the man responsible for killing his family. In the wilderness, Conan takes up with the thieves Valeria and Subotai. The group comes upon King Osric, who wants the trio of warriors to help rescue his daughter who has joined Doom in the hills.",
-                                                    "year":  1982
-                                                },
                                                 {
                                                     "title":  "ROBOCOP 2",
                                                     "start":  "2026-11-29T20:51:19.0000000Z",
@@ -286,6 +277,15 @@
                                                     "poster":  "http://127.0.0.1:8096/Items/a562e465a7ff31b0113aee613a779bf2/Images/Primary",
                                                     "description":  "What if a child from another world crash-landed on Earth, but instead of becoming a hero to mankind, he proved to be something far more sinister?",
                                                     "year":  2019
+                                                },
+                                                {
+                                                    "title":  "John Wick",
+                                                    "start":  "2026-11-30T08:52:14.0000000Z",
+                                                    "stop":  "2026-11-30T10:33:27.0000000Z",
+                                                    "itemId":  "84b70d75a3d957b57b02cf83796504a8",
+                                                    "poster":  "http://127.0.0.1:8096/Items/84b70d75a3d957b57b02cf83796504a8/Images/Primary",
+                                                    "description":  "Ex-hitman John Wick comes out of retirement to track down the gangsters that took everything from him.",
+                                                    "year":  2014
                                                 }
                                             ]
                            },
