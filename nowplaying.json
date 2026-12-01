@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-01T11:00:31.7425380Z",
+    "updated":  "2026-12-01T11:01:23.0827414Z",
     "channels":  {
                      "1":  {
                                "number":  1,
@@ -227,7 +227,7 @@
                                                 {
                                                     "title":  "Commando",
                                                     "start":  "2026-12-01T13:36:01.0000000Z",
-                                                    "stop":  "2026-12-01T15:06:34.0000000Z",
+                                                    "stop":  "2026-12-01T15:06:14.0000000Z",
                                                     "itemId":  "4d57925cf6d4f5a046509bad0a68d29f",
                                                     "poster":  "http://127.0.0.1:8096/Items/4d57925cf6d4f5a046509bad0a68d29f/Images/Primary",
                                                     "description":  "John Matrix, the former leader of a special commando strike force that always got the toughest jobs done, is forced back into action when his young daughter is kidnapped. To find her, Matrix has to fight his way through an array of punks, killers, one of his former commandos, and a fully equipped private army. With the help of a feisty stewardess and an old friend, Matrix has only a few hours to overcome his greatest challenge: finding his daughter before she\u0027s killed.",
@@ -236,7 +236,7 @@
                                                 {
                                                     "title":  "Fast N Furious",
                                                     "start":  "2026-12-01T15:06:14.0000000Z",
-                                                    "stop":  "2026-12-01T16:53:19.0000000Z",
+                                                    "stop":  "2026-12-01T16:53:39.0000000Z",
                                                     "itemId":  null,
                                                     "poster":  null,
                                                     "description":  null,
@@ -272,7 +272,7 @@
                                                 {
                                                     "title":  "BATMAN BEGINS",
                                                     "start":  "2026-12-01T21:53:35.0000000Z",
-                                                    "stop":  "2026-12-02T00:13:57.0000000Z",
+                                                    "stop":  "2026-12-02T00:13:37.0000000Z",
                                                     "itemId":  "40cf44019306b29674462340007b5e1a",
                                                     "poster":  "http://127.0.0.1:8096/Items/40cf44019306b29674462340007b5e1a/Images/Primary",
                                                     "description":  "Driven by tragedy, billionaire Bruce Wayne dedicates his life to uncovering and defeating the corruption that plagues his home, Gotham City.  Unable to work within the system, he instead creates a new identity, a symbol of fear for the criminal underworld - The Batman.",
@@ -281,7 +281,7 @@
                                                 {
                                                     "title":  "Total Recall",
                                                     "start":  "2026-12-02T00:13:37.0000000Z",
-                                                    "stop":  "2026-12-02T02:07:07.0000000Z",
+                                                    "stop":  "2026-12-02T02:07:27.0000000Z",
                                                     "itemId":  "297d6caf76aca34e37bdacb452d5b8b0",
                                                     "poster":  "http://127.0.0.1:8096/Items/297d6caf76aca34e37bdacb452d5b8b0/Images/Primary",
                                                     "description":  "Construction worker Douglas Quaid\u0027s obsession with the planet Mars leads him to visit Rekall, a virtual vacation company that manufactures memories. When something goes wrong during Quaid\u0027s memory implant procedure, his life turns upside down, leading him to question what is reality and what isn\u0027t.",
@@ -581,18 +581,18 @@
                                "number":  7,
                                "name":  "FIRMELAB MIXTAPE",
                                "nowPlaying":  {
-                                                  "title":  "Arnold Dynamite",
-                                                  "start":  "2026-12-01T10:42:16.0000000Z",
-                                                  "stop":  "2026-12-01T11:20:56.0000000Z",
-                                                  "itemId":  "a94cc09438ee0989a8e020ffa3a9ae4f",
-                                                  "poster":  "http://127.0.0.1:8096/Items/a94cc09438ee0989a8e020ffa3a9ae4f/Images/Primary",
+                                                  "title":  "FL MIXTAPE",
+                                                  "start":  "2026-12-01T11:00:00.0000000Z",
+                                                  "stop":  "2026-12-01T11:08:55.0000000Z",
+                                                  "itemId":  null,
+                                                  "poster":  null,
                                                   "description":  null,
-                                                  "year":  2026
+                                                  "year":  null
                                               },
                                "upNext":  {
                                               "title":  "MrPayo",
                                               "start":  "2026-12-01T11:02:28.0000000Z",
-                                              "stop":  "2026-12-01T11:35:02.0000000Z",
+                                              "stop":  "2026-12-01T11:03:34.0000000Z",
                                               "itemId":  "0b12be9ee205d9ce9424ae1a99da0987",
                                               "poster":  "http://127.0.0.1:8096/Items/0b12be9ee205d9ce9424ae1a99da0987/Images/Primary",
                                               "description":  null,
@@ -602,7 +602,7 @@
                                                 {
                                                     "title":  "MrPayo",
                                                     "start":  "2026-12-01T11:02:28.0000000Z",
-                                                    "stop":  "2026-12-01T11:35:02.0000000Z",
+                                                    "stop":  "2026-12-01T11:03:34.0000000Z",
                                                     "itemId":  "0b12be9ee205d9ce9424ae1a99da0987",
                                                     "poster":  "http://127.0.0.1:8096/Items/0b12be9ee205d9ce9424ae1a99da0987/Images/Primary",
                                                     "description":  null,
@@ -611,7 +611,7 @@
                                                 {
                                                     "title":  "Oz",
                                                     "start":  "2026-12-01T11:03:34.0000000Z",
-                                                    "stop":  "2026-12-01T11:28:56.0000000Z",
+                                                    "stop":  "2026-12-01T11:05:15.0000000Z",
                                                     "itemId":  "f332ba1673f9273e5349cd38b640cf51",
                                                     "poster":  "http://127.0.0.1:8096/Items/f332ba1673f9273e5349cd38b640cf51/Images/Primary",
                                                     "description":  null,
@@ -620,7 +620,7 @@
                                                 {
                                                     "title":  "BloodJoke",
                                                     "start":  "2026-12-01T11:05:15.0000000Z",
-                                                    "stop":  "2026-12-01T11:06:50.0000000Z",
+                                                    "stop":  "2026-12-01T11:25:42.0000000Z",
                                                     "itemId":  "ab147d9166b415b8684bbdb5457ea0c3",
                                                     "poster":  "http://127.0.0.1:8096/Items/ab147d9166b415b8684bbdb5457ea0c3/Images/Primary",
                                                     "description":  null,
@@ -629,7 +629,7 @@
                                                 {
                                                     "title":  "Carrito",
                                                     "start":  "2026-12-01T11:06:56.0000000Z",
-                                                    "stop":  "2026-12-01T11:38:00.0000000Z",
+                                                    "stop":  "2026-12-01T11:14:34.0000000Z",
                                                     "itemId":  "ed83754111f4ed370a338cab8345534d",
                                                     "poster":  "http://127.0.0.1:8096/Items/ed83754111f4ed370a338cab8345534d/Images/Primary",
                                                     "description":  null,
@@ -638,7 +638,7 @@
                                                 {
                                                     "title":  "Dancing Cobra",
                                                     "start":  "2026-12-01T11:14:34.0000000Z",
-                                                    "stop":  "2026-12-01T11:56:18.0000000Z",
+                                                    "stop":  "2026-12-01T11:24:18.0000000Z",
                                                     "itemId":  "d8d2eb04b653c09af53f616165b15809",
                                                     "poster":  "http://127.0.0.1:8096/Items/d8d2eb04b653c09af53f616165b15809/Images/Primary",
                                                     "description":  null,
@@ -647,7 +647,7 @@
                                                 {
                                                     "title":  "DnBaPCsht",
                                                     "start":  "2026-12-01T11:15:40.0000000Z",
-                                                    "stop":  "2026-12-01T12:04:38.0000000Z",
+                                                    "stop":  "2026-12-01T11:25:05.0000000Z",
                                                     "itemId":  "d2296bca99a831548bbada0bb3bac719",
                                                     "poster":  "http://127.0.0.1:8096/Items/d2296bca99a831548bbada0bb3bac719/Images/Primary",
                                                     "description":  null,
@@ -656,7 +656,7 @@
                                                 {
                                                     "title":  "Duende",
                                                     "start":  "2026-12-01T11:16:38.0000000Z",
-                                                    "stop":  "2026-12-01T11:17:47.0000000Z",
+                                                    "stop":  "2026-12-01T11:26:42.0000000Z",
                                                     "itemId":  "80d6feb8f0c835e935a80db3275c5412",
                                                     "poster":  "http://127.0.0.1:8096/Items/80d6feb8f0c835e935a80db3275c5412/Images/Primary",
                                                     "description":  null,
@@ -665,7 +665,7 @@
                                                 {
                                                     "title":  "JamminG",
                                                     "start":  "2026-12-01T11:18:20.0000000Z",
-                                                    "stop":  "2026-12-01T11:59:03.0000000Z",
+                                                    "stop":  "2026-12-01T11:49:36.0000000Z",
                                                     "itemId":  "b2cecf0dccc5ae5acdccd615e14dc5a3",
                                                     "poster":  "http://127.0.0.1:8096/Items/b2cecf0dccc5ae5acdccd615e14dc5a3/Images/Primary",
                                                     "description":  null,
