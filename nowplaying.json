@@ -1,37 +1,28 @@
 {
-    "updated":  "2026-12-02T04:45:23.4049731Z",
+    "updated":  "2026-12-02T04:46:15.9606399Z",
     "channels":  {
                      "1":  {
                                "number":  1,
                                "name":  "FIRMELAB CINEMA",
                                "nowPlaying":  {
-                                                  "title":  "Undercover Brother",
-                                                  "start":  "2026-12-02T03:19:08.0000000Z",
-                                                  "stop":  "2026-12-02T04:45:37.0000000Z",
-                                                  "itemId":  "6317b8f6b30a049091764b8311c08279",
-                                                  "poster":  "http://127.0.0.1:8096/Items/6317b8f6b30a049091764b8311c08279/Images/Primary",
-                                                  "description":  "An Afro-American organization, the B.R.O.T.H.E.R.H.O.O.D., is in permanent fight against a white organization \"The Man\" defending the values of the black people in North America. When the Afro-American candidate Gen. Warren Boutwell behaves strangely in his presidential campaign, Undercover Brother is hired to work undercover for \"The Man\" and find what happened with the potential candidate.",
-                                                  "year":  2002
+                                                  "title":  "D1_t00",
+                                                  "start":  "2026-12-02T04:45:26.0000000Z",
+                                                  "stop":  "2026-12-02T06:57:16.0000000Z",
+                                                  "itemId":  null,
+                                                  "poster":  null,
+                                                  "description":  null,
+                                                  "year":  null
                                               },
                                "upNext":  {
-                                              "title":  "D1_t00",
-                                              "start":  "2026-12-02T04:45:26.0000000Z",
-                                              "stop":  "2026-12-02T06:57:16.0000000Z",
-                                              "itemId":  null,
-                                              "poster":  null,
-                                              "description":  null,
-                                              "year":  null
+                                              "title":  "Brightburn",
+                                              "start":  "2026-12-02T06:57:16.0000000Z",
+                                              "stop":  "2026-12-02T08:27:58.0000000Z",
+                                              "itemId":  "a562e465a7ff31b0113aee613a779bf2",
+                                              "poster":  "http://127.0.0.1:8096/Items/a562e465a7ff31b0113aee613a779bf2/Images/Primary",
+                                              "description":  "What if a child from another world crash-landed on Earth, but instead of becoming a hero to mankind, he proved to be something far more sinister?",
+                                              "year":  2019
                                           },
                                "upcoming":  [
-                                                {
-                                                    "title":  "D1_t00",
-                                                    "start":  "2026-12-02T04:45:26.0000000Z",
-                                                    "stop":  "2026-12-02T06:57:16.0000000Z",
-                                                    "itemId":  null,
-                                                    "poster":  null,
-                                                    "description":  null,
-                                                    "year":  null
-                                                },
                                                 {
                                                     "title":  "Brightburn",
                                                     "start":  "2026-12-02T06:57:16.0000000Z",
@@ -94,6 +85,15 @@
                                                     "poster":  "http://127.0.0.1:8096/Items/f6b5fc1a94fb32ecc9a9bff1ff06a6a4/Images/Primary",
                                                     "description":  "FBI Agent Will Graham, retired after catching notorious cannibal Hannibal Lecter, returns to duty to engage in a risky cat-and-mouse game with Lecter to capture a new killer.",
                                                     "year":  1986
+                                                },
+                                                {
+                                                    "title":  "Critters 3",
+                                                    "start":  "2026-12-02T18:35:51.0000000Z",
+                                                    "stop":  "2026-12-02T20:00:46.0000000Z",
+                                                    "itemId":  "f9168c1a730f0cc71fd31a7f22c4663f",
+                                                    "poster":  "http://127.0.0.1:8096/Items/f9168c1a730f0cc71fd31a7f22c4663f/Images/Primary",
+                                                    "description":  "As fanged, furious furballs viciously invade an L.A. apartment building and sink their teeth into the low-rent tenants, Josh leads the battle to beat back the conniving critters and save the planet.",
+                                                    "year":  1991
                                                 }
                                             ]
                            },
