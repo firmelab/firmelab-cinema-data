@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-03T02:00:24.0256887Z",
+    "updated":  "2026-12-03T02:01:15.8102591Z",
     "channels":  {
                      "1":  {
                                "number":  1,
@@ -581,18 +581,18 @@
                                "number":  7,
                                "name":  "FIRMELAB MIXTAPE",
                                "nowPlaying":  {
-                                                  "title":  "Oz",
-                                                  "start":  "2026-12-03T01:41:33.0000000Z",
-                                                  "stop":  "2026-12-03T02:20:27.0000000Z",
-                                                  "itemId":  "f332ba1673f9273e5349cd38b640cf51",
-                                                  "poster":  "http://127.0.0.1:8096/Items/f332ba1673f9273e5349cd38b640cf51/Images/Primary",
+                                                  "title":  "JamminG",
+                                                  "start":  "2026-12-03T01:56:19.0000000Z",
+                                                  "stop":  "2026-12-03T02:08:53.0000000Z",
+                                                  "itemId":  "b2cecf0dccc5ae5acdccd615e14dc5a3",
+                                                  "poster":  "http://127.0.0.1:8096/Items/b2cecf0dccc5ae5acdccd615e14dc5a3/Images/Primary",
                                                   "description":  null,
-                                                  "year":  2026
+                                                  "year":  null
                                               },
                                "upNext":  {
                                               "title":  "Ninja Now",
                                               "start":  "2026-12-03T02:02:28.0000000Z",
-                                              "stop":  "2026-12-03T02:39:24.0000000Z",
+                                              "stop":  "2026-12-03T02:03:10.0000000Z",
                                               "itemId":  "f25fab92641c380c3ad5f0e4bd8f564f",
                                               "poster":  "http://127.0.0.1:8096/Items/f25fab92641c380c3ad5f0e4bd8f564f/Images/Primary",
                                               "description":  null,
@@ -602,7 +602,7 @@
                                                 {
                                                     "title":  "Ninja Now",
                                                     "start":  "2026-12-03T02:02:28.0000000Z",
-                                                    "stop":  "2026-12-03T02:39:24.0000000Z",
+                                                    "stop":  "2026-12-03T02:03:10.0000000Z",
                                                     "itemId":  "f25fab92641c380c3ad5f0e4bd8f564f",
                                                     "poster":  "http://127.0.0.1:8096/Items/f25fab92641c380c3ad5f0e4bd8f564f/Images/Primary",
                                                     "description":  null,
@@ -611,7 +611,7 @@
                                                 {
                                                     "title":  "SSBI4649",
                                                     "start":  "2026-12-03T02:03:10.0000000Z",
-                                                    "stop":  "2026-12-03T02:20:08.0000000Z",
+                                                    "stop":  "2026-12-03T02:03:59.0000000Z",
                                                     "itemId":  null,
                                                     "poster":  null,
                                                     "description":  null,
@@ -620,7 +620,7 @@
                                                 {
                                                     "title":  "Arnold Dynamite",
                                                     "start":  "2026-12-03T02:03:59.0000000Z",
-                                                    "stop":  "2026-12-03T02:21:37.0000000Z",
+                                                    "stop":  "2026-12-03T02:24:07.0000000Z",
                                                     "itemId":  "a94cc09438ee0989a8e020ffa3a9ae4f",
                                                     "poster":  "http://127.0.0.1:8096/Items/a94cc09438ee0989a8e020ffa3a9ae4f/Images/Primary",
                                                     "description":  null,
@@ -629,7 +629,7 @@
                                                 {
                                                     "title":  "0Ld Sc00L",
                                                     "start":  "2026-12-03T02:05:27.0000000Z",
-                                                    "stop":  "2026-12-03T02:37:44.0000000Z",
+                                                    "stop":  "2026-12-03T02:06:15.0000000Z",
                                                     "itemId":  "1cfb20978adb7b78ed63d2c4e73b3499",
                                                     "poster":  "http://127.0.0.1:8096/Items/1cfb20978adb7b78ed63d2c4e73b3499/Images/Primary",
                                                     "description":  null,
@@ -638,7 +638,7 @@
                                                 {
                                                     "title":  "After H0uRs",
                                                     "start":  "2026-12-03T02:06:15.0000000Z",
-                                                    "stop":  "2026-12-03T02:30:45.0000000Z",
+                                                    "stop":  "2026-12-03T02:15:37.0000000Z",
                                                     "itemId":  "150bbae732cd647eeed3060cd67b032f",
                                                     "poster":  "http://127.0.0.1:8096/Items/150bbae732cd647eeed3060cd67b032f/Images/Primary",
                                                     "description":  null,
@@ -647,7 +647,7 @@
                                                 {
                                                     "title":  "Ass Kicker Bruce",
                                                     "start":  "2026-12-03T02:07:04.0000000Z",
-                                                    "stop":  "2026-12-03T02:13:00.0000000Z",
+                                                    "stop":  "2026-12-03T02:21:33.0000000Z",
                                                     "itemId":  "96ef399026bee200d406b0d57e3e2b4c",
                                                     "poster":  "http://127.0.0.1:8096/Items/96ef399026bee200d406b0d57e3e2b4c/Images/Primary",
                                                     "description":  null,
@@ -656,7 +656,7 @@
                                                 {
                                                     "title":  "Biggie Mobbing",
                                                     "start":  "2026-12-03T02:13:00.0000000Z",
-                                                    "stop":  "2026-12-03T02:37:07.0000000Z",
+                                                    "stop":  "2026-12-03T02:22:14.0000000Z",
                                                     "itemId":  "ea55dc3bb77329e31430bf9c8f091753",
                                                     "poster":  "http://127.0.0.1:8096/Items/ea55dc3bb77329e31430bf9c8f091753/Images/Primary",
                                                     "description":  null,
@@ -665,7 +665,7 @@
                                                 {
                                                     "title":  "Chingadasos",
                                                     "start":  "2026-12-03T02:13:41.0000000Z",
-                                                    "stop":  "2026-12-03T02:55:06.0000000Z",
+                                                    "stop":  "2026-12-03T02:42:53.0000000Z",
                                                     "itemId":  "8988d98fd90679aab5aff5b786344b1c",
                                                     "poster":  "http://127.0.0.1:8096/Items/8988d98fd90679aab5aff5b786344b1c/Images/Primary",
                                                     "description":  null,
