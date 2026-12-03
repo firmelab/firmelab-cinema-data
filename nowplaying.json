@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-03T07:47:15.2801896Z",
+    "updated":  "2026-12-03T07:48:15.2523675Z",
     "channels":  {
                      "1":  {
                                "number":  1,
@@ -14,24 +14,15 @@
                                                   "year":  null
                                               },
                                "upNext":  {
-                                              "title":  "FightPlan",
-                                              "start":  "2026-12-03T07:48:12.0000000Z",
-                                              "stop":  "2026-12-03T09:26:26.0000000Z",
+                                              "title":  "Blade Trinity",
+                                              "start":  "2026-12-03T09:26:26.0000000Z",
+                                              "stop":  "2026-12-03T11:19:42.0000000Z",
                                               "itemId":  null,
                                               "poster":  null,
                                               "description":  null,
                                               "year":  null
                                           },
                                "upcoming":  [
-                                                {
-                                                    "title":  "FightPlan",
-                                                    "start":  "2026-12-03T07:48:12.0000000Z",
-                                                    "stop":  "2026-12-03T09:26:26.0000000Z",
-                                                    "itemId":  null,
-                                                    "poster":  null,
-                                                    "description":  null,
-                                                    "year":  null
-                                                },
                                                 {
                                                     "title":  "Blade Trinity",
                                                     "start":  "2026-12-03T09:26:26.0000000Z",
@@ -90,6 +81,15 @@
                                                     "title":  "The Count Monte Cristos",
                                                     "start":  "2026-12-03T20:35:50.0000000Z",
                                                     "stop":  "2026-12-03T22:47:28.0000000Z",
+                                                    "itemId":  null,
+                                                    "poster":  null,
+                                                    "description":  null,
+                                                    "year":  null
+                                                },
+                                                {
+                                                    "title":  "D1_t00",
+                                                    "start":  "2026-12-03T22:47:16.0000000Z",
+                                                    "stop":  "2026-12-04T00:59:06.0000000Z",
                                                     "itemId":  null,
                                                     "poster":  null,
                                                     "description":  null,
