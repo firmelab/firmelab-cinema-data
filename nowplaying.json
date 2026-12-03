@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-03T08:26:18.3598998Z",
+    "updated":  "2026-12-03T08:27:18.4821477Z",
     "channels":  {
                      "1":  {
                                "number":  1,
@@ -101,33 +101,24 @@
                                "number":  2,
                                "name":  "HELLA HORROR",
                                "nowPlaying":  {
-                                                  "title":  "Nightmare on Elm Street 4 Dream Master",
-                                                  "start":  "2026-12-03T06:53:43.0000000Z",
-                                                  "stop":  "2026-12-03T08:27:03.0000000Z",
-                                                  "itemId":  null,
-                                                  "poster":  null,
-                                                  "description":  null,
-                                                  "year":  null
+                                                  "title":  "End of Days",
+                                                  "start":  "2026-12-03T08:27:03.0000000Z",
+                                                  "stop":  "2026-12-03T10:29:18.0000000Z",
+                                                  "itemId":  "6e5ccc599868e8e4908111e8e00356ea",
+                                                  "poster":  "http://127.0.0.1:8096/Items/6e5ccc599868e8e4908111e8e00356ea/Images/Primary",
+                                                  "description":  "Cynical bodyguard Jericho is hired by a man possessed by Satan, who is in search of his bride. When Jericho realizes what is happening, he must do everything he can to save the woman and the world.",
+                                                  "year":  1999
                                               },
                                "upNext":  {
-                                              "title":  "End of Days",
-                                              "start":  "2026-12-03T08:27:03.0000000Z",
-                                              "stop":  "2026-12-03T10:29:18.0000000Z",
-                                              "itemId":  "6e5ccc599868e8e4908111e8e00356ea",
-                                              "poster":  "http://127.0.0.1:8096/Items/6e5ccc599868e8e4908111e8e00356ea/Images/Primary",
-                                              "description":  "Cynical bodyguard Jericho is hired by a man possessed by Satan, who is in search of his bride. When Jericho realizes what is happening, he must do everything he can to save the woman and the world.",
-                                              "year":  1999
+                                              "title":  "DEMON KNIGHT",
+                                              "start":  "2026-12-03T10:29:18.0000000Z",
+                                              "stop":  "2026-12-03T12:01:41.0000000Z",
+                                              "itemId":  "a5a1f15c45eb562ac5f7621a94c12742",
+                                              "poster":  "http://127.0.0.1:8096/Items/a5a1f15c45eb562ac5f7621a94c12742/Images/Primary",
+                                              "description":  "Ex-soldier Frank Brayker is the guardian of an ancient key that can unlock tremendous evil; the sinister Collector is a demon who wants the key so he can initiate the apocalypse. On the run from wicked mercenaries for almost 90 years, Brayker finally stops in at a boarding house in New Mexico where — with the help of its residents — he plans to face off against the Collector and his band of ghouls, preventing them from ever seizing the key.",
+                                              "year":  1995
                                           },
                                "upcoming":  [
-                                                {
-                                                    "title":  "End of Days",
-                                                    "start":  "2026-12-03T08:27:03.0000000Z",
-                                                    "stop":  "2026-12-03T10:29:18.0000000Z",
-                                                    "itemId":  "6e5ccc599868e8e4908111e8e00356ea",
-                                                    "poster":  "http://127.0.0.1:8096/Items/6e5ccc599868e8e4908111e8e00356ea/Images/Primary",
-                                                    "description":  "Cynical bodyguard Jericho is hired by a man possessed by Satan, who is in search of his bride. When Jericho realizes what is happening, he must do everything he can to save the woman and the world.",
-                                                    "year":  1999
-                                                },
                                                 {
                                                     "title":  "DEMON KNIGHT",
                                                     "start":  "2026-12-03T10:29:18.0000000Z",
@@ -190,6 +181,15 @@
                                                     "poster":  "http://127.0.0.1:8096/Items/9236028cd5b40f7dab68ae6983570831/Images/Primary",
                                                     "description":  "A super strain of genetically engineered mutants are designed to take over the universe, hungry to conquer the galaxy, with an appetite for mankind.",
                                                     "year":  1992
+                                                },
+                                                {
+                                                    "title":  "Land of the Dead",
+                                                    "start":  "2026-12-03T22:10:40.0000000Z",
+                                                    "stop":  "2026-12-03T23:47:40.0000000Z",
+                                                    "itemId":  "696910e7019f27143fdc83d7dc3e26c5",
+                                                    "poster":  "http://127.0.0.1:8096/Items/696910e7019f27143fdc83d7dc3e26c5/Images/Primary",
+                                                    "description":  "The living dead have taken over the world, and the remaining humans live in a walled city to protect themselves as they cope with the situation.",
+                                                    "year":  2005
                                                 }
                                             ]
                            },
@@ -590,24 +590,15 @@
                                                   "year":  2026
                                               },
                                "upNext":  {
-                                              "title":  "DnBaPCsht",
-                                              "start":  "2026-12-03T08:27:17.0000000Z",
-                                              "stop":  "2026-12-03T08:28:03.0000000Z",
-                                              "itemId":  "d2296bca99a831548bbada0bb3bac719",
-                                              "poster":  "http://127.0.0.1:8096/Items/d2296bca99a831548bbada0bb3bac719/Images/Primary",
+                                              "title":  "Duende",
+                                              "start":  "2026-12-03T08:28:15.0000000Z",
+                                              "stop":  "2026-12-03T08:29:24.0000000Z",
+                                              "itemId":  "80d6feb8f0c835e935a80db3275c5412",
+                                              "poster":  "http://127.0.0.1:8096/Items/80d6feb8f0c835e935a80db3275c5412/Images/Primary",
                                               "description":  null,
                                               "year":  null
                                           },
                                "upcoming":  [
-                                                {
-                                                    "title":  "DnBaPCsht",
-                                                    "start":  "2026-12-03T08:27:17.0000000Z",
-                                                    "stop":  "2026-12-03T08:28:03.0000000Z",
-                                                    "itemId":  "d2296bca99a831548bbada0bb3bac719",
-                                                    "poster":  "http://127.0.0.1:8096/Items/d2296bca99a831548bbada0bb3bac719/Images/Primary",
-                                                    "description":  null,
-                                                    "year":  null
-                                                },
                                                 {
                                                     "title":  "Duende",
                                                     "start":  "2026-12-03T08:28:15.0000000Z",
@@ -668,6 +659,15 @@
                                                     "stop":  "2026-12-03T08:39:53.0000000Z",
                                                     "itemId":  "1cfb20978adb7b78ed63d2c4e73b3499",
                                                     "poster":  "http://127.0.0.1:8096/Items/1cfb20978adb7b78ed63d2c4e73b3499/Images/Primary",
+                                                    "description":  null,
+                                                    "year":  null
+                                                },
+                                                {
+                                                    "title":  "After H0uRs",
+                                                    "start":  "2026-12-03T08:39:53.0000000Z",
+                                                    "stop":  "2026-12-03T09:17:54.0000000Z",
+                                                    "itemId":  "150bbae732cd647eeed3060cd67b032f",
+                                                    "poster":  "http://127.0.0.1:8096/Items/150bbae732cd647eeed3060cd67b032f/Images/Primary",
                                                     "description":  null,
                                                     "year":  null
                                                 }
