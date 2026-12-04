@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-04T10:01:14.9597954Z",
+    "updated":  "2026-12-04T10:02:15.0840968Z",
     "channels":  {
                      "1":  {
                                "number":  1,
@@ -7,7 +7,7 @@
                                "nowPlaying":  {
                                                   "title":  "Get Shorty",
                                                   "start":  "2026-12-04T09:14:17.0000000Z",
-                                                  "stop":  "2026-12-04T10:59:17.0000000Z",
+                                                  "stop":  "2026-12-04T10:59:28.0000000Z",
                                                   "itemId":  "746531a34dc012efd97b57703e1903af",
                                                   "poster":  "http://127.0.0.1:8096/Items/746531a34dc012efd97b57703e1903af/Images/Primary",
                                                   "description":  "Chili Palmer is a Miami mobster who gets sent to L.A. to collect a bad debt from Harry Zimm, a Hollywood producer who specializes in cheesy horror films. When Chili meets Harry\u0027s leading lady, the romantic sparks fly. After pitching his own life story as a movie idea, Chili learns that being a mobster and being a Hollywood producer really aren\u0027t all that different.",
@@ -16,7 +16,7 @@
                                "upNext":  {
                                               "title":  "HALF BAKED",
                                               "start":  "2026-12-04T10:59:17.0000000Z",
-                                              "stop":  "2026-12-04T12:21:45.0000000Z",
+                                              "stop":  "2026-12-04T12:21:33.0000000Z",
                                               "itemId":  "32fde7791b03ca98479b5172ad2f18c9",
                                               "poster":  "http://127.0.0.1:8096/Items/32fde7791b03ca98479b5172ad2f18c9/Images/Primary",
                                               "description":  "Three lovable party buds try to bail their friend out of jail. But just when the guys have mastered a plan, everything comes dangerously close to going up in smoke.",
@@ -26,7 +26,7 @@
                                                 {
                                                     "title":  "HALF BAKED",
                                                     "start":  "2026-12-04T10:59:17.0000000Z",
-                                                    "stop":  "2026-12-04T12:21:45.0000000Z",
+                                                    "stop":  "2026-12-04T12:21:33.0000000Z",
                                                     "itemId":  "32fde7791b03ca98479b5172ad2f18c9",
                                                     "poster":  "http://127.0.0.1:8096/Items/32fde7791b03ca98479b5172ad2f18c9/Images/Primary",
                                                     "description":  "Three lovable party buds try to bail their friend out of jail. But just when the guys have mastered a plan, everything comes dangerously close to going up in smoke.",
@@ -35,7 +35,7 @@
                                                 {
                                                     "title":  "World War Z",
                                                     "start":  "2026-12-04T12:21:33.0000000Z",
-                                                    "stop":  "2026-12-04T14:24:48.0000000Z",
+                                                    "stop":  "2026-12-04T14:25:00.0000000Z",
                                                     "itemId":  "f06f1c3339ca4b03a2778cabeda70a50",
                                                     "poster":  "http://127.0.0.1:8096/Items/f06f1c3339ca4b03a2778cabeda70a50/Images/Primary",
                                                     "description":  "Life for former United Nations investigator Gerry Lane and his family seems content. Suddenly, the world is plagued by a mysterious infection turning whole human populations into rampaging mindless zombies. After barely escaping the chaos, Lane is persuaded to go on a mission to investigate this disease. What follows is a perilous trek around the world where Lane must brave horrific dangers and long odds to find answers before human civilization falls.",
@@ -44,7 +44,7 @@
                                                 {
                                                     "title":  "Rambo First Blood",
                                                     "start":  "2026-12-04T14:24:48.0000000Z",
-                                                    "stop":  "2026-12-04T15:58:21.0000000Z",
+                                                    "stop":  "2026-12-04T15:58:09.0000000Z",
                                                     "itemId":  null,
                                                     "poster":  null,
                                                     "description":  null,
@@ -53,7 +53,7 @@
                                                 {
                                                     "title":  "Jacky Brown",
                                                     "start":  "2026-12-04T15:58:09.0000000Z",
-                                                    "stop":  "2026-12-04T18:32:41.0000000Z",
+                                                    "stop":  "2026-12-04T18:32:53.0000000Z",
                                                     "itemId":  null,
                                                     "poster":  null,
                                                     "description":  null,
@@ -62,7 +62,7 @@
                                                 {
                                                     "title":  "Brave Heart",
                                                     "start":  "2026-12-04T18:32:41.0000000Z",
-                                                    "stop":  "2026-12-04T21:30:44.0000000Z",
+                                                    "stop":  "2026-12-04T21:30:32.0000000Z",
                                                     "itemId":  null,
                                                     "poster":  null,
                                                     "description":  null,
@@ -71,7 +71,7 @@
                                                 {
                                                     "title":  "BULLITT_SPECIAL_EDITION_DISC_1-B4_t00",
                                                     "start":  "2026-12-04T21:30:32.0000000Z",
-                                                    "stop":  "2026-12-04T23:24:27.0000000Z",
+                                                    "stop":  "2026-12-04T23:24:39.0000000Z",
                                                     "itemId":  null,
                                                     "poster":  null,
                                                     "description":  null,
@@ -80,7 +80,7 @@
                                                 {
                                                     "title":  "John Wick",
                                                     "start":  "2026-12-04T23:24:27.0000000Z",
-                                                    "stop":  "2026-12-05T01:06:15.0000000Z",
+                                                    "stop":  "2026-12-05T01:06:03.0000000Z",
                                                     "itemId":  "84b70d75a3d957b57b02cf83796504a8",
                                                     "poster":  "http://127.0.0.1:8096/Items/84b70d75a3d957b57b02cf83796504a8/Images/Primary",
                                                     "description":  "Ex-hitman John Wick comes out of retirement to track down the gangsters that took everything from him.",
@@ -89,7 +89,7 @@
                                                 {
                                                     "title":  "Firmelab Cinema",
                                                     "start":  "2026-12-05T01:06:03.0000000Z",
-                                                    "stop":  "2026-12-05T03:22:03.0000000Z",
+                                                    "stop":  "2026-12-05T03:22:15.0000000Z",
                                                     "itemId":  null,
                                                     "poster":  null,
                                                     "description":  null,
@@ -581,18 +581,18 @@
                                "number":  7,
                                "name":  "FIRMELAB MIXTAPE",
                                "nowPlaying":  {
-                                                  "title":  "XocoBruja",
-                                                  "start":  "2026-12-04T09:39:55.0000000Z",
-                                                  "stop":  "2026-12-04T10:19:29.0000000Z",
-                                                  "itemId":  "6e690f4cd06924a9d194727a9eedc39e",
-                                                  "poster":  "http://127.0.0.1:8096/Items/6e690f4cd06924a9d194727a9eedc39e/Images/Primary",
+                                                  "title":  "Duende",
+                                                  "start":  "2026-12-04T09:59:00.0000000Z",
+                                                  "stop":  "2026-12-04T10:09:18.0000000Z",
+                                                  "itemId":  "80d6feb8f0c835e935a80db3275c5412",
+                                                  "poster":  "http://127.0.0.1:8096/Items/80d6feb8f0c835e935a80db3275c5412/Images/Primary",
                                                   "description":  null,
-                                                  "year":  2026
+                                                  "year":  null
                                               },
                                "upNext":  {
                                               "title":  "Never 3Nding",
                                               "start":  "2026-12-04T10:04:38.0000000Z",
-                                              "stop":  "2026-12-04T10:23:00.0000000Z",
+                                              "stop":  "2026-12-04T10:06:50.0000000Z",
                                               "itemId":  "b0bd5e4d3bc1b6e8bf514feea3ca14b6",
                                               "poster":  "http://127.0.0.1:8096/Items/b0bd5e4d3bc1b6e8bf514feea3ca14b6/Images/Primary",
                                               "description":  null,
@@ -602,7 +602,7 @@
                                                 {
                                                     "title":  "Never 3Nding",
                                                     "start":  "2026-12-04T10:04:38.0000000Z",
-                                                    "stop":  "2026-12-04T10:23:00.0000000Z",
+                                                    "stop":  "2026-12-04T10:06:50.0000000Z",
                                                     "itemId":  "b0bd5e4d3bc1b6e8bf514feea3ca14b6",
                                                     "poster":  "http://127.0.0.1:8096/Items/b0bd5e4d3bc1b6e8bf514feea3ca14b6/Images/Primary",
                                                     "description":  null,
@@ -611,7 +611,7 @@
                                                 {
                                                     "title":  "Ninja Now",
                                                     "start":  "2026-12-04T10:06:50.0000000Z",
-                                                    "stop":  "2026-12-04T10:39:01.0000000Z",
+                                                    "stop":  "2026-12-04T10:07:32.0000000Z",
                                                     "itemId":  "f25fab92641c380c3ad5f0e4bd8f564f",
                                                     "poster":  "http://127.0.0.1:8096/Items/f25fab92641c380c3ad5f0e4bd8f564f/Images/Primary",
                                                     "description":  null,
@@ -620,7 +620,7 @@
                                                 {
                                                     "title":  "SSBI4649",
                                                     "start":  "2026-12-04T10:07:32.0000000Z",
-                                                    "stop":  "2026-12-04T10:32:03.0000000Z",
+                                                    "stop":  "2026-12-04T10:27:02.0000000Z",
                                                     "itemId":  null,
                                                     "poster":  null,
                                                     "description":  null,
@@ -638,7 +638,7 @@
                                                 {
                                                     "title":  "0Ld Sc00L",
                                                     "start":  "2026-12-04T10:09:49.0000000Z",
-                                                    "stop":  "2026-12-04T10:34:03.0000000Z",
+                                                    "stop":  "2026-12-04T10:19:10.0000000Z",
                                                     "itemId":  "1cfb20978adb7b78ed63d2c4e73b3499",
                                                     "poster":  "http://127.0.0.1:8096/Items/1cfb20978adb7b78ed63d2c4e73b3499/Images/Primary",
                                                     "description":  null,
@@ -647,7 +647,7 @@
                                                 {
                                                     "title":  "After H0uRs",
                                                     "start":  "2026-12-04T10:10:37.0000000Z",
-                                                    "stop":  "2026-12-04T10:52:05.0000000Z",
+                                                    "stop":  "2026-12-04T10:19:59.0000000Z",
                                                     "itemId":  "150bbae732cd647eeed3060cd67b032f",
                                                     "poster":  "http://127.0.0.1:8096/Items/150bbae732cd647eeed3060cd67b032f/Images/Primary",
                                                     "description":  null,
@@ -656,7 +656,7 @@
                                                 {
                                                     "title":  "Ass Kicker Bruce",
                                                     "start":  "2026-12-04T10:11:26.0000000Z",
-                                                    "stop":  "2026-12-04T11:05:34.0000000Z",
+                                                    "stop":  "2026-12-04T10:25:55.0000000Z",
                                                     "itemId":  "96ef399026bee200d406b0d57e3e2b4c",
                                                     "poster":  "http://127.0.0.1:8096/Items/96ef399026bee200d406b0d57e3e2b4c/Images/Primary",
                                                     "description":  null,
@@ -665,7 +665,7 @@
                                                 {
                                                     "title":  "Biggie Mobbing",
                                                     "start":  "2026-12-04T10:17:22.0000000Z",
-                                                    "stop":  "2026-12-04T10:18:03.0000000Z",
+                                                    "stop":  "2026-12-04T10:45:23.0000000Z",
                                                     "itemId":  "ea55dc3bb77329e31430bf9c8f091753",
                                                     "poster":  "http://127.0.0.1:8096/Items/ea55dc3bb77329e31430bf9c8f091753/Images/Primary",
                                                     "description":  null,
