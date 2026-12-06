@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-06T23:00:25.4904877Z",
+    "updated":  "2026-12-06T23:01:17.4552565Z",
     "channels":  {
                      "1":  {
                                "number":  1,
@@ -227,7 +227,7 @@
                                                 {
                                                     "title":  "Rambo First Blood",
                                                     "start":  "2026-12-07T02:09:14.0000000Z",
-                                                    "stop":  "2026-12-07T03:42:44.0000000Z",
+                                                    "stop":  "2026-12-07T03:42:24.0000000Z",
                                                     "itemId":  null,
                                                     "poster":  null,
                                                     "description":  null,
@@ -236,7 +236,7 @@
                                                 {
                                                     "title":  "Commando",
                                                     "start":  "2026-12-07T03:42:24.0000000Z",
-                                                    "stop":  "2026-12-07T05:12:37.0000000Z",
+                                                    "stop":  "2026-12-07T05:12:57.0000000Z",
                                                     "itemId":  "4d57925cf6d4f5a046509bad0a68d29f",
                                                     "poster":  "http://127.0.0.1:8096/Items/4d57925cf6d4f5a046509bad0a68d29f/Images/Primary",
                                                     "description":  "John Matrix, the former leader of a special commando strike force that always got the toughest jobs done, is forced back into action when his young daughter is kidnapped. To find her, Matrix has to fight his way through an array of punks, killers, one of his former commandos, and a fully equipped private army. With the help of a feisty stewardess and an old friend, Matrix has only a few hours to overcome his greatest challenge: finding his daughter before she\u0027s killed.",
@@ -272,7 +272,7 @@
                                                 {
                                                     "title":  "Bourne Supremacy",
                                                     "start":  "2026-12-07T10:11:26.0000000Z",
-                                                    "stop":  "2026-12-07T12:00:19.0000000Z",
+                                                    "stop":  "2026-12-07T11:59:59.0000000Z",
                                                     "itemId":  "031faf0da71af121647ff2d37294b07a",
                                                     "poster":  "http://127.0.0.1:8096/Items/031faf0da71af121647ff2d37294b07a/Images/Primary",
                                                     "description":  "A CIA operation to purchase classified Russian documents is blown by a rival agent, who then shows up in the sleepy seaside village where Bourne and Marie have been living. The pair run for their lives and Bourne, who promised retaliation should anyone from his former life attempt contact, is forced to once again take up his life as a trained assassin to survive.",
@@ -281,7 +281,7 @@
                                                 {
                                                     "title":  "BATMAN BEGINS",
                                                     "start":  "2026-12-07T11:59:59.0000000Z",
-                                                    "stop":  "2026-12-07T14:20:00.0000000Z",
+                                                    "stop":  "2026-12-07T14:20:20.0000000Z",
                                                     "itemId":  "40cf44019306b29674462340007b5e1a",
                                                     "poster":  "http://127.0.0.1:8096/Items/40cf44019306b29674462340007b5e1a/Images/Primary",
                                                     "description":  "Driven by tragedy, billionaire Bruce Wayne dedicates his life to uncovering and defeating the corruption that plagues his home, Gotham City.  Unable to work within the system, he instead creates a new identity, a symbol of fear for the criminal underworld - The Batman.",
@@ -581,18 +581,18 @@
                                "number":  7,
                                "name":  "FIRMELAB MIXTAPE",
                                "nowPlaying":  {
-                                                  "title":  "After H0uRs",
-                                                  "start":  "2026-12-06T22:40:41.0000000Z",
-                                                  "stop":  "2026-12-06T23:18:43.0000000Z",
-                                                  "itemId":  "150bbae732cd647eeed3060cd67b032f",
-                                                  "poster":  "http://127.0.0.1:8096/Items/150bbae732cd647eeed3060cd67b032f/Images/Primary",
+                                                  "title":  "Oz",
+                                                  "start":  "2026-12-06T22:59:43.0000000Z",
+                                                  "stop":  "2026-12-06T23:10:01.0000000Z",
+                                                  "itemId":  "f332ba1673f9273e5349cd38b640cf51",
+                                                  "poster":  "http://127.0.0.1:8096/Items/f332ba1673f9273e5349cd38b640cf51/Images/Primary",
                                                   "description":  null,
-                                                  "year":  null
+                                                  "year":  2026
                                               },
                                "upNext":  {
                                               "title":  "BloodJoke",
                                               "start":  "2026-12-06T23:01:24.0000000Z",
-                                              "stop":  "2026-12-06T23:34:28.0000000Z",
+                                              "stop":  "2026-12-06T23:03:00.0000000Z",
                                               "itemId":  "ab147d9166b415b8684bbdb5457ea0c3",
                                               "poster":  "http://127.0.0.1:8096/Items/ab147d9166b415b8684bbdb5457ea0c3/Images/Primary",
                                               "description":  null,
@@ -602,7 +602,7 @@
                                                 {
                                                     "title":  "BloodJoke",
                                                     "start":  "2026-12-06T23:01:24.0000000Z",
-                                                    "stop":  "2026-12-06T23:34:28.0000000Z",
+                                                    "stop":  "2026-12-06T23:03:00.0000000Z",
                                                     "itemId":  "ab147d9166b415b8684bbdb5457ea0c3",
                                                     "poster":  "http://127.0.0.1:8096/Items/ab147d9166b415b8684bbdb5457ea0c3/Images/Primary",
                                                     "description":  null,
@@ -611,7 +611,7 @@
                                                 {
                                                     "title":  "Carrito",
                                                     "start":  "2026-12-06T23:03:05.0000000Z",
-                                                    "stop":  "2026-12-06T23:34:25.0000000Z",
+                                                    "stop":  "2026-12-06T23:10:44.0000000Z",
                                                     "itemId":  "ed83754111f4ed370a338cab8345534d",
                                                     "poster":  "http://127.0.0.1:8096/Items/ed83754111f4ed370a338cab8345534d/Images/Primary",
                                                     "description":  null,
@@ -629,7 +629,7 @@
                                                 {
                                                     "title":  "DnBaPCsht",
                                                     "start":  "2026-12-06T23:11:49.0000000Z",
-                                                    "stop":  "2026-12-06T23:36:01.0000000Z",
+                                                    "stop":  "2026-12-06T23:31:28.0000000Z",
                                                     "itemId":  "d2296bca99a831548bbada0bb3bac719",
                                                     "poster":  "http://127.0.0.1:8096/Items/d2296bca99a831548bbada0bb3bac719/Images/Primary",
                                                     "description":  null,
@@ -638,7 +638,7 @@
                                                 {
                                                     "title":  "Duende",
                                                     "start":  "2026-12-06T23:12:47.0000000Z",
-                                                    "stop":  "2026-12-06T23:54:35.0000000Z",
+                                                    "stop":  "2026-12-06T23:14:29.0000000Z",
                                                     "itemId":  "80d6feb8f0c835e935a80db3275c5412",
                                                     "poster":  "http://127.0.0.1:8096/Items/80d6feb8f0c835e935a80db3275c5412/Images/Primary",
                                                     "description":  null,
@@ -647,7 +647,7 @@
                                                 {
                                                     "title":  "JamminG",
                                                     "start":  "2026-12-06T23:14:29.0000000Z",
-                                                    "stop":  "2026-12-07T00:06:32.0000000Z",
+                                                    "stop":  "2026-12-06T23:26:59.0000000Z",
                                                     "itemId":  "b2cecf0dccc5ae5acdccd615e14dc5a3",
                                                     "poster":  "http://127.0.0.1:8096/Items/b2cecf0dccc5ae5acdccd615e14dc5a3/Images/Primary",
                                                     "description":  null,
@@ -656,7 +656,7 @@
                                                 {
                                                     "title":  "Never 3Nding",
                                                     "start":  "2026-12-06T23:18:26.0000000Z",
-                                                    "stop":  "2026-12-06T23:20:38.0000000Z",
+                                                    "stop":  "2026-12-06T23:29:11.0000000Z",
                                                     "itemId":  "b0bd5e4d3bc1b6e8bf514feea3ca14b6",
                                                     "poster":  "http://127.0.0.1:8096/Items/b0bd5e4d3bc1b6e8bf514feea3ca14b6/Images/Primary",
                                                     "description":  null,
@@ -665,7 +665,7 @@
                                                 {
                                                     "title":  "Ninja Now",
                                                     "start":  "2026-12-06T23:20:38.0000000Z",
-                                                    "stop":  "2026-12-06T23:58:12.0000000Z",
+                                                    "stop":  "2026-12-06T23:29:53.0000000Z",
                                                     "itemId":  "f25fab92641c380c3ad5f0e4bd8f564f",
                                                     "poster":  "http://127.0.0.1:8096/Items/f25fab92641c380c3ad5f0e4bd8f564f/Images/Primary",
                                                     "description":  null,
