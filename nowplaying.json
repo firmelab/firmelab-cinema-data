@@ -1,37 +1,28 @@
 {
-    "updated":  "2026-12-06T03:28:14.7916154Z",
+    "updated":  "2026-12-06T03:29:18.8936489Z",
     "channels":  {
                      "1":  {
                                "number":  1,
                                "name":  "FIRMELAB CINEMA",
                                "nowPlaying":  {
-                                                  "title":  "Predator",
-                                                  "start":  "2026-12-06T01:42:29.0000000Z",
-                                                  "stop":  "2026-12-06T03:29:15.0000000Z",
-                                                  "itemId":  "9745bbd80aedfd3750130547f37af704",
-                                                  "poster":  "http://127.0.0.1:8096/Items/9745bbd80aedfd3750130547f37af704/Images/Primary",
-                                                  "description":  "A team of elite commandos on a secret mission in a Central American jungle come to find themselves hunted by an extraterrestrial warrior.",
-                                                  "year":  1987
+                                                  "title":  "Bourne Supremacy",
+                                                  "start":  "2026-12-06T03:29:15.0000000Z",
+                                                  "stop":  "2026-12-06T05:17:57.0000000Z",
+                                                  "itemId":  "031faf0da71af121647ff2d37294b07a",
+                                                  "poster":  "http://127.0.0.1:8096/Items/031faf0da71af121647ff2d37294b07a/Images/Primary",
+                                                  "description":  "A CIA operation to purchase classified Russian documents is blown by a rival agent, who then shows up in the sleepy seaside village where Bourne and Marie have been living. The pair run for their lives and Bourne, who promised retaliation should anyone from his former life attempt contact, is forced to once again take up his life as a trained assassin to survive.",
+                                                  "year":  2004
                                               },
                                "upNext":  {
-                                              "title":  "Bourne Supremacy",
-                                              "start":  "2026-12-06T03:29:15.0000000Z",
-                                              "stop":  "2026-12-06T05:17:57.0000000Z",
-                                              "itemId":  "031faf0da71af121647ff2d37294b07a",
-                                              "poster":  "http://127.0.0.1:8096/Items/031faf0da71af121647ff2d37294b07a/Images/Primary",
-                                              "description":  "A CIA operation to purchase classified Russian documents is blown by a rival agent, who then shows up in the sleepy seaside village where Bourne and Marie have been living. The pair run for their lives and Bourne, who promised retaliation should anyone from his former life attempt contact, is forced to once again take up his life as a trained assassin to survive.",
-                                              "year":  2004
+                                              "title":  "The Patriot",
+                                              "start":  "2026-12-06T05:17:57.0000000Z",
+                                              "stop":  "2026-12-06T08:02:56.0000000Z",
+                                              "itemId":  "17b673273650da7e33ae51350e123fb0",
+                                              "poster":  "http://127.0.0.1:8096/Items/17b673273650da7e33ae51350e123fb0/Images/Primary",
+                                              "description":  "After proving himself on the field of battle in the French and Indian War, Benjamin Martin wants nothing more to do with such things, preferring the simple life of a farmer. But when his son Gabriel enlists in the army to defend their new nation, America, against the British, Benjamin reluctantly returns to his old life to protect his son.",
+                                              "year":  2000
                                           },
                                "upcoming":  [
-                                                {
-                                                    "title":  "Bourne Supremacy",
-                                                    "start":  "2026-12-06T03:29:15.0000000Z",
-                                                    "stop":  "2026-12-06T05:17:57.0000000Z",
-                                                    "itemId":  "031faf0da71af121647ff2d37294b07a",
-                                                    "poster":  "http://127.0.0.1:8096/Items/031faf0da71af121647ff2d37294b07a/Images/Primary",
-                                                    "description":  "A CIA operation to purchase classified Russian documents is blown by a rival agent, who then shows up in the sleepy seaside village where Bourne and Marie have been living. The pair run for their lives and Bourne, who promised retaliation should anyone from his former life attempt contact, is forced to once again take up his life as a trained assassin to survive.",
-                                                    "year":  2004
-                                                },
                                                 {
                                                     "title":  "The Patriot",
                                                     "start":  "2026-12-06T05:17:57.0000000Z",
@@ -90,6 +81,15 @@
                                                     "title":  "Kickboxer-B1_t00",
                                                     "start":  "2026-12-06T17:19:26.0000000Z",
                                                     "stop":  "2026-12-06T18:57:09.0000000Z",
+                                                    "itemId":  null,
+                                                    "poster":  null,
+                                                    "description":  null,
+                                                    "year":  null
+                                                },
+                                                {
+                                                    "title":  "The 6th Day-A5_t00",
+                                                    "start":  "2026-12-06T18:57:09.0000000Z",
+                                                    "stop":  "2026-12-06T21:00:54.0000000Z",
                                                     "itemId":  null,
                                                     "poster":  null,
                                                     "description":  null,
@@ -581,13 +581,13 @@
                                "number":  7,
                                "name":  "FIRMELAB MIXTAPE",
                                "nowPlaying":  {
-                                                  "title":  "Mr J-Carry",
-                                                  "start":  "2026-12-06T03:09:07.0000000Z",
-                                                  "stop":  "2026-12-06T03:28:55.0000000Z",
-                                                  "itemId":  "56c94066e018711311e81d6a3f6cc139",
-                                                  "poster":  "http://127.0.0.1:8096/Items/56c94066e018711311e81d6a3f6cc139/Images/Primary",
+                                                  "title":  "MrPayo",
+                                                  "start":  "2026-12-06T03:17:46.0000000Z",
+                                                  "stop":  "2026-12-06T03:46:28.0000000Z",
+                                                  "itemId":  "0b12be9ee205d9ce9424ae1a99da0987",
+                                                  "poster":  "http://127.0.0.1:8096/Items/0b12be9ee205d9ce9424ae1a99da0987/Images/Primary",
                                                   "description":  null,
-                                                  "year":  2026
+                                                  "year":  null
                                               },
                                "upNext":  {
                                               "title":  "Dancing Cobra",
