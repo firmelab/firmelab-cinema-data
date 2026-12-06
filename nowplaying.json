@@ -1,37 +1,28 @@
 {
-    "updated":  "2026-12-06T18:56:20.7776441Z",
+    "updated":  "2026-12-06T18:57:16.1094159Z",
     "channels":  {
                      "1":  {
                                "number":  1,
                                "name":  "FIRMELAB CINEMA",
                                "nowPlaying":  {
-                                                  "title":  "Kickboxer-B1_t00",
-                                                  "start":  "2026-12-06T17:19:26.0000000Z",
-                                                  "stop":  "2026-12-06T18:57:09.0000000Z",
+                                                  "title":  "The 6th Day-A5_t00",
+                                                  "start":  "2026-12-06T18:57:09.0000000Z",
+                                                  "stop":  "2026-12-06T21:00:54.0000000Z",
                                                   "itemId":  null,
                                                   "poster":  null,
                                                   "description":  null,
                                                   "year":  null
                                               },
                                "upNext":  {
-                                              "title":  "The 6th Day-A5_t00",
-                                              "start":  "2026-12-06T18:57:09.0000000Z",
-                                              "stop":  "2026-12-06T21:00:54.0000000Z",
-                                              "itemId":  null,
-                                              "poster":  null,
-                                              "description":  null,
-                                              "year":  null
+                                              "title":  "The Blob",
+                                              "start":  "2026-12-06T21:00:54.0000000Z",
+                                              "stop":  "2026-12-06T22:36:06.0000000Z",
+                                              "itemId":  "5dc1ff349ca7c8caaf1ecfe4f830a683",
+                                              "poster":  "http://127.0.0.1:8096/Items/5dc1ff349ca7c8caaf1ecfe4f830a683/Images/Primary",
+                                              "description":  "In Arborville, California, three high school students try to protect their hometown from a gelatinous alien life form that engulfs everything it touches.",
+                                              "year":  1988
                                           },
                                "upcoming":  [
-                                                {
-                                                    "title":  "The 6th Day-A5_t00",
-                                                    "start":  "2026-12-06T18:57:09.0000000Z",
-                                                    "stop":  "2026-12-06T21:00:54.0000000Z",
-                                                    "itemId":  null,
-                                                    "poster":  null,
-                                                    "description":  null,
-                                                    "year":  null
-                                                },
                                                 {
                                                     "title":  "The Blob",
                                                     "start":  "2026-12-06T21:00:54.0000000Z",
@@ -94,6 +85,15 @@
                                                     "poster":  null,
                                                     "description":  null,
                                                     "year":  null
+                                                },
+                                                {
+                                                    "title":  "ROBOCOP 2",
+                                                    "start":  "2026-12-07T10:47:44.0000000Z",
+                                                    "stop":  "2026-12-07T12:44:36.0000000Z",
+                                                    "itemId":  "ed168cd8ea7f8fe92d65fc7fcafe4ce2",
+                                                    "poster":  "http://127.0.0.1:8096/Items/ed168cd8ea7f8fe92d65fc7fcafe4ce2/Images/Primary",
+                                                    "description":  "After a successful deployment of the RoboCop Law Enforcement unit, OCP sees its goal of urban pacification come closer and closer, but as this develops, a new narcotic known as \"Nuke\" invades the streets led by God-delirious leader Cane. As this menace grows, it may prove to be too much for Murphy to handle. OCP tries to replicate the success of the first unit, but ends up with failed prototypes with suicidal issues... until Dr. Faxx, a scientist straying away from OCP\u0027s path, uses Cane as the new subject for the RoboCop 2 project, a living God.",
+                                                    "year":  1990
                                                 }
                                             ]
                            },
