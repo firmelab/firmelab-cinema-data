@@ -1,37 +1,28 @@
 {
-    "updated":  "2026-12-06T17:19:15.2973904Z",
+    "updated":  "2026-12-06T17:20:15.3097569Z",
     "channels":  {
                      "1":  {
                                "number":  1,
                                "name":  "FIRMELAB CINEMA",
                                "nowPlaying":  {
-                                                  "title":  "WISHMASTER part 2",
-                                                  "start":  "2026-12-06T15:43:14.0000000Z",
-                                                  "stop":  "2026-12-06T17:19:26.0000000Z",
+                                                  "title":  "Kickboxer-B1_t00",
+                                                  "start":  "2026-12-06T17:19:26.0000000Z",
+                                                  "stop":  "2026-12-06T18:57:09.0000000Z",
                                                   "itemId":  null,
                                                   "poster":  null,
                                                   "description":  null,
                                                   "year":  null
                                               },
                                "upNext":  {
-                                              "title":  "Kickboxer-B1_t00",
-                                              "start":  "2026-12-06T17:19:26.0000000Z",
-                                              "stop":  "2026-12-06T18:57:09.0000000Z",
+                                              "title":  "The 6th Day-A5_t00",
+                                              "start":  "2026-12-06T18:57:09.0000000Z",
+                                              "stop":  "2026-12-06T21:00:54.0000000Z",
                                               "itemId":  null,
                                               "poster":  null,
                                               "description":  null,
                                               "year":  null
                                           },
                                "upcoming":  [
-                                                {
-                                                    "title":  "Kickboxer-B1_t00",
-                                                    "start":  "2026-12-06T17:19:26.0000000Z",
-                                                    "stop":  "2026-12-06T18:57:09.0000000Z",
-                                                    "itemId":  null,
-                                                    "poster":  null,
-                                                    "description":  null,
-                                                    "year":  null
-                                                },
                                                 {
                                                     "title":  "The 6th Day-A5_t00",
                                                     "start":  "2026-12-06T18:57:09.0000000Z",
@@ -90,6 +81,15 @@
                                                     "title":  "Resident Evil- Apocalypse",
                                                     "start":  "2026-12-07T06:39:13.0000000Z",
                                                     "stop":  "2026-12-07T08:13:11.0000000Z",
+                                                    "itemId":  null,
+                                                    "poster":  null,
+                                                    "description":  null,
+                                                    "year":  null
+                                                },
+                                                {
+                                                    "title":  "Jacky Brown",
+                                                    "start":  "2026-12-07T08:13:11.0000000Z",
+                                                    "stop":  "2026-12-07T10:47:44.0000000Z",
                                                     "itemId":  null,
                                                     "poster":  null,
                                                     "description":  null,
