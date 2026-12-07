@@ -1,37 +1,28 @@
 {
-    "updated":  "2026-12-07T10:47:15.8390220Z",
+    "updated":  "2026-12-07T10:48:16.2229016Z",
     "channels":  {
                      "1":  {
                                "number":  1,
                                "name":  "FIRMELAB CINEMA",
                                "nowPlaying":  {
-                                                  "title":  "Jacky Brown",
-                                                  "start":  "2026-12-07T08:13:11.0000000Z",
-                                                  "stop":  "2026-12-07T10:47:44.0000000Z",
-                                                  "itemId":  null,
-                                                  "poster":  null,
-                                                  "description":  null,
-                                                  "year":  null
+                                                  "title":  "ROBOCOP 2",
+                                                  "start":  "2026-12-07T10:47:44.0000000Z",
+                                                  "stop":  "2026-12-07T12:44:36.0000000Z",
+                                                  "itemId":  "ed168cd8ea7f8fe92d65fc7fcafe4ce2",
+                                                  "poster":  "http://127.0.0.1:8096/Items/ed168cd8ea7f8fe92d65fc7fcafe4ce2/Images/Primary",
+                                                  "description":  "After a successful deployment of the RoboCop Law Enforcement unit, OCP sees its goal of urban pacification come closer and closer, but as this develops, a new narcotic known as \"Nuke\" invades the streets led by God-delirious leader Cane. As this menace grows, it may prove to be too much for Murphy to handle. OCP tries to replicate the success of the first unit, but ends up with failed prototypes with suicidal issues... until Dr. Faxx, a scientist straying away from OCP\u0027s path, uses Cane as the new subject for the RoboCop 2 project, a living God.",
+                                                  "year":  1990
                                               },
                                "upNext":  {
-                                              "title":  "ROBOCOP 2",
-                                              "start":  "2026-12-07T10:47:44.0000000Z",
-                                              "stop":  "2026-12-07T12:44:36.0000000Z",
-                                              "itemId":  "ed168cd8ea7f8fe92d65fc7fcafe4ce2",
-                                              "poster":  "http://127.0.0.1:8096/Items/ed168cd8ea7f8fe92d65fc7fcafe4ce2/Images/Primary",
-                                              "description":  "After a successful deployment of the RoboCop Law Enforcement unit, OCP sees its goal of urban pacification come closer and closer, but as this develops, a new narcotic known as \"Nuke\" invades the streets led by God-delirious leader Cane. As this menace grows, it may prove to be too much for Murphy to handle. OCP tries to replicate the success of the first unit, but ends up with failed prototypes with suicidal issues... until Dr. Faxx, a scientist straying away from OCP\u0027s path, uses Cane as the new subject for the RoboCop 2 project, a living God.",
-                                              "year":  1990
+                                              "title":  "Brave Heart",
+                                              "start":  "2026-12-07T12:44:36.0000000Z",
+                                              "stop":  "2026-12-07T15:42:27.0000000Z",
+                                              "itemId":  null,
+                                              "poster":  null,
+                                              "description":  null,
+                                              "year":  null
                                           },
                                "upcoming":  [
-                                                {
-                                                    "title":  "ROBOCOP 2",
-                                                    "start":  "2026-12-07T10:47:44.0000000Z",
-                                                    "stop":  "2026-12-07T12:44:36.0000000Z",
-                                                    "itemId":  "ed168cd8ea7f8fe92d65fc7fcafe4ce2",
-                                                    "poster":  "http://127.0.0.1:8096/Items/ed168cd8ea7f8fe92d65fc7fcafe4ce2/Images/Primary",
-                                                    "description":  "After a successful deployment of the RoboCop Law Enforcement unit, OCP sees its goal of urban pacification come closer and closer, but as this develops, a new narcotic known as \"Nuke\" invades the streets led by God-delirious leader Cane. As this menace grows, it may prove to be too much for Murphy to handle. OCP tries to replicate the success of the first unit, but ends up with failed prototypes with suicidal issues... until Dr. Faxx, a scientist straying away from OCP\u0027s path, uses Cane as the new subject for the RoboCop 2 project, a living God.",
-                                                    "year":  1990
-                                                },
                                                 {
                                                     "title":  "Brave Heart",
                                                     "start":  "2026-12-07T12:44:36.0000000Z",
@@ -94,6 +85,15 @@
                                                     "poster":  "http://127.0.0.1:8096/Items/f06f1c3339ca4b03a2778cabeda70a50/Images/Primary",
                                                     "description":  "Life for former United Nations investigator Gerry Lane and his family seems content. Suddenly, the world is plagued by a mysterious infection turning whole human populations into rampaging mindless zombies. After barely escaping the chaos, Lane is persuaded to go on a mission to investigate this disease. What follows is a perilous trek around the world where Lane must brave horrific dangers and long odds to find answers before human civilization falls.",
                                                     "year":  2013
+                                                },
+                                                {
+                                                    "title":  "Blade II",
+                                                    "start":  "2026-12-08T02:30:16.0000000Z",
+                                                    "stop":  "2026-12-08T04:27:16.0000000Z",
+                                                    "itemId":  "74e7a571bdb0578b253598a3f8b45f12",
+                                                    "poster":  "http://127.0.0.1:8096/Items/74e7a571bdb0578b253598a3f8b45f12/Images/Primary",
+                                                    "description":  "Blade forms an uneasy alliance with the vampire council in order to combat the Reapers, who are feeding on vampires.",
+                                                    "year":  2002
                                                 }
                                             ]
                            },
@@ -581,11 +581,11 @@
                                "number":  7,
                                "name":  "FIRMELAB MIXTAPE",
                                "nowPlaying":  {
-                                                  "title":  "0Ld Sc00L",
-                                                  "start":  "2026-12-07T10:19:39.0000000Z",
-                                                  "stop":  "2026-12-07T10:47:47.0000000Z",
-                                                  "itemId":  "1cfb20978adb7b78ed63d2c4e73b3499",
-                                                  "poster":  "http://127.0.0.1:8096/Items/1cfb20978adb7b78ed63d2c4e73b3499/Images/Primary",
+                                                  "title":  "BloodJoke",
+                                                  "start":  "2026-12-07T10:41:11.0000000Z",
+                                                  "stop":  "2026-12-07T11:19:59.0000000Z",
+                                                  "itemId":  "ab147d9166b415b8684bbdb5457ea0c3",
+                                                  "poster":  "http://127.0.0.1:8096/Items/ab147d9166b415b8684bbdb5457ea0c3/Images/Primary",
                                                   "description":  null,
                                                   "year":  null
                                               },
