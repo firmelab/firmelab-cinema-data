@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-07T05:39:15.1627567Z",
+    "updated":  "2026-12-07T05:40:15.2094200Z",
     "channels":  {
                      "1":  {
                                "number":  1,
@@ -101,33 +101,24 @@
                                "number":  2,
                                "name":  "HELLA HORROR",
                                "nowPlaying":  {
-                                                  "title":  "Critters 3",
-                                                  "start":  "2026-12-07T04:14:42.0000000Z",
-                                                  "stop":  "2026-12-07T05:39:27.0000000Z",
-                                                  "itemId":  "f9168c1a730f0cc71fd31a7f22c4663f",
-                                                  "poster":  "http://127.0.0.1:8096/Items/f9168c1a730f0cc71fd31a7f22c4663f/Images/Primary",
-                                                  "description":  "As fanged, furious furballs viciously invade an L.A. apartment building and sink their teeth into the low-rent tenants, Josh leads the battle to beat back the conniving critters and save the planet.",
-                                                  "year":  1991
+                                                  "title":  "DEMON KNIGHT",
+                                                  "start":  "2026-12-07T05:39:27.0000000Z",
+                                                  "stop":  "2026-12-07T07:11:50.0000000Z",
+                                                  "itemId":  "a5a1f15c45eb562ac5f7621a94c12742",
+                                                  "poster":  "http://127.0.0.1:8096/Items/a5a1f15c45eb562ac5f7621a94c12742/Images/Primary",
+                                                  "description":  "Ex-soldier Frank Brayker is the guardian of an ancient key that can unlock tremendous evil; the sinister Collector is a demon who wants the key so he can initiate the apocalypse. On the run from wicked mercenaries for almost 90 years, Brayker finally stops in at a boarding house in New Mexico where — with the help of its residents — he plans to face off against the Collector and his band of ghouls, preventing them from ever seizing the key.",
+                                                  "year":  1995
                                               },
                                "upNext":  {
-                                              "title":  "DEMON KNIGHT",
-                                              "start":  "2026-12-07T05:39:27.0000000Z",
-                                              "stop":  "2026-12-07T07:11:50.0000000Z",
-                                              "itemId":  "a5a1f15c45eb562ac5f7621a94c12742",
-                                              "poster":  "http://127.0.0.1:8096/Items/a5a1f15c45eb562ac5f7621a94c12742/Images/Primary",
-                                              "description":  "Ex-soldier Frank Brayker is the guardian of an ancient key that can unlock tremendous evil; the sinister Collector is a demon who wants the key so he can initiate the apocalypse. On the run from wicked mercenaries for almost 90 years, Brayker finally stops in at a boarding house in New Mexico where — with the help of its residents — he plans to face off against the Collector and his band of ghouls, preventing them from ever seizing the key.",
-                                              "year":  1995
+                                              "title":  "B1_t00",
+                                              "start":  "2026-12-07T07:11:50.0000000Z",
+                                              "stop":  "2026-12-07T09:10:54.0000000Z",
+                                              "itemId":  null,
+                                              "poster":  null,
+                                              "description":  null,
+                                              "year":  null
                                           },
                                "upcoming":  [
-                                                {
-                                                    "title":  "DEMON KNIGHT",
-                                                    "start":  "2026-12-07T05:39:27.0000000Z",
-                                                    "stop":  "2026-12-07T07:11:50.0000000Z",
-                                                    "itemId":  "a5a1f15c45eb562ac5f7621a94c12742",
-                                                    "poster":  "http://127.0.0.1:8096/Items/a5a1f15c45eb562ac5f7621a94c12742/Images/Primary",
-                                                    "description":  "Ex-soldier Frank Brayker is the guardian of an ancient key that can unlock tremendous evil; the sinister Collector is a demon who wants the key so he can initiate the apocalypse. On the run from wicked mercenaries for almost 90 years, Brayker finally stops in at a boarding house in New Mexico where — with the help of its residents — he plans to face off against the Collector and his band of ghouls, preventing them from ever seizing the key.",
-                                                    "year":  1995
-                                                },
                                                 {
                                                     "title":  "B1_t00",
                                                     "start":  "2026-12-07T07:11:50.0000000Z",
@@ -190,6 +181,15 @@
                                                     "poster":  "http://127.0.0.1:8096/Items/54493e812aba3ee1edef65108ed95c05/Images/Primary",
                                                     "description":  "Three bounty hunters from space fly back to the town of Grovers Bend, hoping to save local residents from a new batch of Critter eggs.",
                                                     "year":  1988
+                                                },
+                                                {
+                                                    "title":  "Dusk Till Dawn",
+                                                    "start":  "2026-12-07T19:25:04.0000000Z",
+                                                    "stop":  "2026-12-07T21:12:53.0000000Z",
+                                                    "itemId":  "648811d2182191a63ce32eb861ad9020",
+                                                    "poster":  "http://127.0.0.1:8096/Items/648811d2182191a63ce32eb861ad9020/Images/Primary",
+                                                    "description":  "After kidnapping a father and his two kids, the Gecko brothers head south to a seedy Mexican bar to hide out in safety, unaware of its notorious clientele.",
+                                                    "year":  1996
                                                 }
                                             ]
                            },
