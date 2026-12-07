@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-07T09:10:15.5382442Z",
+    "updated":  "2026-12-07T09:11:15.5599990Z",
     "channels":  {
                      "1":  {
                                "number":  1,
@@ -101,33 +101,24 @@
                                "number":  2,
                                "name":  "HELLA HORROR",
                                "nowPlaying":  {
-                                                  "title":  "B1_t00",
-                                                  "start":  "2026-12-07T07:11:50.0000000Z",
-                                                  "stop":  "2026-12-07T09:10:54.0000000Z",
-                                                  "itemId":  null,
-                                                  "poster":  null,
-                                                  "description":  null,
-                                                  "year":  null
+                                                  "title":  "Blade II",
+                                                  "start":  "2026-12-07T09:10:54.0000000Z",
+                                                  "stop":  "2026-12-07T11:07:44.0000000Z",
+                                                  "itemId":  "74e7a571bdb0578b253598a3f8b45f12",
+                                                  "poster":  "http://127.0.0.1:8096/Items/74e7a571bdb0578b253598a3f8b45f12/Images/Primary",
+                                                  "description":  "Blade forms an uneasy alliance with the vampire council in order to combat the Reapers, who are feeding on vampires.",
+                                                  "year":  2002
                                               },
                                "upNext":  {
-                                              "title":  "Blade II",
-                                              "start":  "2026-12-07T09:10:54.0000000Z",
-                                              "stop":  "2026-12-07T11:07:44.0000000Z",
-                                              "itemId":  "74e7a571bdb0578b253598a3f8b45f12",
-                                              "poster":  "http://127.0.0.1:8096/Items/74e7a571bdb0578b253598a3f8b45f12/Images/Primary",
-                                              "description":  "Blade forms an uneasy alliance with the vampire council in order to combat the Reapers, who are feeding on vampires.",
-                                              "year":  2002
+                                              "title":  "Resident Evil- Apocalypse",
+                                              "start":  "2026-12-07T11:07:44.0000000Z",
+                                              "stop":  "2026-12-07T12:41:33.0000000Z",
+                                              "itemId":  null,
+                                              "poster":  null,
+                                              "description":  null,
+                                              "year":  null
                                           },
                                "upcoming":  [
-                                                {
-                                                    "title":  "Blade II",
-                                                    "start":  "2026-12-07T09:10:54.0000000Z",
-                                                    "stop":  "2026-12-07T11:07:44.0000000Z",
-                                                    "itemId":  "74e7a571bdb0578b253598a3f8b45f12",
-                                                    "poster":  "http://127.0.0.1:8096/Items/74e7a571bdb0578b253598a3f8b45f12/Images/Primary",
-                                                    "description":  "Blade forms an uneasy alliance with the vampire council in order to combat the Reapers, who are feeding on vampires.",
-                                                    "year":  2002
-                                                },
                                                 {
                                                     "title":  "Resident Evil- Apocalypse",
                                                     "start":  "2026-12-07T11:07:44.0000000Z",
@@ -190,6 +181,15 @@
                                                     "poster":  null,
                                                     "description":  null,
                                                     "year":  null
+                                                },
+                                                {
+                                                    "title":  "The Blob",
+                                                    "start":  "2026-12-07T22:48:54.0000000Z",
+                                                    "stop":  "2026-12-08T00:23:54.0000000Z",
+                                                    "itemId":  "5dc1ff349ca7c8caaf1ecfe4f830a683",
+                                                    "poster":  "http://127.0.0.1:8096/Items/5dc1ff349ca7c8caaf1ecfe4f830a683/Images/Primary",
+                                                    "description":  "In Arborville, California, three high school students try to protect their hometown from a gelatinous alien life form that engulfs everything it touches.",
+                                                    "year":  1988
                                                 }
                                             ]
                            },
@@ -590,24 +590,15 @@
                                                   "year":  2026
                                               },
                                "upNext":  {
-                                              "title":  "MrPayo",
-                                              "start":  "2026-12-07T09:10:56.0000000Z",
-                                              "stop":  "2026-12-07T09:20:39.0000000Z",
-                                              "itemId":  "0b12be9ee205d9ce9424ae1a99da0987",
-                                              "poster":  "http://127.0.0.1:8096/Items/0b12be9ee205d9ce9424ae1a99da0987/Images/Primary",
+                                              "title":  "Oz",
+                                              "start":  "2026-12-07T09:12:01.0000000Z",
+                                              "stop":  "2026-12-07T09:22:20.0000000Z",
+                                              "itemId":  "f332ba1673f9273e5349cd38b640cf51",
+                                              "poster":  "http://127.0.0.1:8096/Items/f332ba1673f9273e5349cd38b640cf51/Images/Primary",
                                               "description":  null,
-                                              "year":  null
+                                              "year":  2026
                                           },
                                "upcoming":  [
-                                                {
-                                                    "title":  "MrPayo",
-                                                    "start":  "2026-12-07T09:10:56.0000000Z",
-                                                    "stop":  "2026-12-07T09:20:39.0000000Z",
-                                                    "itemId":  "0b12be9ee205d9ce9424ae1a99da0987",
-                                                    "poster":  "http://127.0.0.1:8096/Items/0b12be9ee205d9ce9424ae1a99da0987/Images/Primary",
-                                                    "description":  null,
-                                                    "year":  null
-                                                },
                                                 {
                                                     "title":  "Oz",
                                                     "start":  "2026-12-07T09:12:01.0000000Z",
@@ -670,6 +661,15 @@
                                                     "poster":  "http://127.0.0.1:8096/Items/b2cecf0dccc5ae5acdccd615e14dc5a3/Images/Primary",
                                                     "description":  null,
                                                     "year":  null
+                                                },
+                                                {
+                                                    "title":  "Never 3Nding",
+                                                    "start":  "2026-12-07T09:30:44.0000000Z",
+                                                    "stop":  "2026-12-07T09:32:56.0000000Z",
+                                                    "itemId":  "b0bd5e4d3bc1b6e8bf514feea3ca14b6",
+                                                    "poster":  "http://127.0.0.1:8096/Items/b0bd5e4d3bc1b6e8bf514feea3ca14b6/Images/Primary",
+                                                    "description":  null,
+                                                    "year":  2026
                                                 }
                                             ]
                            },
