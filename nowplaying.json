@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-08T07:00:20.1767834Z",
+    "updated":  "2026-12-08T07:01:15.2456452Z",
     "channels":  {
                      "1":  {
                                "number":  1,
@@ -227,7 +227,7 @@
                                                 {
                                                     "title":  "Bourne Identity",
                                                     "start":  "2026-12-08T09:42:33.0000000Z",
-                                                    "stop":  "2026-12-08T11:41:10.0000000Z",
+                                                    "stop":  "2026-12-08T11:40:50.0000000Z",
                                                     "itemId":  "ad22fba25f4ceaee407d76b5620443de",
                                                     "poster":  "http://127.0.0.1:8096/Items/ad22fba25f4ceaee407d76b5620443de/Images/Primary",
                                                     "description":  "Wounded to the brink of death and suffering from amnesia, Jason Bourne is rescued at sea by a fisherman. With nothing to go on but a Swiss bank account number, he starts to reconstruct his life, but finds that many people he encounters want him dead. However, Bourne realizes that he has the combat and mental skills of a world-class spy—but who does he work for?",
@@ -236,7 +236,7 @@
                                                 {
                                                     "title":  "Rambo First Blood",
                                                     "start":  "2026-12-08T11:40:50.0000000Z",
-                                                    "stop":  "2026-12-08T13:13:59.0000000Z",
+                                                    "stop":  "2026-12-08T13:14:19.0000000Z",
                                                     "itemId":  null,
                                                     "poster":  null,
                                                     "description":  null,
@@ -272,7 +272,7 @@
                                                 {
                                                     "title":  "John Wick",
                                                     "start":  "2026-12-08T18:01:48.0000000Z",
-                                                    "stop":  "2026-12-08T19:43:22.0000000Z",
+                                                    "stop":  "2026-12-08T19:43:02.0000000Z",
                                                     "itemId":  "84b70d75a3d957b57b02cf83796504a8",
                                                     "poster":  "http://127.0.0.1:8096/Items/84b70d75a3d957b57b02cf83796504a8/Images/Primary",
                                                     "description":  "Ex-hitman John Wick comes out of retirement to track down the gangsters that took everything from him.",
@@ -281,7 +281,7 @@
                                                 {
                                                     "title":  "Bourne Supremacy",
                                                     "start":  "2026-12-08T19:43:02.0000000Z",
-                                                    "stop":  "2026-12-08T21:31:34.0000000Z",
+                                                    "stop":  "2026-12-08T21:31:54.0000000Z",
                                                     "itemId":  "031faf0da71af121647ff2d37294b07a",
                                                     "poster":  "http://127.0.0.1:8096/Items/031faf0da71af121647ff2d37294b07a/Images/Primary",
                                                     "description":  "A CIA operation to purchase classified Russian documents is blown by a rival agent, who then shows up in the sleepy seaside village where Bourne and Marie have been living. The pair run for their lives and Bourne, who promised retaliation should anyone from his former life attempt contact, is forced to once again take up his life as a trained assassin to survive.",
@@ -581,37 +581,28 @@
                                "number":  7,
                                "name":  "FIRMELAB MIXTAPE",
                                "nowPlaying":  {
-                                                  "title":  "SSBI4649",
-                                                  "start":  "2026-12-08T06:41:58.0000000Z",
-                                                  "stop":  "2026-12-08T07:20:00.0000000Z",
+                                                  "title":  "FL MIXTAPE",
+                                                  "start":  "2026-12-08T07:00:00.0000000Z",
+                                                  "stop":  "2026-12-08T07:09:26.0000000Z",
                                                   "itemId":  null,
                                                   "poster":  null,
                                                   "description":  null,
                                                   "year":  null
                                               },
                                "upNext":  {
-                                              "title":  "COKCE6139",
-                                              "start":  "2026-12-08T07:00:49.0000000Z",
-                                              "stop":  "2026-12-08T07:34:28.0000000Z",
-                                              "itemId":  "a2ab4a36aa1ebefb308c38359f8d0a4c",
-                                              "poster":  "http://127.0.0.1:8096/Items/a2ab4a36aa1ebefb308c38359f8d0a4c/Images/Primary",
+                                              "title":  "MrPayo",
+                                              "start":  "2026-12-08T07:03:00.0000000Z",
+                                              "stop":  "2026-12-08T07:04:05.0000000Z",
+                                              "itemId":  "0b12be9ee205d9ce9424ae1a99da0987",
+                                              "poster":  "http://127.0.0.1:8096/Items/0b12be9ee205d9ce9424ae1a99da0987/Images/Primary",
                                               "description":  null,
-                                              "year":  2026
+                                              "year":  null
                                           },
                                "upcoming":  [
                                                 {
-                                                    "title":  "COKCE6139",
-                                                    "start":  "2026-12-08T07:00:49.0000000Z",
-                                                    "stop":  "2026-12-08T07:34:28.0000000Z",
-                                                    "itemId":  "a2ab4a36aa1ebefb308c38359f8d0a4c",
-                                                    "poster":  "http://127.0.0.1:8096/Items/a2ab4a36aa1ebefb308c38359f8d0a4c/Images/Primary",
-                                                    "description":  null,
-                                                    "year":  2026
-                                                },
-                                                {
                                                     "title":  "MrPayo",
                                                     "start":  "2026-12-08T07:03:00.0000000Z",
-                                                    "stop":  "2026-12-08T07:27:47.0000000Z",
+                                                    "stop":  "2026-12-08T07:04:05.0000000Z",
                                                     "itemId":  "0b12be9ee205d9ce9424ae1a99da0987",
                                                     "poster":  "http://127.0.0.1:8096/Items/0b12be9ee205d9ce9424ae1a99da0987/Images/Primary",
                                                     "description":  null,
@@ -629,7 +620,7 @@
                                                 {
                                                     "title":  "BloodJoke",
                                                     "start":  "2026-12-08T07:05:47.0000000Z",
-                                                    "stop":  "2026-12-08T07:30:48.0000000Z",
+                                                    "stop":  "2026-12-08T07:26:14.0000000Z",
                                                     "itemId":  "ab147d9166b415b8684bbdb5457ea0c3",
                                                     "poster":  "http://127.0.0.1:8096/Items/ab147d9166b415b8684bbdb5457ea0c3/Images/Primary",
                                                     "description":  null,
@@ -638,7 +629,7 @@
                                                 {
                                                     "title":  "Carrito",
                                                     "start":  "2026-12-08T07:07:27.0000000Z",
-                                                    "stop":  "2026-12-08T07:55:44.0000000Z",
+                                                    "stop":  "2026-12-08T07:15:06.0000000Z",
                                                     "itemId":  "ed83754111f4ed370a338cab8345534d",
                                                     "poster":  "http://127.0.0.1:8096/Items/ed83754111f4ed370a338cab8345534d/Images/Primary",
                                                     "description":  null,
@@ -647,7 +638,7 @@
                                                 {
                                                     "title":  "Dancing Cobra",
                                                     "start":  "2026-12-08T07:15:06.0000000Z",
-                                                    "stop":  "2026-12-08T08:04:23.0000000Z",
+                                                    "stop":  "2026-12-08T07:24:49.0000000Z",
                                                     "itemId":  "d8d2eb04b653c09af53f616165b15809",
                                                     "poster":  "http://127.0.0.1:8096/Items/d8d2eb04b653c09af53f616165b15809/Images/Primary",
                                                     "description":  null,
@@ -656,7 +647,7 @@
                                                 {
                                                     "title":  "DnBaPCsht",
                                                     "start":  "2026-12-08T07:16:11.0000000Z",
-                                                    "stop":  "2026-12-08T07:16:58.0000000Z",
+                                                    "stop":  "2026-12-08T07:25:36.0000000Z",
                                                     "itemId":  "d2296bca99a831548bbada0bb3bac719",
                                                     "poster":  "http://127.0.0.1:8096/Items/d2296bca99a831548bbada0bb3bac719/Images/Primary",
                                                     "description":  null,
@@ -665,9 +656,18 @@
                                                 {
                                                     "title":  "Duende",
                                                     "start":  "2026-12-08T07:17:10.0000000Z",
-                                                    "stop":  "2026-12-08T07:55:10.0000000Z",
+                                                    "stop":  "2026-12-08T07:27:14.0000000Z",
                                                     "itemId":  "80d6feb8f0c835e935a80db3275c5412",
                                                     "poster":  "http://127.0.0.1:8096/Items/80d6feb8f0c835e935a80db3275c5412/Images/Primary",
+                                                    "description":  null,
+                                                    "year":  null
+                                                },
+                                                {
+                                                    "title":  "JamminG",
+                                                    "start":  "2026-12-08T07:18:51.0000000Z",
+                                                    "stop":  "2026-12-08T07:50:08.0000000Z",
+                                                    "itemId":  "b2cecf0dccc5ae5acdccd615e14dc5a3",
+                                                    "poster":  "http://127.0.0.1:8096/Items/b2cecf0dccc5ae5acdccd615e14dc5a3/Images/Primary",
                                                     "description":  null,
                                                     "year":  null
                                                 }
