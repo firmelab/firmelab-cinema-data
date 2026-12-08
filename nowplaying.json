@@ -1,37 +1,28 @@
 {
-    "updated":  "2026-12-08T17:49:16.5195093Z",
+    "updated":  "2026-12-08T17:50:15.8486345Z",
     "channels":  {
                      "1":  {
                                "number":  1,
                                "name":  "FIRMELAB CINEMA",
                                "nowPlaying":  {
-                                                  "title":  "A Beatiful Mind",
-                                                  "start":  "2026-12-08T15:34:32.0000000Z",
-                                                  "stop":  "2026-12-08T17:50:02.0000000Z",
-                                                  "itemId":  null,
-                                                  "poster":  null,
-                                                  "description":  null,
-                                                  "year":  null
+                                                  "title":  "End of Days",
+                                                  "start":  "2026-12-08T17:50:02.0000000Z",
+                                                  "stop":  "2026-12-08T19:52:28.0000000Z",
+                                                  "itemId":  "6e5ccc599868e8e4908111e8e00356ea",
+                                                  "poster":  "http://127.0.0.1:8096/Items/6e5ccc599868e8e4908111e8e00356ea/Images/Primary",
+                                                  "description":  "Cynical bodyguard Jericho is hired by a man possessed by Satan, who is in search of his bride. When Jericho realizes what is happening, he must do everything he can to save the woman and the world.",
+                                                  "year":  1999
                                               },
                                "upNext":  {
-                                              "title":  "End of Days",
-                                              "start":  "2026-12-08T17:50:02.0000000Z",
-                                              "stop":  "2026-12-08T19:52:28.0000000Z",
-                                              "itemId":  "6e5ccc599868e8e4908111e8e00356ea",
-                                              "poster":  "http://127.0.0.1:8096/Items/6e5ccc599868e8e4908111e8e00356ea/Images/Primary",
-                                              "description":  "Cynical bodyguard Jericho is hired by a man possessed by Satan, who is in search of his bride. When Jericho realizes what is happening, he must do everything he can to save the woman and the world.",
-                                              "year":  1999
+                                              "title":  "A1_t00",
+                                              "start":  "2026-12-08T19:52:28.0000000Z",
+                                              "stop":  "2026-12-08T21:58:56.0000000Z",
+                                              "itemId":  null,
+                                              "poster":  null,
+                                              "description":  null,
+                                              "year":  null
                                           },
                                "upcoming":  [
-                                                {
-                                                    "title":  "End of Days",
-                                                    "start":  "2026-12-08T17:50:02.0000000Z",
-                                                    "stop":  "2026-12-08T19:52:28.0000000Z",
-                                                    "itemId":  "6e5ccc599868e8e4908111e8e00356ea",
-                                                    "poster":  "http://127.0.0.1:8096/Items/6e5ccc599868e8e4908111e8e00356ea/Images/Primary",
-                                                    "description":  "Cynical bodyguard Jericho is hired by a man possessed by Satan, who is in search of his bride. When Jericho realizes what is happening, he must do everything he can to save the woman and the world.",
-                                                    "year":  1999
-                                                },
                                                 {
                                                     "title":  "A1_t00",
                                                     "start":  "2026-12-08T19:52:28.0000000Z",
@@ -94,6 +85,15 @@
                                                     "poster":  "http://127.0.0.1:8096/Items/5fcc6b3e811cdcaf000036c06aef62b9/Images/Primary",
                                                     "description":  "After an abrupt and violent encounter with a French warship inflicts severe damage upon his ship, a captain of the British Royal Navy begins a chase over two oceans to capture or destroy the enemy, though he must weigh his commitment to duty and ferocious pursuit of glory against the safety of his devoted crew, including the ship\u0027s thoughtful surgeon, his best friend.",
                                                     "year":  2003
+                                                },
+                                                {
+                                                    "title":  "BULLITT_SPECIAL_EDITION_DISC_1-B4_t00",
+                                                    "start":  "2026-12-09T08:14:56.0000000Z",
+                                                    "stop":  "2026-12-09T10:08:52.0000000Z",
+                                                    "itemId":  null,
+                                                    "poster":  null,
+                                                    "description":  null,
+                                                    "year":  null
                                                 }
                                             ]
                            },
