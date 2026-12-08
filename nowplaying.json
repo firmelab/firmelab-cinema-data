@@ -1,37 +1,28 @@
 {
-    "updated":  "2026-12-08T06:13:14.9589515Z",
+    "updated":  "2026-12-08T06:14:19.0364736Z",
     "channels":  {
                      "1":  {
                                "number":  1,
                                "name":  "FIRMELAB CINEMA",
                                "nowPlaying":  {
-                                                  "title":  "FRIGHT NIGHT",
-                                                  "start":  "2026-12-08T04:27:16.0000000Z",
-                                                  "stop":  "2026-12-08T06:13:58.0000000Z",
-                                                  "itemId":  "8bda9bd3955398694e4a57e90f6c4904",
-                                                  "poster":  "http://127.0.0.1:8096/Items/8bda9bd3955398694e4a57e90f6c4904/Images/Primary",
-                                                  "description":  "Charley Brewster, a high school student, accidentally discovers the true and creepy nature of Jerry Dandrige, his dashing and enigmatic new neighbor; but no one seems willing to believe him.",
-                                                  "year":  1985
+                                                  "title":  "Dusk Till Dawn",
+                                                  "start":  "2026-12-08T06:13:58.0000000Z",
+                                                  "stop":  "2026-12-08T08:01:59.0000000Z",
+                                                  "itemId":  "648811d2182191a63ce32eb861ad9020",
+                                                  "poster":  "http://127.0.0.1:8096/Items/648811d2182191a63ce32eb861ad9020/Images/Primary",
+                                                  "description":  "After kidnapping a father and his two kids, the Gecko brothers head south to a seedy Mexican bar to hide out in safety, unaware of its notorious clientele.",
+                                                  "year":  1996
                                               },
                                "upNext":  {
-                                              "title":  "Dusk Till Dawn",
-                                              "start":  "2026-12-08T06:13:58.0000000Z",
-                                              "stop":  "2026-12-08T08:01:59.0000000Z",
-                                              "itemId":  "648811d2182191a63ce32eb861ad9020",
-                                              "poster":  "http://127.0.0.1:8096/Items/648811d2182191a63ce32eb861ad9020/Images/Primary",
-                                              "description":  "After kidnapping a father and his two kids, the Gecko brothers head south to a seedy Mexican bar to hide out in safety, unaware of its notorious clientele.",
-                                              "year":  1996
+                                              "title":  "HEAVY METAL",
+                                              "start":  "2026-12-08T08:01:59.0000000Z",
+                                              "stop":  "2026-12-08T09:32:31.0000000Z",
+                                              "itemId":  "cb02b8f1e8f5522fb0e6ae6875d2bd90",
+                                              "poster":  "http://127.0.0.1:8096/Items/cb02b8f1e8f5522fb0e6ae6875d2bd90/Images/Primary",
+                                              "description":  "The embodiment of ultimate evil, a glowing orb terrorizes a young girl with bizarre stories of dark fantasy, eroticism and horror.",
+                                              "year":  1981
                                           },
                                "upcoming":  [
-                                                {
-                                                    "title":  "Dusk Till Dawn",
-                                                    "start":  "2026-12-08T06:13:58.0000000Z",
-                                                    "stop":  "2026-12-08T08:01:59.0000000Z",
-                                                    "itemId":  "648811d2182191a63ce32eb861ad9020",
-                                                    "poster":  "http://127.0.0.1:8096/Items/648811d2182191a63ce32eb861ad9020/Images/Primary",
-                                                    "description":  "After kidnapping a father and his two kids, the Gecko brothers head south to a seedy Mexican bar to hide out in safety, unaware of its notorious clientele.",
-                                                    "year":  1996
-                                                },
                                                 {
                                                     "title":  "HEAVY METAL",
                                                     "start":  "2026-12-08T08:01:59.0000000Z",
@@ -90,6 +81,15 @@
                                                     "title":  "A1_t00",
                                                     "start":  "2026-12-08T19:52:28.0000000Z",
                                                     "stop":  "2026-12-08T21:58:56.0000000Z",
+                                                    "itemId":  null,
+                                                    "poster":  null,
+                                                    "description":  null,
+                                                    "year":  null
+                                                },
+                                                {
+                                                    "title":  "A Nightmare on Elm Street 2 Freddy\u0027s Revenge",
+                                                    "start":  "2026-12-08T21:58:56.0000000Z",
+                                                    "stop":  "2026-12-08T23:24:42.0000000Z",
                                                     "itemId":  null,
                                                     "poster":  null,
                                                     "description":  null,
