@@ -1,37 +1,28 @@
 {
-    "updated":  "2026-12-09T04:31:15.0028449Z",
+    "updated":  "2026-12-09T04:32:14.9078087Z",
     "channels":  {
                      "1":  {
                                "number":  1,
                                "name":  "FIRMELAB CINEMA",
                                "nowPlaying":  {
-                                                  "title":  "Bourne Identity",
-                                                  "start":  "2026-12-09T02:33:36.0000000Z",
-                                                  "stop":  "2026-12-09T04:32:02.0000000Z",
-                                                  "itemId":  "ad22fba25f4ceaee407d76b5620443de",
-                                                  "poster":  "http://127.0.0.1:8096/Items/ad22fba25f4ceaee407d76b5620443de/Images/Primary",
-                                                  "description":  "Wounded to the brink of death and suffering from amnesia, Jason Bourne is rescued at sea by a fisherman. With nothing to go on but a Swiss bank account number, he starts to reconstruct his life, but finds that many people he encounters want him dead. However, Bourne realizes that he has the combat and mental skills of a world-class spy—but who does he work for?",
-                                                  "year":  2002
+                                                  "title":  "Wrong Turn",
+                                                  "start":  "2026-12-09T04:32:02.0000000Z",
+                                                  "stop":  "2026-12-09T05:56:24.0000000Z",
+                                                  "itemId":  "58d332deb67464546d571f7fda1cd63c",
+                                                  "poster":  "http://127.0.0.1:8096/Items/58d332deb67464546d571f7fda1cd63c/Images/Primary",
+                                                  "description":  "Chris crashes into a carload of other young people, and the group of stranded motorists is soon lost in the woods of West Virginia, where they\u0027re hunted by three cannibalistic mountain men who are grossly disfigured by generations of inbreeding.",
+                                                  "year":  2003
                                               },
                                "upNext":  {
-                                              "title":  "Wrong Turn",
-                                              "start":  "2026-12-09T04:32:02.0000000Z",
-                                              "stop":  "2026-12-09T05:56:24.0000000Z",
-                                              "itemId":  "58d332deb67464546d571f7fda1cd63c",
-                                              "poster":  "http://127.0.0.1:8096/Items/58d332deb67464546d571f7fda1cd63c/Images/Primary",
-                                              "description":  "Chris crashes into a carload of other young people, and the group of stranded motorists is soon lost in the woods of West Virginia, where they\u0027re hunted by three cannibalistic mountain men who are grossly disfigured by generations of inbreeding.",
+                                              "title":  "Master and Commander",
+                                              "start":  "2026-12-09T05:56:24.0000000Z",
+                                              "stop":  "2026-12-09T08:14:56.0000000Z",
+                                              "itemId":  "5fcc6b3e811cdcaf000036c06aef62b9",
+                                              "poster":  "http://127.0.0.1:8096/Items/5fcc6b3e811cdcaf000036c06aef62b9/Images/Primary",
+                                              "description":  "After an abrupt and violent encounter with a French warship inflicts severe damage upon his ship, a captain of the British Royal Navy begins a chase over two oceans to capture or destroy the enemy, though he must weigh his commitment to duty and ferocious pursuit of glory against the safety of his devoted crew, including the ship\u0027s thoughtful surgeon, his best friend.",
                                               "year":  2003
                                           },
                                "upcoming":  [
-                                                {
-                                                    "title":  "Wrong Turn",
-                                                    "start":  "2026-12-09T04:32:02.0000000Z",
-                                                    "stop":  "2026-12-09T05:56:24.0000000Z",
-                                                    "itemId":  "58d332deb67464546d571f7fda1cd63c",
-                                                    "poster":  "http://127.0.0.1:8096/Items/58d332deb67464546d571f7fda1cd63c/Images/Primary",
-                                                    "description":  "Chris crashes into a carload of other young people, and the group of stranded motorists is soon lost in the woods of West Virginia, where they\u0027re hunted by three cannibalistic mountain men who are grossly disfigured by generations of inbreeding.",
-                                                    "year":  2003
-                                                },
                                                 {
                                                     "title":  "Master and Commander",
                                                     "start":  "2026-12-09T05:56:24.0000000Z",
@@ -94,6 +85,15 @@
                                                     "poster":  "http://127.0.0.1:8096/Items/8cdfd7487741b0bc0664b162c33bb08a/Images/Primary",
                                                     "description":  "An unemployed pot-smoking slacker and amateur drummer, Anthony Stoner ditches his strict parents and hits the road, eventually meeting kindred spirit Pedro de Pacas. While the drug-ingesting duo is soon arrested for possession of marijuana, Anthony and Pedro get released on a technicality, allowing them to continue their many misadventures and ultimately compete in a rock band contest, where they perform the raucous tune \"Earache My Eye.\"",
                                                     "year":  1978
+                                                },
+                                                {
+                                                    "title":  "Get Shorty",
+                                                    "start":  "2026-12-09T17:43:58.0000000Z",
+                                                    "stop":  "2026-12-09T19:28:56.0000000Z",
+                                                    "itemId":  "746531a34dc012efd97b57703e1903af",
+                                                    "poster":  "http://127.0.0.1:8096/Items/746531a34dc012efd97b57703e1903af/Images/Primary",
+                                                    "description":  "Chili Palmer is a Miami mobster who gets sent to L.A. to collect a bad debt from Harry Zimm, a Hollywood producer who specializes in cheesy horror films. When Chili meets Harry\u0027s leading lady, the romantic sparks fly. After pitching his own life story as a movie idea, Chili learns that being a mobster and being a Hollywood producer really aren\u0027t all that different.",
+                                                    "year":  1995
                                                 }
                                             ]
                            },
@@ -485,33 +485,24 @@
                                "number":  6,
                                "name":  "FIRMELAB CRIME",
                                "nowPlaying":  {
-                                                  "title":  "Inside Man",
-                                                  "start":  "2026-12-09T02:23:08.0000000Z",
-                                                  "stop":  "2026-12-09T04:31:55.0000000Z",
-                                                  "itemId":  "5f439285fe3ef8976153452a9fee8cbc",
-                                                  "poster":  "http://127.0.0.1:8096/Items/5f439285fe3ef8976153452a9fee8cbc/Images/Primary",
-                                                  "description":  "When an armed, masked gang enter a Manhattan bank, lock the doors and take hostages, the detective assigned to effect their release enters negotiations preoccupied with corruption charges he is facing.",
-                                                  "year":  2006
+                                                  "title":  "Reservor Dogs",
+                                                  "start":  "2026-12-09T04:31:55.0000000Z",
+                                                  "stop":  "2026-12-09T06:11:00.0000000Z",
+                                                  "itemId":  null,
+                                                  "poster":  null,
+                                                  "description":  null,
+                                                  "year":  null
                                               },
                                "upNext":  {
-                                              "title":  "Reservor Dogs",
-                                              "start":  "2026-12-09T04:31:55.0000000Z",
-                                              "stop":  "2026-12-09T06:11:00.0000000Z",
-                                              "itemId":  null,
-                                              "poster":  null,
-                                              "description":  null,
-                                              "year":  null
+                                              "title":  "Scarface",
+                                              "start":  "2026-12-09T06:11:00.0000000Z",
+                                              "stop":  "2026-12-09T09:00:56.0000000Z",
+                                              "itemId":  "1ca5b01d892bb1b5b113e7ccaa4ac889",
+                                              "poster":  "http://127.0.0.1:8096/Items/1ca5b01d892bb1b5b113e7ccaa4ac889/Images/Primary",
+                                              "description":  "After getting a green card in exchange for assassinating a Cuban government official, Tony Montana stakes a claim on the drug trade in Miami. Viciously murdering anyone who stands in his way, Tony eventually becomes the biggest drug lord in the state, controlling nearly all the cocaine that comes through Miami. But increased pressure from the police, wars with Colombian drug cartels and his own drug-fueled paranoia serve to fuel the flames of his eventual downfall.",
+                                              "year":  1983
                                           },
                                "upcoming":  [
-                                                {
-                                                    "title":  "Reservor Dogs",
-                                                    "start":  "2026-12-09T04:31:55.0000000Z",
-                                                    "stop":  "2026-12-09T06:11:00.0000000Z",
-                                                    "itemId":  null,
-                                                    "poster":  null,
-                                                    "description":  null,
-                                                    "year":  null
-                                                },
                                                 {
                                                     "title":  "Scarface",
                                                     "start":  "2026-12-09T06:11:00.0000000Z",
@@ -570,6 +561,15 @@
                                                     "title":  "Carlitos Way",
                                                     "start":  "2026-12-09T20:37:16.0000000Z",
                                                     "stop":  "2026-12-09T23:01:25.0000000Z",
+                                                    "itemId":  null,
+                                                    "poster":  null,
+                                                    "description":  null,
+                                                    "year":  null
+                                                },
+                                                {
+                                                    "title":  "Jacky Brown",
+                                                    "start":  "2026-12-09T23:01:25.0000000Z",
+                                                    "stop":  "2026-12-10T01:35:47.0000000Z",
                                                     "itemId":  null,
                                                     "poster":  null,
                                                     "description":  null,
