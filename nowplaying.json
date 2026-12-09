@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-09T18:42:14.5674338Z",
+    "updated":  "2026-12-09T18:43:14.5415008Z",
     "channels":  {
                      "1":  {
                                "number":  1,
@@ -101,33 +101,24 @@
                                "number":  2,
                                "name":  "HELLA HORROR",
                                "nowPlaying":  {
-                                                  "title":  "Underworld Evolution",
-                                                  "start":  "2026-12-09T16:56:06.0000000Z",
-                                                  "stop":  "2026-12-09T18:42:30.0000000Z",
+                                                  "title":  "A Nightmare on Elm Street 2 Freddy\u0027s Revenge",
+                                                  "start":  "2026-12-09T18:42:30.0000000Z",
+                                                  "stop":  "2026-12-09T20:08:14.0000000Z",
                                                   "itemId":  null,
                                                   "poster":  null,
                                                   "description":  null,
                                                   "year":  null
                                               },
                                "upNext":  {
-                                              "title":  "A Nightmare on Elm Street 2 Freddy\u0027s Revenge",
-                                              "start":  "2026-12-09T18:42:30.0000000Z",
-                                              "stop":  "2026-12-09T20:08:14.0000000Z",
-                                              "itemId":  null,
-                                              "poster":  null,
-                                              "description":  null,
-                                              "year":  null
+                                              "title":  "BORDELLO OF BLOOD",
+                                              "start":  "2026-12-09T20:08:14.0000000Z",
+                                              "stop":  "2026-12-09T21:34:44.0000000Z",
+                                              "itemId":  "b03986ae5fac22e258cf02b8c89bc7a4",
+                                              "poster":  "http://127.0.0.1:8096/Items/b03986ae5fac22e258cf02b8c89bc7a4/Images/Primary",
+                                              "description":  "Private eye Rafe Guttman is hired by repressed, born-again Katherine to find her missing bad-boy brother. The trail leads him to a whorehouse run by a thousand-year-old vampire and secretly backed by Katherine\u0027s boss, televangelist Jimmy Current.",
+                                              "year":  1996
                                           },
                                "upcoming":  [
-                                                {
-                                                    "title":  "A Nightmare on Elm Street 2 Freddy\u0027s Revenge",
-                                                    "start":  "2026-12-09T18:42:30.0000000Z",
-                                                    "stop":  "2026-12-09T20:08:14.0000000Z",
-                                                    "itemId":  null,
-                                                    "poster":  null,
-                                                    "description":  null,
-                                                    "year":  null
-                                                },
                                                 {
                                                     "title":  "BORDELLO OF BLOOD",
                                                     "start":  "2026-12-09T20:08:14.0000000Z",
@@ -190,6 +181,15 @@
                                                     "poster":  null,
                                                     "description":  null,
                                                     "year":  null
+                                                },
+                                                {
+                                                    "title":  "CHRISTINE",
+                                                    "start":  "2026-12-10T08:03:05.0000000Z",
+                                                    "stop":  "2026-12-10T09:53:06.0000000Z",
+                                                    "itemId":  "91dc7dc3ea26a9c92725048bc480729c",
+                                                    "poster":  "http://127.0.0.1:8096/Items/91dc7dc3ea26a9c92725048bc480729c/Images/Primary",
+                                                    "description":  "Nerdy high schooler Arnie Cunningham falls for Christine, a rusty 1958 Plymouth Fury, and becomes obsessed with restoring the classic automobile to her former glory. As the car changes, so does Arnie, whose newfound confidence turns to arrogance behind the wheel of his exotic beauty. Arnie\u0027s girlfriend Leigh and best friend Dennis reach out to him, only to be met by a Fury like no other.",
+                                                    "year":  1983
                                                 }
                                             ]
                            },
