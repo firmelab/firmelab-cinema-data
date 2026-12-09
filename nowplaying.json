@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-09T01:05:17.2296758Z",
+    "updated":  "2026-12-09T01:06:15.1703315Z",
     "channels":  {
                      "1":  {
                                "number":  1,
@@ -101,33 +101,24 @@
                                "number":  2,
                                "name":  "HELLA HORROR",
                                "nowPlaying":  {
-                                                  "title":  "WISHMASTER part 2",
-                                                  "start":  "2026-12-08T23:29:57.0000000Z",
-                                                  "stop":  "2026-12-09T01:05:57.0000000Z",
+                                                  "title":  "D1_t00",
+                                                  "start":  "2026-12-09T01:05:57.0000000Z",
+                                                  "stop":  "2026-12-09T03:17:35.0000000Z",
                                                   "itemId":  null,
                                                   "poster":  null,
                                                   "description":  null,
                                                   "year":  null
                                               },
                                "upNext":  {
-                                              "title":  "D1_t00",
-                                              "start":  "2026-12-09T01:05:57.0000000Z",
-                                              "stop":  "2026-12-09T03:17:35.0000000Z",
-                                              "itemId":  null,
-                                              "poster":  null,
-                                              "description":  null,
-                                              "year":  null
+                                              "title":  "Blade II",
+                                              "start":  "2026-12-09T03:17:35.0000000Z",
+                                              "stop":  "2026-12-09T05:14:35.0000000Z",
+                                              "itemId":  "74e7a571bdb0578b253598a3f8b45f12",
+                                              "poster":  "http://127.0.0.1:8096/Items/74e7a571bdb0578b253598a3f8b45f12/Images/Primary",
+                                              "description":  "Blade forms an uneasy alliance with the vampire council in order to combat the Reapers, who are feeding on vampires.",
+                                              "year":  2002
                                           },
                                "upcoming":  [
-                                                {
-                                                    "title":  "D1_t00",
-                                                    "start":  "2026-12-09T01:05:57.0000000Z",
-                                                    "stop":  "2026-12-09T03:17:35.0000000Z",
-                                                    "itemId":  null,
-                                                    "poster":  null,
-                                                    "description":  null,
-                                                    "year":  null
-                                                },
                                                 {
                                                     "title":  "Blade II",
                                                     "start":  "2026-12-09T03:17:35.0000000Z",
@@ -190,6 +181,15 @@
                                                     "poster":  "http://127.0.0.1:8096/Items/8bda9bd3955398694e4a57e90f6c4904/Images/Primary",
                                                     "description":  "Charley Brewster, a high school student, accidentally discovers the true and creepy nature of Jerry Dandrige, his dashing and enigmatic new neighbor; but no one seems willing to believe him.",
                                                     "year":  1985
+                                                },
+                                                {
+                                                    "title":  "Nightmare on Elm Street 4 Dream Master",
+                                                    "start":  "2026-12-09T15:22:46.0000000Z",
+                                                    "stop":  "2026-12-09T16:56:06.0000000Z",
+                                                    "itemId":  null,
+                                                    "poster":  null,
+                                                    "description":  null,
+                                                    "year":  null
                                                 }
                                             ]
                            },
@@ -590,24 +590,15 @@
                                                   "year":  2026
                                               },
                                "upNext":  {
-                                              "title":  "Chingadasos",
-                                              "start":  "2026-12-09T01:05:53.0000000Z",
-                                              "stop":  "2026-12-09T01:07:44.0000000Z",
-                                              "itemId":  "8988d98fd90679aab5aff5b786344b1c",
-                                              "poster":  "http://127.0.0.1:8096/Items/8988d98fd90679aab5aff5b786344b1c/Images/Primary",
+                                              "title":  "Mr J-Carry",
+                                              "start":  "2026-12-09T01:07:44.0000000Z",
+                                              "stop":  "2026-12-09T01:08:40.0000000Z",
+                                              "itemId":  "56c94066e018711311e81d6a3f6cc139",
+                                              "poster":  "http://127.0.0.1:8096/Items/56c94066e018711311e81d6a3f6cc139/Images/Primary",
                                               "description":  null,
                                               "year":  2026
                                           },
                                "upcoming":  [
-                                                {
-                                                    "title":  "Chingadasos",
-                                                    "start":  "2026-12-09T01:05:53.0000000Z",
-                                                    "stop":  "2026-12-09T01:07:44.0000000Z",
-                                                    "itemId":  "8988d98fd90679aab5aff5b786344b1c",
-                                                    "poster":  "http://127.0.0.1:8096/Items/8988d98fd90679aab5aff5b786344b1c/Images/Primary",
-                                                    "description":  null,
-                                                    "year":  2026
-                                                },
                                                 {
                                                     "title":  "Mr J-Carry",
                                                     "start":  "2026-12-09T01:07:44.0000000Z",
@@ -670,6 +661,15 @@
                                                     "poster":  "http://127.0.0.1:8096/Items/f332ba1673f9273e5349cd38b640cf51/Images/Primary",
                                                     "description":  null,
                                                     "year":  2026
+                                                },
+                                                {
+                                                    "title":  "BloodJoke",
+                                                    "start":  "2026-12-09T01:19:10.0000000Z",
+                                                    "stop":  "2026-12-09T01:20:45.0000000Z",
+                                                    "itemId":  "ab147d9166b415b8684bbdb5457ea0c3",
+                                                    "poster":  "http://127.0.0.1:8096/Items/ab147d9166b415b8684bbdb5457ea0c3/Images/Primary",
+                                                    "description":  null,
+                                                    "year":  null
                                                 }
                                             ]
                            },
