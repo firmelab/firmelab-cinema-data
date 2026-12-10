@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-10T04:07:14.5664511Z",
+    "updated":  "2026-12-10T04:08:14.6573486Z",
     "channels":  {
                      "1":  {
                                "number":  1,
@@ -101,33 +101,24 @@
                                "number":  2,
                                "name":  "HELLA HORROR",
                                "nowPlaying":  {
-                                                  "title":  "A Nightmare on Elm Street",
-                                                  "start":  "2026-12-10T02:36:34.0000000Z",
-                                                  "stop":  "2026-12-10T04:07:57.0000000Z",
-                                                  "itemId":  "c79ef56b1b57aea8237d2575aba106ee",
-                                                  "poster":  "http://127.0.0.1:8096/Items/c79ef56b1b57aea8237d2575aba106ee/Images/Primary",
-                                                  "description":  "Teenagers in a small town are dropping like flies, apparently in the grip of mass hysteria causing their suicides. A cop\u0027s daughter, Nancy Thompson, traces the cause to child molester Fred Krueger, who was burned alive by angry parents many years before. Krueger has now come back in the dreams of his killers\u0027 children, claiming their lives as his revenge. Nancy and her boyfriend, Glen, must devise a plan to lure the monster out of the realm of nightmares and into the real world...",
-                                                  "year":  1984
+                                                  "title":  "End of Days",
+                                                  "start":  "2026-12-10T04:07:57.0000000Z",
+                                                  "stop":  "2026-12-10T06:10:12.0000000Z",
+                                                  "itemId":  "6e5ccc599868e8e4908111e8e00356ea",
+                                                  "poster":  "http://127.0.0.1:8096/Items/6e5ccc599868e8e4908111e8e00356ea/Images/Primary",
+                                                  "description":  "Cynical bodyguard Jericho is hired by a man possessed by Satan, who is in search of his bride. When Jericho realizes what is happening, he must do everything he can to save the woman and the world.",
+                                                  "year":  1999
                                               },
                                "upNext":  {
-                                              "title":  "End of Days",
-                                              "start":  "2026-12-10T04:07:57.0000000Z",
-                                              "stop":  "2026-12-10T06:10:12.0000000Z",
-                                              "itemId":  "6e5ccc599868e8e4908111e8e00356ea",
-                                              "poster":  "http://127.0.0.1:8096/Items/6e5ccc599868e8e4908111e8e00356ea/Images/Primary",
-                                              "description":  "Cynical bodyguard Jericho is hired by a man possessed by Satan, who is in search of his bride. When Jericho realizes what is happening, he must do everything he can to save the woman and the world.",
-                                              "year":  1999
+                                              "title":  "Blade Trinity",
+                                              "start":  "2026-12-10T06:10:12.0000000Z",
+                                              "stop":  "2026-12-10T08:03:05.0000000Z",
+                                              "itemId":  null,
+                                              "poster":  null,
+                                              "description":  null,
+                                              "year":  null
                                           },
                                "upcoming":  [
-                                                {
-                                                    "title":  "End of Days",
-                                                    "start":  "2026-12-10T04:07:57.0000000Z",
-                                                    "stop":  "2026-12-10T06:10:12.0000000Z",
-                                                    "itemId":  "6e5ccc599868e8e4908111e8e00356ea",
-                                                    "poster":  "http://127.0.0.1:8096/Items/6e5ccc599868e8e4908111e8e00356ea/Images/Primary",
-                                                    "description":  "Cynical bodyguard Jericho is hired by a man possessed by Satan, who is in search of his bride. When Jericho realizes what is happening, he must do everything he can to save the woman and the world.",
-                                                    "year":  1999
-                                                },
                                                 {
                                                     "title":  "Blade Trinity",
                                                     "start":  "2026-12-10T06:10:12.0000000Z",
@@ -190,6 +181,15 @@
                                                     "poster":  "http://127.0.0.1:8096/Items/5dc1ff349ca7c8caaf1ecfe4f830a683/Images/Primary",
                                                     "description":  "In Arborville, California, three high school students try to protect their hometown from a gelatinous alien life form that engulfs everything it touches.",
                                                     "year":  1988
+                                                },
+                                                {
+                                                    "title":  "WISHMASTER part 2",
+                                                    "start":  "2026-12-10T17:53:24.0000000Z",
+                                                    "stop":  "2026-12-10T19:29:35.0000000Z",
+                                                    "itemId":  null,
+                                                    "poster":  null,
+                                                    "description":  null,
+                                                    "year":  null
                                                 }
                                             ]
                            },
@@ -590,24 +590,15 @@
                                                   "year":  2026
                                               },
                                "upNext":  {
-                                              "title":  "Ricardo \u0026 Mocoso",
-                                              "start":  "2026-12-10T04:07:26.0000000Z",
-                                              "stop":  "2026-12-10T04:09:41.0000000Z",
-                                              "itemId":  "0e268bdc592953760cc985e16953d93d",
-                                              "poster":  "http://127.0.0.1:8096/Items/0e268bdc592953760cc985e16953d93d/Images/Primary",
+                                              "title":  "XocoBruja",
+                                              "start":  "2026-12-10T04:09:41.0000000Z",
+                                              "stop":  "2026-12-10T04:21:04.0000000Z",
+                                              "itemId":  "6e690f4cd06924a9d194727a9eedc39e",
+                                              "poster":  "http://127.0.0.1:8096/Items/6e690f4cd06924a9d194727a9eedc39e/Images/Primary",
                                               "description":  null,
                                               "year":  2026
                                           },
                                "upcoming":  [
-                                                {
-                                                    "title":  "Ricardo \u0026 Mocoso",
-                                                    "start":  "2026-12-10T04:07:26.0000000Z",
-                                                    "stop":  "2026-12-10T04:09:41.0000000Z",
-                                                    "itemId":  "0e268bdc592953760cc985e16953d93d",
-                                                    "poster":  "http://127.0.0.1:8096/Items/0e268bdc592953760cc985e16953d93d/Images/Primary",
-                                                    "description":  null,
-                                                    "year":  2026
-                                                },
                                                 {
                                                     "title":  "XocoBruja",
                                                     "start":  "2026-12-10T04:09:41.0000000Z",
@@ -670,6 +661,15 @@
                                                     "poster":  "http://127.0.0.1:8096/Items/d8d2eb04b653c09af53f616165b15809/Images/Primary",
                                                     "description":  null,
                                                     "year":  null
+                                                },
+                                                {
+                                                    "title":  "DnBaPCsht",
+                                                    "start":  "2026-12-10T04:27:48.0000000Z",
+                                                    "stop":  "2026-12-10T04:28:35.0000000Z",
+                                                    "itemId":  "d2296bca99a831548bbada0bb3bac719",
+                                                    "poster":  "http://127.0.0.1:8096/Items/d2296bca99a831548bbada0bb3bac719/Images/Primary",
+                                                    "description":  null,
+                                                    "year":  null
                                                 }
                                             ]
                            },
@@ -677,33 +677,24 @@
                                "number":  8,
                                "name":  "FIRMELAB FRONTIER",
                                "nowPlaying":  {
-                                                  "title":  "Young Guns",
-                                                  "start":  "2026-12-10T02:21:12.0000000Z",
-                                                  "stop":  "2026-12-10T04:07:58.0000000Z",
-                                                  "itemId":  "3976ccec8fa75f5e29e4c4eff8d5a0f1",
-                                                  "poster":  "http://127.0.0.1:8096/Items/3976ccec8fa75f5e29e4c4eff8d5a0f1/Images/Primary",
-                                                  "description":  "A group of young gunmen, led by Billy the Kid, become deputies to avenge the murder of the rancher who became their benefactor. But when Billy takes their authority too far, they become the hunted.",
-                                                  "year":  1988
+                                                  "title":  "The Patriot",
+                                                  "start":  "2026-12-10T04:07:58.0000000Z",
+                                                  "stop":  "2026-12-10T06:52:44.0000000Z",
+                                                  "itemId":  "17b673273650da7e33ae51350e123fb0",
+                                                  "poster":  "http://127.0.0.1:8096/Items/17b673273650da7e33ae51350e123fb0/Images/Primary",
+                                                  "description":  "After proving himself on the field of battle in the French and Indian War, Benjamin Martin wants nothing more to do with such things, preferring the simple life of a farmer. But when his son Gabriel enlists in the army to defend their new nation, America, against the British, Benjamin reluctantly returns to his old life to protect his son.",
+                                                  "year":  2000
                                               },
                                "upNext":  {
-                                              "title":  "The Patriot",
-                                              "start":  "2026-12-10T04:07:58.0000000Z",
-                                              "stop":  "2026-12-10T06:52:44.0000000Z",
-                                              "itemId":  "17b673273650da7e33ae51350e123fb0",
-                                              "poster":  "http://127.0.0.1:8096/Items/17b673273650da7e33ae51350e123fb0/Images/Primary",
-                                              "description":  "After proving himself on the field of battle in the French and Indian War, Benjamin Martin wants nothing more to do with such things, preferring the simple life of a farmer. But when his son Gabriel enlists in the army to defend their new nation, America, against the British, Benjamin reluctantly returns to his old life to protect his son.",
-                                              "year":  2000
+                                              "title":  "Master and Commander",
+                                              "start":  "2026-12-10T06:52:44.0000000Z",
+                                              "stop":  "2026-12-10T09:11:05.0000000Z",
+                                              "itemId":  "5fcc6b3e811cdcaf000036c06aef62b9",
+                                              "poster":  "http://127.0.0.1:8096/Items/5fcc6b3e811cdcaf000036c06aef62b9/Images/Primary",
+                                              "description":  "After an abrupt and violent encounter with a French warship inflicts severe damage upon his ship, a captain of the British Royal Navy begins a chase over two oceans to capture or destroy the enemy, though he must weigh his commitment to duty and ferocious pursuit of glory against the safety of his devoted crew, including the ship\u0027s thoughtful surgeon, his best friend.",
+                                              "year":  2003
                                           },
                                "upcoming":  [
-                                                {
-                                                    "title":  "The Patriot",
-                                                    "start":  "2026-12-10T04:07:58.0000000Z",
-                                                    "stop":  "2026-12-10T06:52:44.0000000Z",
-                                                    "itemId":  "17b673273650da7e33ae51350e123fb0",
-                                                    "poster":  "http://127.0.0.1:8096/Items/17b673273650da7e33ae51350e123fb0/Images/Primary",
-                                                    "description":  "After proving himself on the field of battle in the French and Indian War, Benjamin Martin wants nothing more to do with such things, preferring the simple life of a farmer. But when his son Gabriel enlists in the army to defend their new nation, America, against the British, Benjamin reluctantly returns to his old life to protect his son.",
-                                                    "year":  2000
-                                                },
                                                 {
                                                     "title":  "Master and Commander",
                                                     "start":  "2026-12-10T06:52:44.0000000Z",
@@ -762,6 +753,15 @@
                                                     "title":  "Brave Heart",
                                                     "start":  "2026-12-10T21:09:54.0000000Z",
                                                     "stop":  "2026-12-11T00:07:34.0000000Z",
+                                                    "itemId":  null,
+                                                    "poster":  null,
+                                                    "description":  null,
+                                                    "year":  null
+                                                },
+                                                {
+                                                    "title":  "The Count Monte Cristos",
+                                                    "start":  "2026-12-11T00:07:34.0000000Z",
+                                                    "stop":  "2026-12-11T02:18:48.0000000Z",
                                                     "itemId":  null,
                                                     "poster":  null,
                                                     "description":  null,
