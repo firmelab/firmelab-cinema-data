@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-10T21:28:15.0132863Z",
+    "updated":  "2026-12-10T21:29:15.0429984Z",
     "channels":  {
                      "1":  {
                                "number":  1,
@@ -101,33 +101,24 @@
                                "number":  2,
                                "name":  "HELLA HORROR",
                                "nowPlaying":  {
-                                                  "title":  "B1_t00",
-                                                  "start":  "2026-12-10T19:29:35.0000000Z",
-                                                  "stop":  "2026-12-10T21:28:40.0000000Z",
-                                                  "itemId":  null,
-                                                  "poster":  null,
-                                                  "description":  null,
-                                                  "year":  null
+                                                  "title":  "CANDYMAN",
+                                                  "start":  "2026-12-10T21:28:40.0000000Z",
+                                                  "stop":  "2026-12-10T23:07:36.0000000Z",
+                                                  "itemId":  "75bc45c9af5e154aea4dd68eb38e0354",
+                                                  "poster":  "http://127.0.0.1:8096/Items/75bc45c9af5e154aea4dd68eb38e0354/Images/Primary",
+                                                  "description":  "A Chicago artist\u0027s sanity starts to unravel, unleashing a terrifying wave of violence when he begins to explore the macabre history of the Candyman.",
+                                                  "year":  2021
                                               },
                                "upNext":  {
-                                              "title":  "CANDYMAN",
-                                              "start":  "2026-12-10T21:28:40.0000000Z",
-                                              "stop":  "2026-12-10T23:07:36.0000000Z",
-                                              "itemId":  "75bc45c9af5e154aea4dd68eb38e0354",
-                                              "poster":  "http://127.0.0.1:8096/Items/75bc45c9af5e154aea4dd68eb38e0354/Images/Primary",
-                                              "description":  "A Chicago artist\u0027s sanity starts to unravel, unleashing a terrifying wave of violence when he begins to explore the macabre history of the Candyman.",
-                                              "year":  2021
+                                              "title":  "Underworld Evolution",
+                                              "start":  "2026-12-10T23:07:36.0000000Z",
+                                              "stop":  "2026-12-11T00:54:10.0000000Z",
+                                              "itemId":  null,
+                                              "poster":  null,
+                                              "description":  null,
+                                              "year":  null
                                           },
                                "upcoming":  [
-                                                {
-                                                    "title":  "CANDYMAN",
-                                                    "start":  "2026-12-10T21:28:40.0000000Z",
-                                                    "stop":  "2026-12-10T23:07:36.0000000Z",
-                                                    "itemId":  "75bc45c9af5e154aea4dd68eb38e0354",
-                                                    "poster":  "http://127.0.0.1:8096/Items/75bc45c9af5e154aea4dd68eb38e0354/Images/Primary",
-                                                    "description":  "A Chicago artist\u0027s sanity starts to unravel, unleashing a terrifying wave of violence when he begins to explore the macabre history of the Candyman.",
-                                                    "year":  2021
-                                                },
                                                 {
                                                     "title":  "Underworld Evolution",
                                                     "start":  "2026-12-10T23:07:36.0000000Z",
@@ -190,6 +181,15 @@
                                                     "poster":  "http://127.0.0.1:8096/Items/91dc7dc3ea26a9c92725048bc480729c/Images/Primary",
                                                     "description":  "Nerdy high schooler Arnie Cunningham falls for Christine, a rusty 1958 Plymouth Fury, and becomes obsessed with restoring the classic automobile to her former glory. As the car changes, so does Arnie, whose newfound confidence turns to arrogance behind the wheel of his exotic beauty. Arnie\u0027s girlfriend Leigh and best friend Dennis reach out to him, only to be met by a Fury like no other.",
                                                     "year":  1983
+                                                },
+                                                {
+                                                    "title":  "Resident Evil- Apocalypse",
+                                                    "start":  "2026-12-11T11:08:16.0000000Z",
+                                                    "stop":  "2026-12-11T12:42:04.0000000Z",
+                                                    "itemId":  null,
+                                                    "poster":  null,
+                                                    "description":  null,
+                                                    "year":  null
                                                 }
                                             ]
                            },
