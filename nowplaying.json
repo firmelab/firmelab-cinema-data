@@ -1,37 +1,28 @@
 {
-    "updated":  "2026-12-10T19:30:24.9144083Z",
+    "updated":  "2026-12-10T19:31:14.9588120Z",
     "channels":  {
                      "1":  {
                                "number":  1,
                                "name":  "FIRMELAB CINEMA",
                                "nowPlaying":  {
-                                                  "title":  "Seventh Sign",
-                                                  "start":  "2026-12-10T17:53:22.0000000Z",
-                                                  "stop":  "2026-12-10T19:30:43.0000000Z",
-                                                  "itemId":  "ee279419a64df59247370e38f4f0deea",
-                                                  "poster":  "http://127.0.0.1:8096/Items/ee279419a64df59247370e38f4f0deea/Images/Primary",
-                                                  "description":  "Abby is a pregnant woman with a curious new boarder in the apartment over her garage. Turns out he\u0027s heaven-sent and is speeding along the Apocalypse by bloodying rivers, egging on plagues and following scripture word for word.",
-                                                  "year":  1988
+                                                  "title":  "Manhunter",
+                                                  "start":  "2026-12-10T19:30:32.0000000Z",
+                                                  "stop":  "2026-12-10T21:32:24.0000000Z",
+                                                  "itemId":  "f6b5fc1a94fb32ecc9a9bff1ff06a6a4",
+                                                  "poster":  "http://127.0.0.1:8096/Items/f6b5fc1a94fb32ecc9a9bff1ff06a6a4/Images/Primary",
+                                                  "description":  "FBI Agent Will Graham, retired after catching notorious cannibal Hannibal Lecter, returns to duty to engage in a risky cat-and-mouse game with Lecter to capture a new killer.",
+                                                  "year":  1986
                                               },
                                "upNext":  {
-                                              "title":  "Manhunter",
-                                              "start":  "2026-12-10T19:30:32.0000000Z",
-                                              "stop":  "2026-12-10T21:32:24.0000000Z",
-                                              "itemId":  "f6b5fc1a94fb32ecc9a9bff1ff06a6a4",
-                                              "poster":  "http://127.0.0.1:8096/Items/f6b5fc1a94fb32ecc9a9bff1ff06a6a4/Images/Primary",
-                                              "description":  "FBI Agent Will Graham, retired after catching notorious cannibal Hannibal Lecter, returns to duty to engage in a risky cat-and-mouse game with Lecter to capture a new killer.",
-                                              "year":  1986
+                                              "title":  "Critters 3",
+                                              "start":  "2026-12-10T21:32:24.0000000Z",
+                                              "stop":  "2026-12-10T22:57:31.0000000Z",
+                                              "itemId":  "f9168c1a730f0cc71fd31a7f22c4663f",
+                                              "poster":  "http://127.0.0.1:8096/Items/f9168c1a730f0cc71fd31a7f22c4663f/Images/Primary",
+                                              "description":  "As fanged, furious furballs viciously invade an L.A. apartment building and sink their teeth into the low-rent tenants, Josh leads the battle to beat back the conniving critters and save the planet.",
+                                              "year":  1991
                                           },
                                "upcoming":  [
-                                                {
-                                                    "title":  "Manhunter",
-                                                    "start":  "2026-12-10T19:30:32.0000000Z",
-                                                    "stop":  "2026-12-10T21:32:24.0000000Z",
-                                                    "itemId":  "f6b5fc1a94fb32ecc9a9bff1ff06a6a4",
-                                                    "poster":  "http://127.0.0.1:8096/Items/f6b5fc1a94fb32ecc9a9bff1ff06a6a4/Images/Primary",
-                                                    "description":  "FBI Agent Will Graham, retired after catching notorious cannibal Hannibal Lecter, returns to duty to engage in a risky cat-and-mouse game with Lecter to capture a new killer.",
-                                                    "year":  1986
-                                                },
                                                 {
                                                     "title":  "Critters 3",
                                                     "start":  "2026-12-10T21:32:24.0000000Z",
@@ -90,6 +81,15 @@
                                                     "title":  "B1_t00",
                                                     "start":  "2026-12-11T08:45:31.0000000Z",
                                                     "stop":  "2026-12-11T10:44:57.0000000Z",
+                                                    "itemId":  null,
+                                                    "poster":  null,
+                                                    "description":  null,
+                                                    "year":  null
+                                                },
+                                                {
+                                                    "title":  "FightPlan",
+                                                    "start":  "2026-12-11T10:44:45.0000000Z",
+                                                    "stop":  "2026-12-11T12:22:59.0000000Z",
                                                     "itemId":  null,
                                                     "poster":  null,
                                                     "description":  null,
@@ -590,24 +590,15 @@
                                                   "year":  null
                                               },
                                "upNext":  {
-                                              "title":  "COKCE6139",
-                                              "start":  "2026-12-10T19:30:53.0000000Z",
-                                              "stop":  "2026-12-10T19:33:03.0000000Z",
-                                              "itemId":  "a2ab4a36aa1ebefb308c38359f8d0a4c",
-                                              "poster":  "http://127.0.0.1:8096/Items/a2ab4a36aa1ebefb308c38359f8d0a4c/Images/Primary",
+                                              "title":  "MrPayo",
+                                              "start":  "2026-12-10T19:33:03.0000000Z",
+                                              "stop":  "2026-12-10T19:34:09.0000000Z",
+                                              "itemId":  "0b12be9ee205d9ce9424ae1a99da0987",
+                                              "poster":  "http://127.0.0.1:8096/Items/0b12be9ee205d9ce9424ae1a99da0987/Images/Primary",
                                               "description":  null,
-                                              "year":  2026
+                                              "year":  null
                                           },
                                "upcoming":  [
-                                                {
-                                                    "title":  "COKCE6139",
-                                                    "start":  "2026-12-10T19:30:53.0000000Z",
-                                                    "stop":  "2026-12-10T19:33:03.0000000Z",
-                                                    "itemId":  "a2ab4a36aa1ebefb308c38359f8d0a4c",
-                                                    "poster":  "http://127.0.0.1:8096/Items/a2ab4a36aa1ebefb308c38359f8d0a4c/Images/Primary",
-                                                    "description":  null,
-                                                    "year":  2026
-                                                },
                                                 {
                                                     "title":  "MrPayo",
                                                     "start":  "2026-12-10T19:33:03.0000000Z",
@@ -668,6 +659,15 @@
                                                     "stop":  "2026-12-10T20:28:02.0000000Z",
                                                     "itemId":  "80d6feb8f0c835e935a80db3275c5412",
                                                     "poster":  "http://127.0.0.1:8096/Items/80d6feb8f0c835e935a80db3275c5412/Images/Primary",
+                                                    "description":  null,
+                                                    "year":  null
+                                                },
+                                                {
+                                                    "title":  "JamminG",
+                                                    "start":  "2026-12-10T19:48:55.0000000Z",
+                                                    "stop":  "2026-12-10T19:52:46.0000000Z",
+                                                    "itemId":  "b2cecf0dccc5ae5acdccd615e14dc5a3",
+                                                    "poster":  "http://127.0.0.1:8096/Items/b2cecf0dccc5ae5acdccd615e14dc5a3/Images/Primary",
                                                     "description":  null,
                                                     "year":  null
                                                 }
