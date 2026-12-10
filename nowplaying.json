@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-10T16:17:15.1406203Z",
+    "updated":  "2026-12-10T16:18:15.2220597Z",
     "channels":  {
                      "1":  {
                                "number":  1,
@@ -101,33 +101,24 @@
                                "number":  2,
                                "name":  "HELLA HORROR",
                                "nowPlaying":  {
-                                                  "title":  "Critters 2",
-                                                  "start":  "2026-12-10T14:52:19.0000000Z",
-                                                  "stop":  "2026-12-10T16:18:04.0000000Z",
-                                                  "itemId":  "54493e812aba3ee1edef65108ed95c05",
-                                                  "poster":  "http://127.0.0.1:8096/Items/54493e812aba3ee1edef65108ed95c05/Images/Primary",
-                                                  "description":  "Three bounty hunters from space fly back to the town of Grovers Bend, hoping to save local residents from a new batch of Critter eggs.",
+                                                  "title":  "The Blob",
+                                                  "start":  "2026-12-10T16:18:04.0000000Z",
+                                                  "stop":  "2026-12-10T17:53:24.0000000Z",
+                                                  "itemId":  "5dc1ff349ca7c8caaf1ecfe4f830a683",
+                                                  "poster":  "http://127.0.0.1:8096/Items/5dc1ff349ca7c8caaf1ecfe4f830a683/Images/Primary",
+                                                  "description":  "In Arborville, California, three high school students try to protect their hometown from a gelatinous alien life form that engulfs everything it touches.",
                                                   "year":  1988
                                               },
                                "upNext":  {
-                                              "title":  "The Blob",
-                                              "start":  "2026-12-10T16:18:04.0000000Z",
-                                              "stop":  "2026-12-10T17:53:24.0000000Z",
-                                              "itemId":  "5dc1ff349ca7c8caaf1ecfe4f830a683",
-                                              "poster":  "http://127.0.0.1:8096/Items/5dc1ff349ca7c8caaf1ecfe4f830a683/Images/Primary",
-                                              "description":  "In Arborville, California, three high school students try to protect their hometown from a gelatinous alien life form that engulfs everything it touches.",
-                                              "year":  1988
+                                              "title":  "WISHMASTER part 2",
+                                              "start":  "2026-12-10T17:53:24.0000000Z",
+                                              "stop":  "2026-12-10T19:29:35.0000000Z",
+                                              "itemId":  null,
+                                              "poster":  null,
+                                              "description":  null,
+                                              "year":  null
                                           },
                                "upcoming":  [
-                                                {
-                                                    "title":  "The Blob",
-                                                    "start":  "2026-12-10T16:18:04.0000000Z",
-                                                    "stop":  "2026-12-10T17:53:24.0000000Z",
-                                                    "itemId":  "5dc1ff349ca7c8caaf1ecfe4f830a683",
-                                                    "poster":  "http://127.0.0.1:8096/Items/5dc1ff349ca7c8caaf1ecfe4f830a683/Images/Primary",
-                                                    "description":  "In Arborville, California, three high school students try to protect their hometown from a gelatinous alien life form that engulfs everything it touches.",
-                                                    "year":  1988
-                                                },
                                                 {
                                                     "title":  "WISHMASTER part 2",
                                                     "start":  "2026-12-10T17:53:24.0000000Z",
@@ -190,6 +181,15 @@
                                                     "poster":  "http://127.0.0.1:8096/Items/b03986ae5fac22e258cf02b8c89bc7a4/Images/Primary",
                                                     "description":  "Private eye Rafe Guttman is hired by repressed, born-again Katherine to find her missing bad-boy brother. The trail leads him to a whorehouse run by a thousand-year-old vampire and secretly backed by Katherine\u0027s boss, televangelist Jimmy Current.",
                                                     "year":  1996
+                                                },
+                                                {
+                                                    "title":  "Nightmare on Elm Street 4 Dream Master",
+                                                    "start":  "2026-12-11T05:55:41.0000000Z",
+                                                    "stop":  "2026-12-11T07:29:02.0000000Z",
+                                                    "itemId":  null,
+                                                    "poster":  null,
+                                                    "description":  null,
+                                                    "year":  null
                                                 }
                                             ]
                            },
@@ -590,24 +590,15 @@
                                                   "year":  null
                                               },
                                "upNext":  {
-                                              "title":  "Arnold Dynamite",
-                                              "start":  "2026-12-10T16:17:54.0000000Z",
-                                              "stop":  "2026-12-10T16:27:55.0000000Z",
-                                              "itemId":  "a94cc09438ee0989a8e020ffa3a9ae4f",
-                                              "poster":  "http://127.0.0.1:8096/Items/a94cc09438ee0989a8e020ffa3a9ae4f/Images/Primary",
+                                              "title":  "0Ld Sc00L",
+                                              "start":  "2026-12-10T16:19:22.0000000Z",
+                                              "stop":  "2026-12-10T16:47:30.0000000Z",
+                                              "itemId":  "1cfb20978adb7b78ed63d2c4e73b3499",
+                                              "poster":  "http://127.0.0.1:8096/Items/1cfb20978adb7b78ed63d2c4e73b3499/Images/Primary",
                                               "description":  null,
-                                              "year":  2026
+                                              "year":  null
                                           },
                                "upcoming":  [
-                                                {
-                                                    "title":  "Arnold Dynamite",
-                                                    "start":  "2026-12-10T16:17:54.0000000Z",
-                                                    "stop":  "2026-12-10T16:27:55.0000000Z",
-                                                    "itemId":  "a94cc09438ee0989a8e020ffa3a9ae4f",
-                                                    "poster":  "http://127.0.0.1:8096/Items/a94cc09438ee0989a8e020ffa3a9ae4f/Images/Primary",
-                                                    "description":  null,
-                                                    "year":  2026
-                                                },
                                                 {
                                                     "title":  "0Ld Sc00L",
                                                     "start":  "2026-12-10T16:19:22.0000000Z",
@@ -668,6 +659,15 @@
                                                     "stop":  "2026-12-10T16:30:56.0000000Z",
                                                     "itemId":  "1315943017e226076a7899408d36dec5",
                                                     "poster":  "http://127.0.0.1:8096/Items/1315943017e226076a7899408d36dec5/Images/Primary",
+                                                    "description":  null,
+                                                    "year":  2026
+                                                },
+                                                {
+                                                    "title":  "Ricardo \u0026 Mocoso",
+                                                    "start":  "2026-12-10T16:30:56.0000000Z",
+                                                    "stop":  "2026-12-10T16:33:12.0000000Z",
+                                                    "itemId":  "0e268bdc592953760cc985e16953d93d",
+                                                    "poster":  "http://127.0.0.1:8096/Items/0e268bdc592953760cc985e16953d93d/Images/Primary",
                                                     "description":  null,
                                                     "year":  2026
                                                 }
