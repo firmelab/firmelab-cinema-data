@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-11T02:28:14.7909896Z",
+    "updated":  "2026-12-11T02:29:14.7985927Z",
     "channels":  {
                      "1":  {
                                "number":  1,
@@ -101,33 +101,24 @@
                                "number":  2,
                                "name":  "HELLA HORROR",
                                "nowPlaying":  {
-                                                  "title":  "Critters 4",
-                                                  "start":  "2026-12-11T00:54:10.0000000Z",
-                                                  "stop":  "2026-12-11T02:28:56.0000000Z",
-                                                  "itemId":  "9236028cd5b40f7dab68ae6983570831",
-                                                  "poster":  "http://127.0.0.1:8096/Items/9236028cd5b40f7dab68ae6983570831/Images/Primary",
-                                                  "description":  "A super strain of genetically engineered mutants are designed to take over the universe, hungry to conquer the galaxy, with an appetite for mankind.",
-                                                  "year":  1992
+                                                  "title":  "Blade",
+                                                  "start":  "2026-12-11T02:28:56.0000000Z",
+                                                  "stop":  "2026-12-11T04:29:10.0000000Z",
+                                                  "itemId":  "b15fb14f946bc7e00478a81aa4943fdf",
+                                                  "poster":  "http://127.0.0.1:8096/Items/b15fb14f946bc7e00478a81aa4943fdf/Images/Primary",
+                                                  "description":  "The Daywalker known as \"Blade\" - a half-vampire, half-mortal man - becomes the protector of humanity against an underground army of vampires.",
+                                                  "year":  1998
                                               },
                                "upNext":  {
-                                              "title":  "Blade",
-                                              "start":  "2026-12-11T02:28:56.0000000Z",
-                                              "stop":  "2026-12-11T04:29:10.0000000Z",
-                                              "itemId":  "b15fb14f946bc7e00478a81aa4943fdf",
-                                              "poster":  "http://127.0.0.1:8096/Items/b15fb14f946bc7e00478a81aa4943fdf/Images/Primary",
-                                              "description":  "The Daywalker known as \"Blade\" - a half-vampire, half-mortal man - becomes the protector of humanity against an underground army of vampires.",
-                                              "year":  1998
+                                              "title":  "BORDELLO OF BLOOD",
+                                              "start":  "2026-12-11T04:29:10.0000000Z",
+                                              "stop":  "2026-12-11T05:55:41.0000000Z",
+                                              "itemId":  "b03986ae5fac22e258cf02b8c89bc7a4",
+                                              "poster":  "http://127.0.0.1:8096/Items/b03986ae5fac22e258cf02b8c89bc7a4/Images/Primary",
+                                              "description":  "Private eye Rafe Guttman is hired by repressed, born-again Katherine to find her missing bad-boy brother. The trail leads him to a whorehouse run by a thousand-year-old vampire and secretly backed by Katherine\u0027s boss, televangelist Jimmy Current.",
+                                              "year":  1996
                                           },
                                "upcoming":  [
-                                                {
-                                                    "title":  "Blade",
-                                                    "start":  "2026-12-11T02:28:56.0000000Z",
-                                                    "stop":  "2026-12-11T04:29:10.0000000Z",
-                                                    "itemId":  "b15fb14f946bc7e00478a81aa4943fdf",
-                                                    "poster":  "http://127.0.0.1:8096/Items/b15fb14f946bc7e00478a81aa4943fdf/Images/Primary",
-                                                    "description":  "The Daywalker known as \"Blade\" - a half-vampire, half-mortal man - becomes the protector of humanity against an underground army of vampires.",
-                                                    "year":  1998
-                                                },
                                                 {
                                                     "title":  "BORDELLO OF BLOOD",
                                                     "start":  "2026-12-11T04:29:10.0000000Z",
@@ -190,6 +181,15 @@
                                                     "poster":  "http://127.0.0.1:8096/Items/aeca6bf22dba1b5a77922fbf9c6ce148/Images/Primary",
                                                     "description":  "Every culture has one – the horrible monster fueling young children\u0027s nightmares. But for Tim, the Boogeyman still lives in his memories as a creature that devoured his father 16 years ago. Is the Boogeyman real, or did Tim make it up to explain why his father abandoned his family?",
                                                     "year":  2005
+                                                },
+                                                {
+                                                    "title":  "Dusk Till Dawn",
+                                                    "start":  "2026-12-11T16:13:58.0000000Z",
+                                                    "stop":  "2026-12-11T18:01:48.0000000Z",
+                                                    "itemId":  "648811d2182191a63ce32eb861ad9020",
+                                                    "poster":  "http://127.0.0.1:8096/Items/648811d2182191a63ce32eb861ad9020/Images/Primary",
+                                                    "description":  "After kidnapping a father and his two kids, the Gecko brothers head south to a seedy Mexican bar to hide out in safety, unaware of its notorious clientele.",
+                                                    "year":  1996
                                                 }
                                             ]
                            },
@@ -581,33 +581,24 @@
                                "number":  7,
                                "name":  "FIRMELAB MIXTAPE",
                                "nowPlaying":  {
-                                                  "title":  "Oz",
-                                                  "start":  "2026-12-11T02:07:46.0000000Z",
-                                                  "stop":  "2026-12-11T02:28:19.0000000Z",
-                                                  "itemId":  "f332ba1673f9273e5349cd38b640cf51",
-                                                  "poster":  "http://127.0.0.1:8096/Items/f332ba1673f9273e5349cd38b640cf51/Images/Primary",
+                                                  "title":  "DnBaPCsht",
+                                                  "start":  "2026-12-11T02:19:52.0000000Z",
+                                                  "stop":  "2026-12-11T02:29:17.0000000Z",
+                                                  "itemId":  "d2296bca99a831548bbada0bb3bac719",
+                                                  "poster":  "http://127.0.0.1:8096/Items/d2296bca99a831548bbada0bb3bac719/Images/Primary",
                                                   "description":  null,
-                                                  "year":  2026
+                                                  "year":  null
                                               },
                                "upNext":  {
-                                              "title":  "Ninja Now",
-                                              "start":  "2026-12-11T02:28:41.0000000Z",
-                                              "stop":  "2026-12-11T02:29:23.0000000Z",
-                                              "itemId":  "f25fab92641c380c3ad5f0e4bd8f564f",
-                                              "poster":  "http://127.0.0.1:8096/Items/f25fab92641c380c3ad5f0e4bd8f564f/Images/Primary",
+                                              "title":  "SSBI4649",
+                                              "start":  "2026-12-11T02:29:23.0000000Z",
+                                              "stop":  "2026-12-11T02:30:12.0000000Z",
+                                              "itemId":  null,
+                                              "poster":  null,
                                               "description":  null,
                                               "year":  null
                                           },
                                "upcoming":  [
-                                                {
-                                                    "title":  "Ninja Now",
-                                                    "start":  "2026-12-11T02:28:41.0000000Z",
-                                                    "stop":  "2026-12-11T02:29:23.0000000Z",
-                                                    "itemId":  "f25fab92641c380c3ad5f0e4bd8f564f",
-                                                    "poster":  "http://127.0.0.1:8096/Items/f25fab92641c380c3ad5f0e4bd8f564f/Images/Primary",
-                                                    "description":  null,
-                                                    "year":  null
-                                                },
                                                 {
                                                     "title":  "SSBI4649",
                                                     "start":  "2026-12-11T02:29:23.0000000Z",
@@ -668,6 +659,15 @@
                                                     "stop":  "2026-12-11T02:41:46.0000000Z",
                                                     "itemId":  "8988d98fd90679aab5aff5b786344b1c",
                                                     "poster":  "http://127.0.0.1:8096/Items/8988d98fd90679aab5aff5b786344b1c/Images/Primary",
+                                                    "description":  null,
+                                                    "year":  2026
+                                                },
+                                                {
+                                                    "title":  "Mr J-Carry",
+                                                    "start":  "2026-12-11T02:41:46.0000000Z",
+                                                    "stop":  "2026-12-11T02:42:42.0000000Z",
+                                                    "itemId":  "56c94066e018711311e81d6a3f6cc139",
+                                                    "poster":  "http://127.0.0.1:8096/Items/56c94066e018711311e81d6a3f6cc139/Images/Primary",
                                                     "description":  null,
                                                     "year":  2026
                                                 }
