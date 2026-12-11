@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-11T18:04:21.0237794Z",
+    "updated":  "2026-12-11T18:05:16.2270598Z",
     "channels":  {
                      "1":  {
                                "number":  1,
@@ -14,24 +14,15 @@
                                                   "year":  1999
                                               },
                                "upNext":  {
-                                              "title":  "Sherlock Holmes",
-                                              "start":  "2026-12-11T18:05:16.0000000Z",
-                                              "stop":  "2026-12-11T20:13:56.0000000Z",
-                                              "itemId":  "13f15ebe16c0eb3f08c61c87a837dbf9",
-                                              "poster":  "http://127.0.0.1:8096/Items/13f15ebe16c0eb3f08c61c87a837dbf9/Images/Primary",
-                                              "description":  "Eccentric consulting detective Sherlock Holmes and Doctor John Watson battle to bring down a new nemesis and unravel a deadly plot that could destroy England.",
-                                              "year":  2009
+                                              "title":  "Conan The Destroyer",
+                                              "start":  "2026-12-11T20:13:56.0000000Z",
+                                              "stop":  "2026-12-11T21:55:26.0000000Z",
+                                              "itemId":  "f7f5b407ffed5f20e83d9a10bf467ca3",
+                                              "poster":  "http://127.0.0.1:8096/Items/f7f5b407ffed5f20e83d9a10bf467ca3/Images/Primary",
+                                              "description":  "Conan is commissioned by the evil queen Taramis to safely escort a teen princess and her powerful bodyguard to a far away castle to retrieve the magic Horn of Dagoth. Unknown to Conan, the queen plans to sacrifice the princess when she returns and inherit her kingdom after the bodyguard kills Conan. The queen\u0027s plans fail to take into consideration Conan\u0027s strength and cunning and the abilities of his sidekicks: the eccentric wizard Akiro, the warrior woman Zula, and the inept Malak. Together the hero and his allies must defeat both mortal and supernatural foes in this voyage to sword-and-sorcery land.",
+                                              "year":  1984
                                           },
                                "upcoming":  [
-                                                {
-                                                    "title":  "Sherlock Holmes",
-                                                    "start":  "2026-12-11T18:05:16.0000000Z",
-                                                    "stop":  "2026-12-11T20:13:56.0000000Z",
-                                                    "itemId":  "13f15ebe16c0eb3f08c61c87a837dbf9",
-                                                    "poster":  "http://127.0.0.1:8096/Items/13f15ebe16c0eb3f08c61c87a837dbf9/Images/Primary",
-                                                    "description":  "Eccentric consulting detective Sherlock Holmes and Doctor John Watson battle to bring down a new nemesis and unravel a deadly plot that could destroy England.",
-                                                    "year":  2009
-                                                },
                                                 {
                                                     "title":  "Conan The Destroyer",
                                                     "start":  "2026-12-11T20:13:56.0000000Z",
@@ -90,6 +81,15 @@
                                                     "title":  "Reservor Dogs",
                                                     "start":  "2026-12-12T07:30:55.0000000Z",
                                                     "stop":  "2026-12-12T09:10:24.0000000Z",
+                                                    "itemId":  null,
+                                                    "poster":  null,
+                                                    "description":  null,
+                                                    "year":  null
+                                                },
+                                                {
+                                                    "title":  "A1_t00",
+                                                    "start":  "2026-12-12T09:10:12.0000000Z",
+                                                    "stop":  "2026-12-12T10:46:27.0000000Z",
                                                     "itemId":  null,
                                                     "poster":  null,
                                                     "description":  null,
