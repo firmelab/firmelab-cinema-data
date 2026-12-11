@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-11T04:28:29.1005529Z",
+    "updated":  "2026-12-11T04:29:14.8599350Z",
     "channels":  {
                      "1":  {
                                "number":  1,
@@ -101,33 +101,24 @@
                                "number":  2,
                                "name":  "HELLA HORROR",
                                "nowPlaying":  {
-                                                  "title":  "Blade",
-                                                  "start":  "2026-12-11T02:28:56.0000000Z",
-                                                  "stop":  "2026-12-11T04:29:10.0000000Z",
-                                                  "itemId":  "b15fb14f946bc7e00478a81aa4943fdf",
-                                                  "poster":  "http://127.0.0.1:8096/Items/b15fb14f946bc7e00478a81aa4943fdf/Images/Primary",
-                                                  "description":  "The Daywalker known as \"Blade\" - a half-vampire, half-mortal man - becomes the protector of humanity against an underground army of vampires.",
-                                                  "year":  1998
+                                                  "title":  "BORDELLO OF BLOOD",
+                                                  "start":  "2026-12-11T04:29:10.0000000Z",
+                                                  "stop":  "2026-12-11T05:55:41.0000000Z",
+                                                  "itemId":  "b03986ae5fac22e258cf02b8c89bc7a4",
+                                                  "poster":  "http://127.0.0.1:8096/Items/b03986ae5fac22e258cf02b8c89bc7a4/Images/Primary",
+                                                  "description":  "Private eye Rafe Guttman is hired by repressed, born-again Katherine to find her missing bad-boy brother. The trail leads him to a whorehouse run by a thousand-year-old vampire and secretly backed by Katherine\u0027s boss, televangelist Jimmy Current.",
+                                                  "year":  1996
                                               },
                                "upNext":  {
-                                              "title":  "BORDELLO OF BLOOD",
-                                              "start":  "2026-12-11T04:29:10.0000000Z",
-                                              "stop":  "2026-12-11T05:55:41.0000000Z",
-                                              "itemId":  "b03986ae5fac22e258cf02b8c89bc7a4",
-                                              "poster":  "http://127.0.0.1:8096/Items/b03986ae5fac22e258cf02b8c89bc7a4/Images/Primary",
-                                              "description":  "Private eye Rafe Guttman is hired by repressed, born-again Katherine to find her missing bad-boy brother. The trail leads him to a whorehouse run by a thousand-year-old vampire and secretly backed by Katherine\u0027s boss, televangelist Jimmy Current.",
-                                              "year":  1996
+                                              "title":  "Nightmare on Elm Street 4 Dream Master",
+                                              "start":  "2026-12-11T05:55:41.0000000Z",
+                                              "stop":  "2026-12-11T07:29:02.0000000Z",
+                                              "itemId":  null,
+                                              "poster":  null,
+                                              "description":  null,
+                                              "year":  null
                                           },
                                "upcoming":  [
-                                                {
-                                                    "title":  "BORDELLO OF BLOOD",
-                                                    "start":  "2026-12-11T04:29:10.0000000Z",
-                                                    "stop":  "2026-12-11T05:55:41.0000000Z",
-                                                    "itemId":  "b03986ae5fac22e258cf02b8c89bc7a4",
-                                                    "poster":  "http://127.0.0.1:8096/Items/b03986ae5fac22e258cf02b8c89bc7a4/Images/Primary",
-                                                    "description":  "Private eye Rafe Guttman is hired by repressed, born-again Katherine to find her missing bad-boy brother. The trail leads him to a whorehouse run by a thousand-year-old vampire and secretly backed by Katherine\u0027s boss, televangelist Jimmy Current.",
-                                                    "year":  1996
-                                                },
                                                 {
                                                     "title":  "Nightmare on Elm Street 4 Dream Master",
                                                     "start":  "2026-12-11T05:55:41.0000000Z",
@@ -190,6 +181,15 @@
                                                     "poster":  "http://127.0.0.1:8096/Items/648811d2182191a63ce32eb861ad9020/Images/Primary",
                                                     "description":  "After kidnapping a father and his two kids, the Gecko brothers head south to a seedy Mexican bar to hide out in safety, unaware of its notorious clientele.",
                                                     "year":  1996
+                                                },
+                                                {
+                                                    "title":  "End of Days",
+                                                    "start":  "2026-12-11T18:01:48.0000000Z",
+                                                    "stop":  "2026-12-11T20:04:03.0000000Z",
+                                                    "itemId":  "6e5ccc599868e8e4908111e8e00356ea",
+                                                    "poster":  "http://127.0.0.1:8096/Items/6e5ccc599868e8e4908111e8e00356ea/Images/Primary",
+                                                    "description":  "Cynical bodyguard Jericho is hired by a man possessed by Satan, who is in search of his bride. When Jericho realizes what is happening, he must do everything he can to save the woman and the world.",
+                                                    "year":  1999
                                                 }
                                             ]
                            },
@@ -581,13 +581,13 @@
                                "number":  7,
                                "name":  "FIRMELAB MIXTAPE",
                                "nowPlaying":  {
-                                                  "title":  "Mr J-Carry",
-                                                  "start":  "2026-12-11T04:09:14.0000000Z",
-                                                  "stop":  "2026-12-11T04:29:02.0000000Z",
-                                                  "itemId":  "56c94066e018711311e81d6a3f6cc139",
-                                                  "poster":  "http://127.0.0.1:8096/Items/56c94066e018711311e81d6a3f6cc139/Images/Primary",
+                                                  "title":  "MrPayo",
+                                                  "start":  "2026-12-11T04:17:53.0000000Z",
+                                                  "stop":  "2026-12-11T04:46:35.0000000Z",
+                                                  "itemId":  "0b12be9ee205d9ce9424ae1a99da0987",
+                                                  "poster":  "http://127.0.0.1:8096/Items/0b12be9ee205d9ce9424ae1a99da0987/Images/Primary",
                                                   "description":  null,
-                                                  "year":  2026
+                                                  "year":  null
                                               },
                                "upNext":  {
                                               "title":  "Dancing Cobra",
