@@ -1,37 +1,28 @@
 {
-    "updated":  "2026-12-12T07:30:25.1742983Z",
+    "updated":  "2026-12-12T07:32:10.1171339Z",
     "channels":  {
                      "1":  {
                                "number":  1,
                                "name":  "FIRMELAB CINEMA",
                                "nowPlaying":  {
-                                                  "title":  "ROBOCOP 3",
-                                                  "start":  "2026-12-12T05:45:53.0000000Z",
-                                                  "stop":  "2026-12-12T07:31:07.0000000Z",
-                                                  "itemId":  "f702ea47ed0b775642c709d33df0fbb7",
-                                                  "poster":  "http://127.0.0.1:8096/Items/f702ea47ed0b775642c709d33df0fbb7/Images/Primary",
-                                                  "description":  "The mega corporation Omni Consumer Products is still bent on creating their pet project, Delta City, to replace the rotting city of Detroit. Unfortunately, the inhabitants of the area have no intention of abandoning their homes simply for desires of the company. To this end, OCP have decided to force them to leave by employing a ruthless mercenary army to attack and harass them. An underground resistance begins and in this fight, RoboCop must decide where his loyalties lie.",
-                                                  "year":  1993
+                                                  "title":  "Reservor Dogs",
+                                                  "start":  "2026-12-12T07:30:55.0000000Z",
+                                                  "stop":  "2026-12-12T09:10:12.0000000Z",
+                                                  "itemId":  null,
+                                                  "poster":  null,
+                                                  "description":  null,
+                                                  "year":  null
                                               },
                                "upNext":  {
-                                              "title":  "Reservor Dogs",
-                                              "start":  "2026-12-12T07:30:55.0000000Z",
-                                              "stop":  "2026-12-12T09:10:12.0000000Z",
+                                              "title":  "A1_t00",
+                                              "start":  "2026-12-12T09:10:12.0000000Z",
+                                              "stop":  "2026-12-12T10:46:39.0000000Z",
                                               "itemId":  null,
                                               "poster":  null,
                                               "description":  null,
                                               "year":  null
                                           },
                                "upcoming":  [
-                                                {
-                                                    "title":  "Reservor Dogs",
-                                                    "start":  "2026-12-12T07:30:55.0000000Z",
-                                                    "stop":  "2026-12-12T09:10:12.0000000Z",
-                                                    "itemId":  null,
-                                                    "poster":  null,
-                                                    "description":  null,
-                                                    "year":  null
-                                                },
                                                 {
                                                     "title":  "A1_t00",
                                                     "start":  "2026-12-12T09:10:12.0000000Z",
@@ -90,6 +81,15 @@
                                                     "title":  "Jacky Brown",
                                                     "start":  "2026-12-12T18:54:42.0000000Z",
                                                     "stop":  "2026-12-12T21:29:26.0000000Z",
+                                                    "itemId":  null,
+                                                    "poster":  null,
+                                                    "description":  null,
+                                                    "year":  null
+                                                },
+                                                {
+                                                    "title":  "Brave Heart",
+                                                    "start":  "2026-12-12T21:29:14.0000000Z",
+                                                    "stop":  "2026-12-13T00:27:05.0000000Z",
                                                     "itemId":  null,
                                                     "poster":  null,
                                                     "description":  null,
@@ -590,24 +590,15 @@
                                                   "year":  2026
                                               },
                                "upNext":  {
-                                              "title":  "JamminG",
-                                              "start":  "2026-12-12T07:31:58.0000000Z",
-                                              "stop":  "2026-12-12T07:35:49.0000000Z",
-                                              "itemId":  "b2cecf0dccc5ae5acdccd615e14dc5a3",
-                                              "poster":  "http://127.0.0.1:8096/Items/b2cecf0dccc5ae5acdccd615e14dc5a3/Images/Primary",
+                                              "title":  "Never 3Nding",
+                                              "start":  "2026-12-12T07:35:55.0000000Z",
+                                              "stop":  "2026-12-12T07:38:07.0000000Z",
+                                              "itemId":  "b0bd5e4d3bc1b6e8bf514feea3ca14b6",
+                                              "poster":  "http://127.0.0.1:8096/Items/b0bd5e4d3bc1b6e8bf514feea3ca14b6/Images/Primary",
                                               "description":  null,
-                                              "year":  null
+                                              "year":  2026
                                           },
                                "upcoming":  [
-                                                {
-                                                    "title":  "JamminG",
-                                                    "start":  "2026-12-12T07:31:58.0000000Z",
-                                                    "stop":  "2026-12-12T07:35:49.0000000Z",
-                                                    "itemId":  "b2cecf0dccc5ae5acdccd615e14dc5a3",
-                                                    "poster":  "http://127.0.0.1:8096/Items/b2cecf0dccc5ae5acdccd615e14dc5a3/Images/Primary",
-                                                    "description":  null,
-                                                    "year":  null
-                                                },
                                                 {
                                                     "title":  "Never 3Nding",
                                                     "start":  "2026-12-12T07:35:55.0000000Z",
@@ -668,6 +659,15 @@
                                                     "stop":  "2026-12-12T08:14:50.0000000Z",
                                                     "itemId":  "96ef399026bee200d406b0d57e3e2b4c",
                                                     "poster":  "http://127.0.0.1:8096/Items/96ef399026bee200d406b0d57e3e2b4c/Images/Primary",
+                                                    "description":  null,
+                                                    "year":  2026
+                                                },
+                                                {
+                                                    "title":  "Biggie Mobbing",
+                                                    "start":  "2026-12-12T07:48:39.0000000Z",
+                                                    "stop":  "2026-12-12T08:32:37.0000000Z",
+                                                    "itemId":  "ea55dc3bb77329e31430bf9c8f091753",
+                                                    "poster":  "http://127.0.0.1:8096/Items/ea55dc3bb77329e31430bf9c8f091753/Images/Primary",
                                                     "description":  null,
                                                     "year":  2026
                                                 }
