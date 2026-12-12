@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-12T19:01:14.8582157Z",
+    "updated":  "2026-12-12T19:02:18.9614811Z",
     "channels":  {
                      "1":  {
                                "number":  1,
@@ -7,7 +7,7 @@
                                "nowPlaying":  {
                                                   "title":  "Jacky Brown",
                                                   "start":  "2026-12-12T18:54:42.0000000Z",
-                                                  "stop":  "2026-12-12T21:29:14.0000000Z",
+                                                  "stop":  "2026-12-12T21:29:26.0000000Z",
                                                   "itemId":  null,
                                                   "poster":  null,
                                                   "description":  null,
@@ -16,7 +16,7 @@
                                "upNext":  {
                                               "title":  "Brave Heart",
                                               "start":  "2026-12-12T21:29:14.0000000Z",
-                                              "stop":  "2026-12-13T00:27:17.0000000Z",
+                                              "stop":  "2026-12-13T00:27:05.0000000Z",
                                               "itemId":  null,
                                               "poster":  null,
                                               "description":  null,
@@ -26,7 +26,7 @@
                                                 {
                                                     "title":  "Brave Heart",
                                                     "start":  "2026-12-12T21:29:14.0000000Z",
-                                                    "stop":  "2026-12-13T00:27:17.0000000Z",
+                                                    "stop":  "2026-12-13T00:27:05.0000000Z",
                                                     "itemId":  null,
                                                     "poster":  null,
                                                     "description":  null,
@@ -35,7 +35,7 @@
                                                 {
                                                     "title":  "BULLITT_SPECIAL_EDITION_DISC_1-B4_t00",
                                                     "start":  "2026-12-13T00:27:05.0000000Z",
-                                                    "stop":  "2026-12-13T02:21:00.0000000Z",
+                                                    "stop":  "2026-12-13T02:21:12.0000000Z",
                                                     "itemId":  null,
                                                     "poster":  null,
                                                     "description":  null,
@@ -44,7 +44,7 @@
                                                 {
                                                     "title":  "John Wick",
                                                     "start":  "2026-12-13T02:21:00.0000000Z",
-                                                    "stop":  "2026-12-13T04:02:49.0000000Z",
+                                                    "stop":  "2026-12-13T04:02:37.0000000Z",
                                                     "itemId":  "84b70d75a3d957b57b02cf83796504a8",
                                                     "poster":  "http://127.0.0.1:8096/Items/84b70d75a3d957b57b02cf83796504a8/Images/Primary",
                                                     "description":  "Ex-hitman John Wick comes out of retirement to track down the gangsters that took everything from him.",
@@ -53,7 +53,7 @@
                                                 {
                                                     "title":  "Firmelab Cinema",
                                                     "start":  "2026-12-13T04:02:37.0000000Z",
-                                                    "stop":  "2026-12-13T06:18:37.0000000Z",
+                                                    "stop":  "2026-12-13T06:18:49.0000000Z",
                                                     "itemId":  null,
                                                     "poster":  null,
                                                     "description":  null,
@@ -62,7 +62,7 @@
                                                 {
                                                     "title":  "Critters",
                                                     "start":  "2026-12-13T06:18:48.0000000Z",
-                                                    "stop":  "2026-12-13T07:44:52.0000000Z",
+                                                    "stop":  "2026-12-13T07:44:40.0000000Z",
                                                     "itemId":  "54493e812aba3ee1edef65108ed95c05",
                                                     "poster":  "http://127.0.0.1:8096/Items/54493e812aba3ee1edef65108ed95c05/Images/Primary",
                                                     "description":  "Three bounty hunters from space fly back to the town of Grovers Bend, hoping to save local residents from a new batch of Critter eggs.",
@@ -71,7 +71,7 @@
                                                 {
                                                     "title":  "CHRISTINE",
                                                     "start":  "2026-12-13T07:44:52.0000000Z",
-                                                    "stop":  "2026-12-13T09:34:53.0000000Z",
+                                                    "stop":  "2026-12-13T09:35:05.0000000Z",
                                                     "itemId":  "91dc7dc3ea26a9c92725048bc480729c",
                                                     "poster":  "http://127.0.0.1:8096/Items/91dc7dc3ea26a9c92725048bc480729c/Images/Primary",
                                                     "description":  "Nerdy high schooler Arnie Cunningham falls for Christine, a rusty 1958 Plymouth Fury, and becomes obsessed with restoring the classic automobile to her former glory. As the car changes, so does Arnie, whose newfound confidence turns to arrogance behind the wheel of his exotic beauty. Arnie\u0027s girlfriend Leigh and best friend Dennis reach out to him, only to be met by a Fury like no other.",
@@ -80,7 +80,7 @@
                                                 {
                                                     "title":  "B1_t00",
                                                     "start":  "2026-12-13T09:35:05.0000000Z",
-                                                    "stop":  "2026-12-13T11:15:46.0000000Z",
+                                                    "stop":  "2026-12-13T11:15:35.0000000Z",
                                                     "itemId":  null,
                                                     "poster":  null,
                                                     "description":  null,
@@ -89,7 +89,7 @@
                                                 {
                                                     "title":  "Resident Evil",
                                                     "start":  "2026-12-13T11:15:47.0000000Z",
-                                                    "stop":  "2026-12-13T12:56:18.0000000Z",
+                                                    "stop":  "2026-12-13T12:56:29.0000000Z",
                                                     "itemId":  "760d913661074a3a3f5a58738842a2f8",
                                                     "poster":  "http://127.0.0.1:8096/Items/760d913661074a3a3f5a58738842a2f8/Images/Primary",
                                                     "description":  "When a virus leaks from a top-secret facility, turning all resident researchers into ravenous zombies and their lab animals into mutated hounds from hell, the government sends in an elite military task force to contain the outbreak.",
@@ -581,11 +581,11 @@
                                "number":  7,
                                "name":  "FIRMELAB MIXTAPE",
                                "nowPlaying":  {
-                                                  "title":  "After H0uRs",
-                                                  "start":  "2026-12-12T18:37:56.0000000Z",
-                                                  "stop":  "2026-12-12T19:15:58.0000000Z",
-                                                  "itemId":  "150bbae732cd647eeed3060cd67b032f",
-                                                  "poster":  "http://127.0.0.1:8096/Items/150bbae732cd647eeed3060cd67b032f/Images/Primary",
+                                                  "title":  "BloodJoke",
+                                                  "start":  "2026-12-12T18:58:39.0000000Z",
+                                                  "stop":  "2026-12-12T19:08:52.0000000Z",
+                                                  "itemId":  "ab147d9166b415b8684bbdb5457ea0c3",
+                                                  "poster":  "http://127.0.0.1:8096/Items/ab147d9166b415b8684bbdb5457ea0c3/Images/Primary",
                                                   "description":  null,
                                                   "year":  null
                                               },
@@ -611,7 +611,7 @@
                                                 {
                                                     "title":  "DnBaPCsht",
                                                     "start":  "2026-12-12T19:09:04.0000000Z",
-                                                    "stop":  "2026-12-12T19:33:16.0000000Z",
+                                                    "stop":  "2026-12-12T19:10:02.0000000Z",
                                                     "itemId":  "d2296bca99a831548bbada0bb3bac719",
                                                     "poster":  "http://127.0.0.1:8096/Items/d2296bca99a831548bbada0bb3bac719/Images/Primary",
                                                     "description":  null,
@@ -620,7 +620,7 @@
                                                 {
                                                     "title":  "Duende",
                                                     "start":  "2026-12-12T19:10:02.0000000Z",
-                                                    "stop":  "2026-12-12T19:51:50.0000000Z",
+                                                    "stop":  "2026-12-12T19:30:24.0000000Z",
                                                     "itemId":  "80d6feb8f0c835e935a80db3275c5412",
                                                     "poster":  "http://127.0.0.1:8096/Items/80d6feb8f0c835e935a80db3275c5412/Images/Primary",
                                                     "description":  null,
@@ -629,7 +629,7 @@
                                                 {
                                                     "title":  "JamminG",
                                                     "start":  "2026-12-12T19:11:44.0000000Z",
-                                                    "stop":  "2026-12-12T20:03:47.0000000Z",
+                                                    "stop":  "2026-12-12T19:15:41.0000000Z",
                                                     "itemId":  "b2cecf0dccc5ae5acdccd615e14dc5a3",
                                                     "poster":  "http://127.0.0.1:8096/Items/b2cecf0dccc5ae5acdccd615e14dc5a3/Images/Primary",
                                                     "description":  null,
@@ -638,7 +638,7 @@
                                                 {
                                                     "title":  "Never 3Nding",
                                                     "start":  "2026-12-12T19:15:41.0000000Z",
-                                                    "stop":  "2026-12-12T19:17:53.0000000Z",
+                                                    "stop":  "2026-12-12T19:26:26.0000000Z",
                                                     "itemId":  "b0bd5e4d3bc1b6e8bf514feea3ca14b6",
                                                     "poster":  "http://127.0.0.1:8096/Items/b0bd5e4d3bc1b6e8bf514feea3ca14b6/Images/Primary",
                                                     "description":  null,
@@ -647,7 +647,7 @@
                                                 {
                                                     "title":  "Ninja Now",
                                                     "start":  "2026-12-12T19:17:53.0000000Z",
-                                                    "stop":  "2026-12-12T19:55:27.0000000Z",
+                                                    "stop":  "2026-12-12T19:27:08.0000000Z",
                                                     "itemId":  "f25fab92641c380c3ad5f0e4bd8f564f",
                                                     "poster":  "http://127.0.0.1:8096/Items/f25fab92641c380c3ad5f0e4bd8f564f/Images/Primary",
                                                     "description":  null,
@@ -656,7 +656,7 @@
                                                 {
                                                     "title":  "SSBI4649",
                                                     "start":  "2026-12-12T19:18:35.0000000Z",
-                                                    "stop":  "2026-12-12T19:19:24.0000000Z",
+                                                    "stop":  "2026-12-12T19:27:57.0000000Z",
                                                     "itemId":  null,
                                                     "poster":  null,
                                                     "description":  null,
@@ -665,7 +665,7 @@
                                                 {
                                                     "title":  "Arnold Dynamite",
                                                     "start":  "2026-12-12T19:19:24.0000000Z",
-                                                    "stop":  "2026-12-12T19:50:10.0000000Z",
+                                                    "stop":  "2026-12-12T19:48:12.0000000Z",
                                                     "itemId":  "a94cc09438ee0989a8e020ffa3a9ae4f",
                                                     "poster":  "http://127.0.0.1:8096/Items/a94cc09438ee0989a8e020ffa3a9ae4f/Images/Primary",
                                                     "description":  null,
