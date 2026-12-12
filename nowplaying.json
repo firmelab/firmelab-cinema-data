@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-12T20:01:18.0804190Z",
+    "updated":  "2026-12-12T20:02:22.5711980Z",
     "channels":  {
                      "1":  {
                                "number":  1,
@@ -227,7 +227,7 @@
                                                 {
                                                     "title":  "John Wick",
                                                     "start":  "2026-12-12T22:36:36.0000000Z",
-                                                    "stop":  "2026-12-13T00:18:09.0000000Z",
+                                                    "stop":  "2026-12-13T00:17:49.0000000Z",
                                                     "itemId":  "84b70d75a3d957b57b02cf83796504a8",
                                                     "poster":  "http://127.0.0.1:8096/Items/84b70d75a3d957b57b02cf83796504a8/Images/Primary",
                                                     "description":  "Ex-hitman John Wick comes out of retirement to track down the gangsters that took everything from him.",
@@ -236,7 +236,7 @@
                                                 {
                                                     "title":  "Bourne Supremacy",
                                                     "start":  "2026-12-13T00:17:49.0000000Z",
-                                                    "stop":  "2026-12-13T02:06:22.0000000Z",
+                                                    "stop":  "2026-12-13T02:06:42.0000000Z",
                                                     "itemId":  "031faf0da71af121647ff2d37294b07a",
                                                     "poster":  "http://127.0.0.1:8096/Items/031faf0da71af121647ff2d37294b07a/Images/Primary",
                                                     "description":  "A CIA operation to purchase classified Russian documents is blown by a rival agent, who then shows up in the sleepy seaside village where Bourne and Marie have been living. The pair run for their lives and Bourne, who promised retaliation should anyone from his former life attempt contact, is forced to once again take up his life as a trained assassin to survive.",
@@ -272,7 +272,7 @@
                                                 {
                                                     "title":  "Black Hawk Down",
                                                     "start":  "2026-12-13T08:02:39.0000000Z",
-                                                    "stop":  "2026-12-13T10:27:20.0000000Z",
+                                                    "stop":  "2026-12-13T10:27:00.0000000Z",
                                                     "itemId":  "13a3adecb7fa0754cb70c70e69d05c3c",
                                                     "poster":  "http://127.0.0.1:8096/Items/13a3adecb7fa0754cb70c70e69d05c3c/Images/Primary",
                                                     "description":  "When U.S. Rangers and an elite Delta Force team attempt to kidnap two underlings of a Somali warlord, their Black Hawk helicopters are shot down, and the Americans suffer heavy casualties, facing intense fighting from the militia on the ground.",
@@ -281,7 +281,7 @@
                                                 {
                                                     "title":  "Predator",
                                                     "start":  "2026-12-13T10:27:00.0000000Z",
-                                                    "stop":  "2026-12-13T12:13:34.0000000Z",
+                                                    "stop":  "2026-12-13T12:13:54.0000000Z",
                                                     "itemId":  "9745bbd80aedfd3750130547f37af704",
                                                     "poster":  "http://127.0.0.1:8096/Items/9745bbd80aedfd3750130547f37af704/Images/Primary",
                                                     "description":  "A team of elite commandos on a secret mission in a Central American jungle come to find themselves hunted by an extraterrestrial warrior.",
@@ -581,46 +581,28 @@
                                "number":  7,
                                "name":  "FIRMELAB MIXTAPE",
                                "nowPlaying":  {
-                                                  "title":  "Oz",
-                                                  "start":  "2026-12-12T19:40:42.0000000Z",
-                                                  "stop":  "2026-12-12T20:19:36.0000000Z",
-                                                  "itemId":  "f332ba1673f9273e5349cd38b640cf51",
-                                                  "poster":  "http://127.0.0.1:8096/Items/f332ba1673f9273e5349cd38b640cf51/Images/Primary",
+                                                  "title":  "Never 3Nding",
+                                                  "start":  "2026-12-12T19:59:25.0000000Z",
+                                                  "stop":  "2026-12-12T20:10:14.0000000Z",
+                                                  "itemId":  "b0bd5e4d3bc1b6e8bf514feea3ca14b6",
+                                                  "poster":  "http://127.0.0.1:8096/Items/b0bd5e4d3bc1b6e8bf514feea3ca14b6/Images/Primary",
                                                   "description":  null,
                                                   "year":  2026
                                               },
                                "upNext":  {
-                                              "title":  "Ninja Now",
-                                              "start":  "2026-12-12T20:01:37.0000000Z",
-                                              "stop":  "2026-12-12T20:38:33.0000000Z",
-                                              "itemId":  "f25fab92641c380c3ad5f0e4bd8f564f",
-                                              "poster":  "http://127.0.0.1:8096/Items/f25fab92641c380c3ad5f0e4bd8f564f/Images/Primary",
+                                              "title":  "Arnold Dynamite",
+                                              "start":  "2026-12-12T20:03:08.0000000Z",
+                                              "stop":  "2026-12-12T20:04:36.0000000Z",
+                                              "itemId":  "a94cc09438ee0989a8e020ffa3a9ae4f",
+                                              "poster":  "http://127.0.0.1:8096/Items/a94cc09438ee0989a8e020ffa3a9ae4f/Images/Primary",
                                               "description":  null,
-                                              "year":  null
+                                              "year":  2026
                                           },
                                "upcoming":  [
                                                 {
-                                                    "title":  "Ninja Now",
-                                                    "start":  "2026-12-12T20:01:37.0000000Z",
-                                                    "stop":  "2026-12-12T20:38:33.0000000Z",
-                                                    "itemId":  "f25fab92641c380c3ad5f0e4bd8f564f",
-                                                    "poster":  "http://127.0.0.1:8096/Items/f25fab92641c380c3ad5f0e4bd8f564f/Images/Primary",
-                                                    "description":  null,
-                                                    "year":  null
-                                                },
-                                                {
-                                                    "title":  "SSBI4649",
-                                                    "start":  "2026-12-12T20:02:19.0000000Z",
-                                                    "stop":  "2026-12-12T20:19:17.0000000Z",
-                                                    "itemId":  null,
-                                                    "poster":  null,
-                                                    "description":  null,
-                                                    "year":  null
-                                                },
-                                                {
                                                     "title":  "Arnold Dynamite",
                                                     "start":  "2026-12-12T20:03:08.0000000Z",
-                                                    "stop":  "2026-12-12T20:20:46.0000000Z",
+                                                    "stop":  "2026-12-12T20:04:36.0000000Z",
                                                     "itemId":  "a94cc09438ee0989a8e020ffa3a9ae4f",
                                                     "poster":  "http://127.0.0.1:8096/Items/a94cc09438ee0989a8e020ffa3a9ae4f/Images/Primary",
                                                     "description":  null,
@@ -629,7 +611,7 @@
                                                 {
                                                     "title":  "0Ld Sc00L",
                                                     "start":  "2026-12-12T20:04:36.0000000Z",
-                                                    "stop":  "2026-12-12T20:36:52.0000000Z",
+                                                    "stop":  "2026-12-12T20:24:05.0000000Z",
                                                     "itemId":  "1cfb20978adb7b78ed63d2c4e73b3499",
                                                     "poster":  "http://127.0.0.1:8096/Items/1cfb20978adb7b78ed63d2c4e73b3499/Images/Primary",
                                                     "description":  null,
@@ -638,7 +620,7 @@
                                                 {
                                                     "title":  "After H0uRs",
                                                     "start":  "2026-12-12T20:05:24.0000000Z",
-                                                    "stop":  "2026-12-12T20:29:54.0000000Z",
+                                                    "stop":  "2026-12-12T20:06:13.0000000Z",
                                                     "itemId":  "150bbae732cd647eeed3060cd67b032f",
                                                     "poster":  "http://127.0.0.1:8096/Items/150bbae732cd647eeed3060cd67b032f/Images/Primary",
                                                     "description":  null,
@@ -647,7 +629,7 @@
                                                 {
                                                     "title":  "Ass Kicker Bruce",
                                                     "start":  "2026-12-12T20:06:13.0000000Z",
-                                                    "stop":  "2026-12-12T20:12:09.0000000Z",
+                                                    "stop":  "2026-12-12T20:20:42.0000000Z",
                                                     "itemId":  "96ef399026bee200d406b0d57e3e2b4c",
                                                     "poster":  "http://127.0.0.1:8096/Items/96ef399026bee200d406b0d57e3e2b4c/Images/Primary",
                                                     "description":  null,
@@ -656,7 +638,7 @@
                                                 {
                                                     "title":  "Biggie Mobbing",
                                                     "start":  "2026-12-12T20:12:09.0000000Z",
-                                                    "stop":  "2026-12-12T20:36:16.0000000Z",
+                                                    "stop":  "2026-12-12T20:21:23.0000000Z",
                                                     "itemId":  "ea55dc3bb77329e31430bf9c8f091753",
                                                     "poster":  "http://127.0.0.1:8096/Items/ea55dc3bb77329e31430bf9c8f091753/Images/Primary",
                                                     "description":  null,
@@ -665,9 +647,27 @@
                                                 {
                                                     "title":  "Chingadasos",
                                                     "start":  "2026-12-12T20:12:50.0000000Z",
-                                                    "stop":  "2026-12-12T20:54:15.0000000Z",
+                                                    "stop":  "2026-12-12T20:23:15.0000000Z",
                                                     "itemId":  "8988d98fd90679aab5aff5b786344b1c",
                                                     "poster":  "http://127.0.0.1:8096/Items/8988d98fd90679aab5aff5b786344b1c/Images/Primary",
+                                                    "description":  null,
+                                                    "year":  2026
+                                                },
+                                                {
+                                                    "title":  "Mr J-Carry",
+                                                    "start":  "2026-12-12T20:14:42.0000000Z",
+                                                    "stop":  "2026-12-12T20:42:58.0000000Z",
+                                                    "itemId":  "56c94066e018711311e81d6a3f6cc139",
+                                                    "poster":  "http://127.0.0.1:8096/Items/56c94066e018711311e81d6a3f6cc139/Images/Primary",
+                                                    "description":  null,
+                                                    "year":  2026
+                                                },
+                                                {
+                                                    "title":  "T2",
+                                                    "start":  "2026-12-12T20:15:38.0000000Z",
+                                                    "stop":  "2026-12-12T20:16:10.0000000Z",
+                                                    "itemId":  "1315943017e226076a7899408d36dec5",
+                                                    "poster":  "http://127.0.0.1:8096/Items/1315943017e226076a7899408d36dec5/Images/Primary",
                                                     "description":  null,
                                                     "year":  2026
                                                 }
