@@ -1,37 +1,28 @@
 {
-    "updated":  "2026-12-12T05:45:24.7980013Z",
+    "updated":  "2026-12-12T05:46:14.7597469Z",
     "channels":  {
                      "1":  {
                                "number":  1,
                                "name":  "FIRMELAB CINEMA",
                                "nowPlaying":  {
-                                                  "title":  "CHRISTINE",
-                                                  "start":  "2026-12-12T03:55:39.0000000Z",
-                                                  "stop":  "2026-12-12T05:46:04.0000000Z",
-                                                  "itemId":  "91dc7dc3ea26a9c92725048bc480729c",
-                                                  "poster":  "http://127.0.0.1:8096/Items/91dc7dc3ea26a9c92725048bc480729c/Images/Primary",
-                                                  "description":  "Nerdy high schooler Arnie Cunningham falls for Christine, a rusty 1958 Plymouth Fury, and becomes obsessed with restoring the classic automobile to her former glory. As the car changes, so does Arnie, whose newfound confidence turns to arrogance behind the wheel of his exotic beauty. Arnie\u0027s girlfriend Leigh and best friend Dennis reach out to him, only to be met by a Fury like no other.",
-                                                  "year":  1983
+                                                  "title":  "ROBOCOP 3",
+                                                  "start":  "2026-12-12T05:45:53.0000000Z",
+                                                  "stop":  "2026-12-12T07:30:55.0000000Z",
+                                                  "itemId":  "f702ea47ed0b775642c709d33df0fbb7",
+                                                  "poster":  "http://127.0.0.1:8096/Items/f702ea47ed0b775642c709d33df0fbb7/Images/Primary",
+                                                  "description":  "The mega corporation Omni Consumer Products is still bent on creating their pet project, Delta City, to replace the rotting city of Detroit. Unfortunately, the inhabitants of the area have no intention of abandoning their homes simply for desires of the company. To this end, OCP have decided to force them to leave by employing a ruthless mercenary army to attack and harass them. An underground resistance begins and in this fight, RoboCop must decide where his loyalties lie.",
+                                                  "year":  1993
                                               },
                                "upNext":  {
-                                              "title":  "ROBOCOP 3",
-                                              "start":  "2026-12-12T05:45:53.0000000Z",
-                                              "stop":  "2026-12-12T07:30:55.0000000Z",
-                                              "itemId":  "f702ea47ed0b775642c709d33df0fbb7",
-                                              "poster":  "http://127.0.0.1:8096/Items/f702ea47ed0b775642c709d33df0fbb7/Images/Primary",
-                                              "description":  "The mega corporation Omni Consumer Products is still bent on creating their pet project, Delta City, to replace the rotting city of Detroit. Unfortunately, the inhabitants of the area have no intention of abandoning their homes simply for desires of the company. To this end, OCP have decided to force them to leave by employing a ruthless mercenary army to attack and harass them. An underground resistance begins and in this fight, RoboCop must decide where his loyalties lie.",
-                                              "year":  1993
+                                              "title":  "Reservor Dogs",
+                                              "start":  "2026-12-12T07:30:55.0000000Z",
+                                              "stop":  "2026-12-12T09:10:24.0000000Z",
+                                              "itemId":  null,
+                                              "poster":  null,
+                                              "description":  null,
+                                              "year":  null
                                           },
                                "upcoming":  [
-                                                {
-                                                    "title":  "ROBOCOP 3",
-                                                    "start":  "2026-12-12T05:45:53.0000000Z",
-                                                    "stop":  "2026-12-12T07:30:55.0000000Z",
-                                                    "itemId":  "f702ea47ed0b775642c709d33df0fbb7",
-                                                    "poster":  "http://127.0.0.1:8096/Items/f702ea47ed0b775642c709d33df0fbb7/Images/Primary",
-                                                    "description":  "The mega corporation Omni Consumer Products is still bent on creating their pet project, Delta City, to replace the rotting city of Detroit. Unfortunately, the inhabitants of the area have no intention of abandoning their homes simply for desires of the company. To this end, OCP have decided to force them to leave by employing a ruthless mercenary army to attack and harass them. An underground resistance begins and in this fight, RoboCop must decide where his loyalties lie.",
-                                                    "year":  1993
-                                                },
                                                 {
                                                     "title":  "Reservor Dogs",
                                                     "start":  "2026-12-12T07:30:55.0000000Z",
@@ -90,6 +81,15 @@
                                                     "title":  "Rambo First Blood",
                                                     "start":  "2026-12-12T17:21:21.0000000Z",
                                                     "stop":  "2026-12-12T18:54:53.0000000Z",
+                                                    "itemId":  null,
+                                                    "poster":  null,
+                                                    "description":  null,
+                                                    "year":  null
+                                                },
+                                                {
+                                                    "title":  "Jacky Brown",
+                                                    "start":  "2026-12-12T18:54:42.0000000Z",
+                                                    "stop":  "2026-12-12T21:29:14.0000000Z",
                                                     "itemId":  null,
                                                     "poster":  null,
                                                     "description":  null,
