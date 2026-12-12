@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-12T06:22:17.0442257Z",
+    "updated":  "2026-12-12T06:23:15.0862930Z",
     "channels":  {
                      "1":  {
                                "number":  1,
@@ -101,33 +101,24 @@
                                "number":  2,
                                "name":  "HELLA HORROR",
                                "nowPlaying":  {
-                                                  "title":  "A Nightmare on Elm Street 2 Freddy\u0027s Revenge",
-                                                  "start":  "2026-12-12T04:56:51.0000000Z",
-                                                  "stop":  "2026-12-12T06:22:25.0000000Z",
+                                                  "title":  "D1_t00",
+                                                  "start":  "2026-12-12T06:22:25.0000000Z",
+                                                  "stop":  "2026-12-12T08:34:03.0000000Z",
                                                   "itemId":  null,
                                                   "poster":  null,
                                                   "description":  null,
                                                   "year":  null
                                               },
                                "upNext":  {
-                                              "title":  "D1_t00",
-                                              "start":  "2026-12-12T06:22:25.0000000Z",
-                                              "stop":  "2026-12-12T08:34:03.0000000Z",
-                                              "itemId":  null,
-                                              "poster":  null,
-                                              "description":  null,
-                                              "year":  null
+                                              "title":  "Resident Evil",
+                                              "start":  "2026-12-12T08:34:03.0000000Z",
+                                              "stop":  "2026-12-12T10:14:34.0000000Z",
+                                              "itemId":  "760d913661074a3a3f5a58738842a2f8",
+                                              "poster":  "http://127.0.0.1:8096/Items/760d913661074a3a3f5a58738842a2f8/Images/Primary",
+                                              "description":  "When a virus leaks from a top-secret facility, turning all resident researchers into ravenous zombies and their lab animals into mutated hounds from hell, the government sends in an elite military task force to contain the outbreak.",
+                                              "year":  2002
                                           },
                                "upcoming":  [
-                                                {
-                                                    "title":  "D1_t00",
-                                                    "start":  "2026-12-12T06:22:25.0000000Z",
-                                                    "stop":  "2026-12-12T08:34:03.0000000Z",
-                                                    "itemId":  null,
-                                                    "poster":  null,
-                                                    "description":  null,
-                                                    "year":  null
-                                                },
                                                 {
                                                     "title":  "Resident Evil",
                                                     "start":  "2026-12-12T08:34:03.0000000Z",
@@ -190,6 +181,15 @@
                                                     "poster":  "http://127.0.0.1:8096/Items/b03986ae5fac22e258cf02b8c89bc7a4/Images/Primary",
                                                     "description":  "Private eye Rafe Guttman is hired by repressed, born-again Katherine to find her missing bad-boy brother. The trail leads him to a whorehouse run by a thousand-year-old vampire and secretly backed by Katherine\u0027s boss, televangelist Jimmy Current.",
                                                     "year":  1996
+                                                },
+                                                {
+                                                    "title":  "CHRISTINE",
+                                                    "start":  "2026-12-12T20:46:51.0000000Z",
+                                                    "stop":  "2026-12-12T22:36:53.0000000Z",
+                                                    "itemId":  "91dc7dc3ea26a9c92725048bc480729c",
+                                                    "poster":  "http://127.0.0.1:8096/Items/91dc7dc3ea26a9c92725048bc480729c/Images/Primary",
+                                                    "description":  "Nerdy high schooler Arnie Cunningham falls for Christine, a rusty 1958 Plymouth Fury, and becomes obsessed with restoring the classic automobile to her former glory. As the car changes, so does Arnie, whose newfound confidence turns to arrogance behind the wheel of his exotic beauty. Arnie\u0027s girlfriend Leigh and best friend Dennis reach out to him, only to be met by a Fury like no other.",
+                                                    "year":  1983
                                                 }
                                             ]
                            },
