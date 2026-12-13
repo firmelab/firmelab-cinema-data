@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-13T00:39:14.9129756Z",
+    "updated":  "2026-12-13T00:40:14.8725976Z",
     "channels":  {
                      "1":  {
                                "number":  1,
@@ -101,33 +101,24 @@
                                "number":  2,
                                "name":  "HELLA HORROR",
                                "nowPlaying":  {
-                                                  "title":  "World War Z",
-                                                  "start":  "2026-12-12T22:36:53.0000000Z",
-                                                  "stop":  "2026-12-13T00:40:06.0000000Z",
-                                                  "itemId":  "f06f1c3339ca4b03a2778cabeda70a50",
-                                                  "poster":  "http://127.0.0.1:8096/Items/f06f1c3339ca4b03a2778cabeda70a50/Images/Primary",
-                                                  "description":  "Life for former United Nations investigator Gerry Lane and his family seems content. Suddenly, the world is plagued by a mysterious infection turning whole human populations into rampaging mindless zombies. After barely escaping the chaos, Lane is persuaded to go on a mission to investigate this disease. What follows is a perilous trek around the world where Lane must brave horrific dangers and long odds to find answers before human civilization falls.",
-                                                  "year":  2013
+                                                  "title":  "B1_t00",
+                                                  "start":  "2026-12-13T00:40:06.0000000Z",
+                                                  "stop":  "2026-12-13T02:44:10.0000000Z",
+                                                  "itemId":  null,
+                                                  "poster":  null,
+                                                  "description":  null,
+                                                  "year":  null
                                               },
                                "upNext":  {
-                                              "title":  "B1_t00",
-                                              "start":  "2026-12-13T00:40:06.0000000Z",
-                                              "stop":  "2026-12-13T02:44:10.0000000Z",
+                                              "title":  "A Nightmare on Elm Street 2 Freddy\u0027s Revenge",
+                                              "start":  "2026-12-13T02:44:10.0000000Z",
+                                              "stop":  "2026-12-13T04:09:43.0000000Z",
                                               "itemId":  null,
                                               "poster":  null,
                                               "description":  null,
                                               "year":  null
                                           },
                                "upcoming":  [
-                                                {
-                                                    "title":  "B1_t00",
-                                                    "start":  "2026-12-13T00:40:06.0000000Z",
-                                                    "stop":  "2026-12-13T02:44:10.0000000Z",
-                                                    "itemId":  null,
-                                                    "poster":  null,
-                                                    "description":  null,
-                                                    "year":  null
-                                                },
                                                 {
                                                     "title":  "A Nightmare on Elm Street 2 Freddy\u0027s Revenge",
                                                     "start":  "2026-12-13T02:44:10.0000000Z",
@@ -186,6 +177,15 @@
                                                     "title":  "Resident Evil- Apocalypse",
                                                     "start":  "2026-12-13T12:50:08.0000000Z",
                                                     "stop":  "2026-12-13T14:23:57.0000000Z",
+                                                    "itemId":  null,
+                                                    "poster":  null,
+                                                    "description":  null,
+                                                    "year":  null
+                                                },
+                                                {
+                                                    "title":  "Nightmare on Elm Street 4 Dream Master",
+                                                    "start":  "2026-12-13T14:23:57.0000000Z",
+                                                    "stop":  "2026-12-13T15:57:17.0000000Z",
                                                     "itemId":  null,
                                                     "poster":  null,
                                                     "description":  null,
