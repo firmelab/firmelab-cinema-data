@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-13T02:43:15.0392684Z",
+    "updated":  "2026-12-13T02:44:14.9949257Z",
     "channels":  {
                      "1":  {
                                "number":  1,
@@ -101,33 +101,24 @@
                                "number":  2,
                                "name":  "HELLA HORROR",
                                "nowPlaying":  {
-                                                  "title":  "B1_t00",
-                                                  "start":  "2026-12-13T00:40:06.0000000Z",
-                                                  "stop":  "2026-12-13T02:44:10.0000000Z",
+                                                  "title":  "A Nightmare on Elm Street 2 Freddy\u0027s Revenge",
+                                                  "start":  "2026-12-13T02:44:10.0000000Z",
+                                                  "stop":  "2026-12-13T04:09:43.0000000Z",
                                                   "itemId":  null,
                                                   "poster":  null,
                                                   "description":  null,
                                                   "year":  null
                                               },
                                "upNext":  {
-                                              "title":  "A Nightmare on Elm Street 2 Freddy\u0027s Revenge",
-                                              "start":  "2026-12-13T02:44:10.0000000Z",
-                                              "stop":  "2026-12-13T04:09:43.0000000Z",
+                                              "title":  "D1_t00",
+                                              "start":  "2026-12-13T04:09:43.0000000Z",
+                                              "stop":  "2026-12-13T06:21:21.0000000Z",
                                               "itemId":  null,
                                               "poster":  null,
                                               "description":  null,
                                               "year":  null
                                           },
                                "upcoming":  [
-                                                {
-                                                    "title":  "A Nightmare on Elm Street 2 Freddy\u0027s Revenge",
-                                                    "start":  "2026-12-13T02:44:10.0000000Z",
-                                                    "stop":  "2026-12-13T04:09:43.0000000Z",
-                                                    "itemId":  null,
-                                                    "poster":  null,
-                                                    "description":  null,
-                                                    "year":  null
-                                                },
                                                 {
                                                     "title":  "D1_t00",
                                                     "start":  "2026-12-13T04:09:43.0000000Z",
@@ -190,6 +181,15 @@
                                                     "poster":  null,
                                                     "description":  null,
                                                     "year":  null
+                                                },
+                                                {
+                                                    "title":  "Dawn of the Dead",
+                                                    "start":  "2026-12-13T15:57:17.0000000Z",
+                                                    "stop":  "2026-12-13T17:46:50.0000000Z",
+                                                    "itemId":  "81128dc83639caeaf0dc4a9ce1d693c0",
+                                                    "poster":  "http://127.0.0.1:8096/Items/81128dc83639caeaf0dc4a9ce1d693c0/Images/Primary",
+                                                    "description":  "A group of survivors take refuge in a shopping mall after the world is taken over by aggressive, flesh-eating zombies.",
+                                                    "year":  2004
                                                 }
                                             ]
                            },
@@ -581,13 +581,13 @@
                                "number":  7,
                                "name":  "FIRMELAB MIXTAPE",
                                "nowPlaying":  {
-                                                  "title":  "Oz",
-                                                  "start":  "2026-12-13T02:14:19.0000000Z",
-                                                  "stop":  "2026-12-13T02:43:37.0000000Z",
-                                                  "itemId":  "f332ba1673f9273e5349cd38b640cf51",
-                                                  "poster":  "http://127.0.0.1:8096/Items/f332ba1673f9273e5349cd38b640cf51/Images/Primary",
+                                                  "title":  "After H0uRs",
+                                                  "start":  "2026-12-13T02:39:01.0000000Z",
+                                                  "stop":  "2026-12-13T03:17:03.0000000Z",
+                                                  "itemId":  "150bbae732cd647eeed3060cd67b032f",
+                                                  "poster":  "http://127.0.0.1:8096/Items/150bbae732cd647eeed3060cd67b032f/Images/Primary",
                                                   "description":  null,
-                                                  "year":  2026
+                                                  "year":  null
                                               },
                                "upNext":  {
                                               "title":  "Biggie Mobbing",
