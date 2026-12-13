@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-13T14:01:15.8162631Z",
+    "updated":  "2026-12-13T14:02:15.7724897Z",
     "channels":  {
                      "1":  {
                                "number":  1,
@@ -227,7 +227,7 @@
                                                 {
                                                     "title":  "Conan The Barbarian",
                                                     "start":  "2026-12-13T17:56:55.0000000Z",
-                                                    "stop":  "2026-12-13T20:07:36.0000000Z",
+                                                    "stop":  "2026-12-13T20:07:16.0000000Z",
                                                     "itemId":  "d0a933c7f9688726a8f9a30f309399ad",
                                                     "poster":  "http://127.0.0.1:8096/Items/d0a933c7f9688726a8f9a30f309399ad/Images/Primary",
                                                     "description":  "A horde of rampaging warriors massacre the parents of young Conan and enslave the young child for years on The Wheel of Pain. As the sole survivor of the childhood massacre, Conan is released from slavery and taught the ancient arts of fighting. Transforming himself into a killing machine, Conan travels into the wilderness to seek vengeance on Thulsa Doom, the man responsible for killing his family. In the wilderness, Conan takes up with the thieves Valeria and Subotai. The group comes upon King Osric, who wants the trio of warriors to help rescue his daughter who has joined Doom in the hills.",
@@ -236,7 +236,7 @@
                                                 {
                                                     "title":  "ROBOCOP 2",
                                                     "start":  "2026-12-13T20:07:16.0000000Z",
-                                                    "stop":  "2026-12-13T22:04:06.0000000Z",
+                                                    "stop":  "2026-12-13T22:04:26.0000000Z",
                                                     "itemId":  "ed168cd8ea7f8fe92d65fc7fcafe4ce2",
                                                     "poster":  "http://127.0.0.1:8096/Items/ed168cd8ea7f8fe92d65fc7fcafe4ce2/Images/Primary",
                                                     "description":  "After a successful deployment of the RoboCop Law Enforcement unit, OCP sees its goal of urban pacification come closer and closer, but as this develops, a new narcotic known as \"Nuke\" invades the streets led by God-delirious leader Cane. As this menace grows, it may prove to be too much for Murphy to handle. OCP tries to replicate the success of the first unit, but ends up with failed prototypes with suicidal issues... until Dr. Faxx, a scientist straying away from OCP\u0027s path, uses Cane as the new subject for the RoboCop 2 project, a living God.",
@@ -272,7 +272,7 @@
                                                 {
                                                     "title":  "Commando",
                                                     "start":  "2026-12-14T03:20:22.0000000Z",
-                                                    "stop":  "2026-12-14T04:50:46.0000000Z",
+                                                    "stop":  "2026-12-14T04:50:36.0000000Z",
                                                     "itemId":  "4d57925cf6d4f5a046509bad0a68d29f",
                                                     "poster":  "http://127.0.0.1:8096/Items/4d57925cf6d4f5a046509bad0a68d29f/Images/Primary",
                                                     "description":  "John Matrix, the former leader of a special commando strike force that always got the toughest jobs done, is forced back into action when his young daughter is kidnapped. To find her, Matrix has to fight his way through an array of punks, killers, one of his former commandos, and a fully equipped private army. With the help of a feisty stewardess and an old friend, Matrix has only a few hours to overcome his greatest challenge: finding his daughter before she\u0027s killed.",
@@ -281,7 +281,7 @@
                                                 {
                                                     "title":  "Fast N Furious",
                                                     "start":  "2026-12-14T04:50:36.0000000Z",
-                                                    "stop":  "2026-12-14T06:37:41.0000000Z",
+                                                    "stop":  "2026-12-14T06:37:51.0000000Z",
                                                     "itemId":  null,
                                                     "poster":  null,
                                                     "description":  null,
@@ -581,18 +581,18 @@
                                "number":  7,
                                "name":  "FIRMELAB MIXTAPE",
                                "nowPlaying":  {
-                                                  "title":  "Biggie Mobbing",
-                                                  "start":  "2026-12-13T13:41:48.0000000Z",
-                                                  "stop":  "2026-12-13T14:19:42.0000000Z",
-                                                  "itemId":  "ea55dc3bb77329e31430bf9c8f091753",
-                                                  "poster":  "http://127.0.0.1:8096/Items/ea55dc3bb77329e31430bf9c8f091753/Images/Primary",
+                                                  "title":  "Carrito",
+                                                  "start":  "2026-12-13T13:57:28.0000000Z",
+                                                  "stop":  "2026-12-13T14:13:38.0000000Z",
+                                                  "itemId":  "ed83754111f4ed370a338cab8345534d",
+                                                  "poster":  "http://127.0.0.1:8096/Items/ed83754111f4ed370a338cab8345534d/Images/Primary",
                                                   "description":  null,
-                                                  "year":  2026
+                                                  "year":  null
                                               },
                                "upNext":  {
                                               "title":  "Dancing Cobra",
                                               "start":  "2026-12-13T14:05:06.0000000Z",
-                                              "stop":  "2026-12-13T14:37:40.0000000Z",
+                                              "stop":  "2026-12-13T14:06:12.0000000Z",
                                               "itemId":  "d8d2eb04b653c09af53f616165b15809",
                                               "poster":  "http://127.0.0.1:8096/Items/d8d2eb04b653c09af53f616165b15809/Images/Primary",
                                               "description":  null,
@@ -602,7 +602,7 @@
                                                 {
                                                     "title":  "Dancing Cobra",
                                                     "start":  "2026-12-13T14:05:06.0000000Z",
-                                                    "stop":  "2026-12-13T14:37:40.0000000Z",
+                                                    "stop":  "2026-12-13T14:06:12.0000000Z",
                                                     "itemId":  "d8d2eb04b653c09af53f616165b15809",
                                                     "poster":  "http://127.0.0.1:8096/Items/d8d2eb04b653c09af53f616165b15809/Images/Primary",
                                                     "description":  null,
@@ -611,7 +611,7 @@
                                                 {
                                                     "title":  "DnBaPCsht",
                                                     "start":  "2026-12-13T14:06:12.0000000Z",
-                                                    "stop":  "2026-12-13T14:30:40.0000000Z",
+                                                    "stop":  "2026-12-13T14:07:10.0000000Z",
                                                     "itemId":  "d2296bca99a831548bbada0bb3bac719",
                                                     "poster":  "http://127.0.0.1:8096/Items/d2296bca99a831548bbada0bb3bac719/Images/Primary",
                                                     "description":  null,
@@ -620,7 +620,7 @@
                                                 {
                                                     "title":  "Duende",
                                                     "start":  "2026-12-13T14:07:10.0000000Z",
-                                                    "stop":  "2026-12-13T14:08:19.0000000Z",
+                                                    "stop":  "2026-12-13T14:08:51.0000000Z",
                                                     "itemId":  "80d6feb8f0c835e935a80db3275c5412",
                                                     "poster":  "http://127.0.0.1:8096/Items/80d6feb8f0c835e935a80db3275c5412/Images/Primary",
                                                     "description":  null,
@@ -629,7 +629,7 @@
                                                 {
                                                     "title":  "JamminG",
                                                     "start":  "2026-12-13T14:08:51.0000000Z",
-                                                    "stop":  "2026-12-13T14:36:09.0000000Z",
+                                                    "stop":  "2026-12-13T14:31:29.0000000Z",
                                                     "itemId":  "b2cecf0dccc5ae5acdccd615e14dc5a3",
                                                     "poster":  "http://127.0.0.1:8096/Items/b2cecf0dccc5ae5acdccd615e14dc5a3/Images/Primary",
                                                     "description":  null,
@@ -638,7 +638,7 @@
                                                 {
                                                     "title":  "Never 3Nding",
                                                     "start":  "2026-12-13T14:12:48.0000000Z",
-                                                    "stop":  "2026-12-13T14:55:39.0000000Z",
+                                                    "stop":  "2026-12-13T14:15:00.0000000Z",
                                                     "itemId":  "b0bd5e4d3bc1b6e8bf514feea3ca14b6",
                                                     "poster":  "http://127.0.0.1:8096/Items/b0bd5e4d3bc1b6e8bf514feea3ca14b6/Images/Primary",
                                                     "description":  null,
@@ -647,7 +647,7 @@
                                                 {
                                                     "title":  "Ninja Now",
                                                     "start":  "2026-12-13T14:15:00.0000000Z",
-                                                    "stop":  "2026-12-13T15:03:54.0000000Z",
+                                                    "stop":  "2026-12-13T14:24:16.0000000Z",
                                                     "itemId":  "f25fab92641c380c3ad5f0e4bd8f564f",
                                                     "poster":  "http://127.0.0.1:8096/Items/f25fab92641c380c3ad5f0e4bd8f564f/Images/Primary",
                                                     "description":  null,
@@ -656,7 +656,7 @@
                                                 {
                                                     "title":  "SSBI4649",
                                                     "start":  "2026-12-13T14:15:43.0000000Z",
-                                                    "stop":  "2026-12-13T14:16:32.0000000Z",
+                                                    "stop":  "2026-12-13T14:25:05.0000000Z",
                                                     "itemId":  null,
                                                     "poster":  null,
                                                     "description":  null,
@@ -665,7 +665,7 @@
                                                 {
                                                     "title":  "Arnold Dynamite",
                                                     "start":  "2026-12-13T14:16:32.0000000Z",
-                                                    "stop":  "2026-12-13T14:54:51.0000000Z",
+                                                    "stop":  "2026-12-13T14:26:32.0000000Z",
                                                     "itemId":  "a94cc09438ee0989a8e020ffa3a9ae4f",
                                                     "poster":  "http://127.0.0.1:8096/Items/a94cc09438ee0989a8e020ffa3a9ae4f/Images/Primary",
                                                     "description":  null,
