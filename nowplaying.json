@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-14T21:06:14.9356835Z",
+    "updated":  "2026-12-14T21:07:14.9378158Z",
     "channels":  {
                      "1":  {
                                "number":  1,
@@ -101,33 +101,24 @@
                                "number":  2,
                                "name":  "HELLA HORROR",
                                "nowPlaying":  {
-                                                  "title":  "End of Days",
-                                                  "start":  "2026-12-14T19:04:01.0000000Z",
-                                                  "stop":  "2026-12-14T21:06:36.0000000Z",
-                                                  "itemId":  "6e5ccc599868e8e4908111e8e00356ea",
-                                                  "poster":  "http://127.0.0.1:8096/Items/6e5ccc599868e8e4908111e8e00356ea/Images/Primary",
-                                                  "description":  "Cynical bodyguard Jericho is hired by a man possessed by Satan, who is in search of his bride. When Jericho realizes what is happening, he must do everything he can to save the woman and the world.",
-                                                  "year":  1999
+                                                  "title":  "Blade II",
+                                                  "start":  "2026-12-14T21:06:36.0000000Z",
+                                                  "stop":  "2026-12-14T23:03:26.0000000Z",
+                                                  "itemId":  "74e7a571bdb0578b253598a3f8b45f12",
+                                                  "poster":  "http://127.0.0.1:8096/Items/74e7a571bdb0578b253598a3f8b45f12/Images/Primary",
+                                                  "description":  "Blade forms an uneasy alliance with the vampire council in order to combat the Reapers, who are feeding on vampires.",
+                                                  "year":  2002
                                               },
                                "upNext":  {
-                                              "title":  "Blade II",
-                                              "start":  "2026-12-14T21:06:36.0000000Z",
-                                              "stop":  "2026-12-14T23:03:26.0000000Z",
-                                              "itemId":  "74e7a571bdb0578b253598a3f8b45f12",
-                                              "poster":  "http://127.0.0.1:8096/Items/74e7a571bdb0578b253598a3f8b45f12/Images/Primary",
-                                              "description":  "Blade forms an uneasy alliance with the vampire council in order to combat the Reapers, who are feeding on vampires.",
-                                              "year":  2002
+                                              "title":  "Resident Evil- Apocalypse",
+                                              "start":  "2026-12-14T23:03:26.0000000Z",
+                                              "stop":  "2026-12-15T00:37:15.0000000Z",
+                                              "itemId":  null,
+                                              "poster":  null,
+                                              "description":  null,
+                                              "year":  null
                                           },
                                "upcoming":  [
-                                                {
-                                                    "title":  "Blade II",
-                                                    "start":  "2026-12-14T21:06:36.0000000Z",
-                                                    "stop":  "2026-12-14T23:03:26.0000000Z",
-                                                    "itemId":  "74e7a571bdb0578b253598a3f8b45f12",
-                                                    "poster":  "http://127.0.0.1:8096/Items/74e7a571bdb0578b253598a3f8b45f12/Images/Primary",
-                                                    "description":  "Blade forms an uneasy alliance with the vampire council in order to combat the Reapers, who are feeding on vampires.",
-                                                    "year":  2002
-                                                },
                                                 {
                                                     "title":  "Resident Evil- Apocalypse",
                                                     "start":  "2026-12-14T23:03:26.0000000Z",
@@ -190,6 +181,15 @@
                                                     "poster":  "http://127.0.0.1:8096/Items/760d913661074a3a3f5a58738842a2f8/Images/Primary",
                                                     "description":  "When a virus leaks from a top-secret facility, turning all resident researchers into ravenous zombies and their lab animals into mutated hounds from hell, the government sends in an elite military task force to contain the outbreak.",
                                                     "year":  2002
+                                                },
+                                                {
+                                                    "title":  "DEMON KNIGHT",
+                                                    "start":  "2026-12-15T10:29:23.0000000Z",
+                                                    "stop":  "2026-12-15T12:01:46.0000000Z",
+                                                    "itemId":  "a5a1f15c45eb562ac5f7621a94c12742",
+                                                    "poster":  "http://127.0.0.1:8096/Items/a5a1f15c45eb562ac5f7621a94c12742/Images/Primary",
+                                                    "description":  "Ex-soldier Frank Brayker is the guardian of an ancient key that can unlock tremendous evil; the sinister Collector is a demon who wants the key so he can initiate the apocalypse. On the run from wicked mercenaries for almost 90 years, Brayker finally stops in at a boarding house in New Mexico where — with the help of its residents — he plans to face off against the Collector and his band of ghouls, preventing them from ever seizing the key.",
+                                                    "year":  1995
                                                 }
                                             ]
                            },
@@ -590,24 +590,15 @@
                                                   "year":  2026
                                               },
                                "upNext":  {
-                                              "title":  "Ricardo \u0026 Mocoso",
-                                              "start":  "2026-12-14T21:06:27.0000000Z",
-                                              "stop":  "2026-12-14T21:08:43.0000000Z",
-                                              "itemId":  "0e268bdc592953760cc985e16953d93d",
-                                              "poster":  "http://127.0.0.1:8096/Items/0e268bdc592953760cc985e16953d93d/Images/Primary",
+                                              "title":  "XocoBruja",
+                                              "start":  "2026-12-14T21:08:43.0000000Z",
+                                              "stop":  "2026-12-14T21:20:06.0000000Z",
+                                              "itemId":  "6e690f4cd06924a9d194727a9eedc39e",
+                                              "poster":  "http://127.0.0.1:8096/Items/6e690f4cd06924a9d194727a9eedc39e/Images/Primary",
                                               "description":  null,
                                               "year":  2026
                                           },
                                "upcoming":  [
-                                                {
-                                                    "title":  "Ricardo \u0026 Mocoso",
-                                                    "start":  "2026-12-14T21:06:27.0000000Z",
-                                                    "stop":  "2026-12-14T21:08:43.0000000Z",
-                                                    "itemId":  "0e268bdc592953760cc985e16953d93d",
-                                                    "poster":  "http://127.0.0.1:8096/Items/0e268bdc592953760cc985e16953d93d/Images/Primary",
-                                                    "description":  null,
-                                                    "year":  2026
-                                                },
                                                 {
                                                     "title":  "XocoBruja",
                                                     "start":  "2026-12-14T21:08:43.0000000Z",
@@ -668,6 +659,15 @@
                                                     "stop":  "2026-12-14T21:26:50.0000000Z",
                                                     "itemId":  "d8d2eb04b653c09af53f616165b15809",
                                                     "poster":  "http://127.0.0.1:8096/Items/d8d2eb04b653c09af53f616165b15809/Images/Primary",
+                                                    "description":  null,
+                                                    "year":  null
+                                                },
+                                                {
+                                                    "title":  "DnBaPCsht",
+                                                    "start":  "2026-12-14T21:26:50.0000000Z",
+                                                    "stop":  "2026-12-14T21:27:37.0000000Z",
+                                                    "itemId":  "d2296bca99a831548bbada0bb3bac719",
+                                                    "poster":  "http://127.0.0.1:8096/Items/d2296bca99a831548bbada0bb3bac719/Images/Primary",
                                                     "description":  null,
                                                     "year":  null
                                                 }
