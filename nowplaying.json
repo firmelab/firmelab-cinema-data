@@ -1,37 +1,28 @@
 {
-    "updated":  "2026-12-15T18:38:15.2708606Z",
+    "updated":  "2026-12-15T18:39:15.2488286Z",
     "channels":  {
                      "1":  {
                                "number":  1,
                                "name":  "FIRMELAB CINEMA",
                                "nowPlaying":  {
-                                                  "title":  "Brave Heart",
-                                                  "start":  "2026-12-15T15:41:09.0000000Z",
-                                                  "stop":  "2026-12-15T18:39:00.0000000Z",
-                                                  "itemId":  null,
-                                                  "poster":  null,
-                                                  "description":  null,
-                                                  "year":  null
+                                                  "title":  "BORDELLO OF BLOOD",
+                                                  "start":  "2026-12-15T18:39:00.0000000Z",
+                                                  "stop":  "2026-12-15T20:05:42.0000000Z",
+                                                  "itemId":  "b03986ae5fac22e258cf02b8c89bc7a4",
+                                                  "poster":  "http://127.0.0.1:8096/Items/b03986ae5fac22e258cf02b8c89bc7a4/Images/Primary",
+                                                  "description":  "Private eye Rafe Guttman is hired by repressed, born-again Katherine to find her missing bad-boy brother. The trail leads him to a whorehouse run by a thousand-year-old vampire and secretly backed by Katherine\u0027s boss, televangelist Jimmy Current.",
+                                                  "year":  1996
                                               },
                                "upNext":  {
-                                              "title":  "BORDELLO OF BLOOD",
-                                              "start":  "2026-12-15T18:39:00.0000000Z",
-                                              "stop":  "2026-12-15T20:05:42.0000000Z",
-                                              "itemId":  "b03986ae5fac22e258cf02b8c89bc7a4",
-                                              "poster":  "http://127.0.0.1:8096/Items/b03986ae5fac22e258cf02b8c89bc7a4/Images/Primary",
-                                              "description":  "Private eye Rafe Guttman is hired by repressed, born-again Katherine to find her missing bad-boy brother. The trail leads him to a whorehouse run by a thousand-year-old vampire and secretly backed by Katherine\u0027s boss, televangelist Jimmy Current.",
-                                              "year":  1996
+                                              "title":  "Nightmare on Elm Street 4 Dream Master",
+                                              "start":  "2026-12-15T20:05:42.0000000Z",
+                                              "stop":  "2026-12-15T21:39:14.0000000Z",
+                                              "itemId":  null,
+                                              "poster":  null,
+                                              "description":  null,
+                                              "year":  null
                                           },
                                "upcoming":  [
-                                                {
-                                                    "title":  "BORDELLO OF BLOOD",
-                                                    "start":  "2026-12-15T18:39:00.0000000Z",
-                                                    "stop":  "2026-12-15T20:05:42.0000000Z",
-                                                    "itemId":  "b03986ae5fac22e258cf02b8c89bc7a4",
-                                                    "poster":  "http://127.0.0.1:8096/Items/b03986ae5fac22e258cf02b8c89bc7a4/Images/Primary",
-                                                    "description":  "Private eye Rafe Guttman is hired by repressed, born-again Katherine to find her missing bad-boy brother. The trail leads him to a whorehouse run by a thousand-year-old vampire and secretly backed by Katherine\u0027s boss, televangelist Jimmy Current.",
-                                                    "year":  1996
-                                                },
                                                 {
                                                     "title":  "Nightmare on Elm Street 4 Dream Master",
                                                     "start":  "2026-12-15T20:05:42.0000000Z",
@@ -94,6 +85,15 @@
                                                     "poster":  "http://127.0.0.1:8096/Items/8bda9bd3955398694e4a57e90f6c4904/Images/Primary",
                                                     "description":  "Charley Brewster, a high school student, accidentally discovers the true and creepy nature of Jerry Dandrige, his dashing and enigmatic new neighbor; but no one seems willing to believe him.",
                                                     "year":  1985
+                                                },
+                                                {
+                                                    "title":  "Dusk Till Dawn",
+                                                    "start":  "2026-12-16T09:10:31.0000000Z",
+                                                    "stop":  "2026-12-16T10:58:32.0000000Z",
+                                                    "itemId":  "648811d2182191a63ce32eb861ad9020",
+                                                    "poster":  "http://127.0.0.1:8096/Items/648811d2182191a63ce32eb861ad9020/Images/Primary",
+                                                    "description":  "After kidnapping a father and his two kids, the Gecko brothers head south to a seedy Mexican bar to hide out in safety, unaware of its notorious clientele.",
+                                                    "year":  1996
                                                 }
                                             ]
                            },
