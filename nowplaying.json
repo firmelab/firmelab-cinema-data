@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-15T06:01:15.5330520Z",
+    "updated":  "2026-12-15T06:02:15.4785294Z",
     "channels":  {
                      "1":  {
                                "number":  1,
@@ -227,7 +227,7 @@
                                                 {
                                                     "title":  "Bourne Identity",
                                                     "start":  "2026-12-15T09:20:32.0000000Z",
-                                                    "stop":  "2026-12-15T11:19:09.0000000Z",
+                                                    "stop":  "2026-12-15T11:18:49.0000000Z",
                                                     "itemId":  "ad22fba25f4ceaee407d76b5620443de",
                                                     "poster":  "http://127.0.0.1:8096/Items/ad22fba25f4ceaee407d76b5620443de/Images/Primary",
                                                     "description":  "Wounded to the brink of death and suffering from amnesia, Jason Bourne is rescued at sea by a fisherman. With nothing to go on but a Swiss bank account number, he starts to reconstruct his life, but finds that many people he encounters want him dead. However, Bourne realizes that he has the combat and mental skills of a world-class spy—but who does he work for?",
@@ -236,7 +236,7 @@
                                                 {
                                                     "title":  "Rambo First Blood",
                                                     "start":  "2026-12-15T11:18:49.0000000Z",
-                                                    "stop":  "2026-12-15T12:51:58.0000000Z",
+                                                    "stop":  "2026-12-15T12:52:18.0000000Z",
                                                     "itemId":  null,
                                                     "poster":  null,
                                                     "description":  null,
@@ -272,7 +272,7 @@
                                                 {
                                                     "title":  "John Wick",
                                                     "start":  "2026-12-15T17:39:47.0000000Z",
-                                                    "stop":  "2026-12-15T19:21:21.0000000Z",
+                                                    "stop":  "2026-12-15T19:21:01.0000000Z",
                                                     "itemId":  "84b70d75a3d957b57b02cf83796504a8",
                                                     "poster":  "http://127.0.0.1:8096/Items/84b70d75a3d957b57b02cf83796504a8/Images/Primary",
                                                     "description":  "Ex-hitman John Wick comes out of retirement to track down the gangsters that took everything from him.",
@@ -281,7 +281,7 @@
                                                 {
                                                     "title":  "Bourne Supremacy",
                                                     "start":  "2026-12-15T19:21:01.0000000Z",
-                                                    "stop":  "2026-12-15T21:09:33.0000000Z",
+                                                    "stop":  "2026-12-15T21:09:53.0000000Z",
                                                     "itemId":  "031faf0da71af121647ff2d37294b07a",
                                                     "poster":  "http://127.0.0.1:8096/Items/031faf0da71af121647ff2d37294b07a/Images/Primary",
                                                     "description":  "A CIA operation to purchase classified Russian documents is blown by a rival agent, who then shows up in the sleepy seaside village where Bourne and Marie have been living. The pair run for their lives and Bourne, who promised retaliation should anyone from his former life attempt contact, is forced to once again take up his life as a trained assassin to survive.",
@@ -581,18 +581,18 @@
                                "number":  7,
                                "name":  "FIRMELAB MIXTAPE",
                                "nowPlaying":  {
-                                                  "title":  "After H0uRs",
-                                                  "start":  "2026-12-15T05:40:31.0000000Z",
-                                                  "stop":  "2026-12-15T06:18:33.0000000Z",
-                                                  "itemId":  "150bbae732cd647eeed3060cd67b032f",
-                                                  "poster":  "http://127.0.0.1:8096/Items/150bbae732cd647eeed3060cd67b032f/Images/Primary",
+                                                  "title":  "Oz",
+                                                  "start":  "2026-12-15T05:59:33.0000000Z",
+                                                  "stop":  "2026-12-15T06:09:52.0000000Z",
+                                                  "itemId":  "f332ba1673f9273e5349cd38b640cf51",
+                                                  "poster":  "http://127.0.0.1:8096/Items/f332ba1673f9273e5349cd38b640cf51/Images/Primary",
                                                   "description":  null,
-                                                  "year":  null
+                                                  "year":  2026
                                               },
                                "upNext":  {
                                               "title":  "Carrito",
                                               "start":  "2026-12-15T06:02:55.0000000Z",
-                                              "stop":  "2026-12-15T06:34:15.0000000Z",
+                                              "stop":  "2026-12-15T06:10:34.0000000Z",
                                               "itemId":  "ed83754111f4ed370a338cab8345534d",
                                               "poster":  "http://127.0.0.1:8096/Items/ed83754111f4ed370a338cab8345534d/Images/Primary",
                                               "description":  null,
@@ -602,7 +602,7 @@
                                                 {
                                                     "title":  "Carrito",
                                                     "start":  "2026-12-15T06:02:55.0000000Z",
-                                                    "stop":  "2026-12-15T06:34:15.0000000Z",
+                                                    "stop":  "2026-12-15T06:10:34.0000000Z",
                                                     "itemId":  "ed83754111f4ed370a338cab8345534d",
                                                     "poster":  "http://127.0.0.1:8096/Items/ed83754111f4ed370a338cab8345534d/Images/Primary",
                                                     "description":  null,
@@ -620,7 +620,7 @@
                                                 {
                                                     "title":  "DnBaPCsht",
                                                     "start":  "2026-12-15T06:11:39.0000000Z",
-                                                    "stop":  "2026-12-15T06:35:52.0000000Z",
+                                                    "stop":  "2026-12-15T06:31:18.0000000Z",
                                                     "itemId":  "d2296bca99a831548bbada0bb3bac719",
                                                     "poster":  "http://127.0.0.1:8096/Items/d2296bca99a831548bbada0bb3bac719/Images/Primary",
                                                     "description":  null,
@@ -629,7 +629,7 @@
                                                 {
                                                     "title":  "Duende",
                                                     "start":  "2026-12-15T06:12:38.0000000Z",
-                                                    "stop":  "2026-12-15T06:54:25.0000000Z",
+                                                    "stop":  "2026-12-15T06:14:19.0000000Z",
                                                     "itemId":  "80d6feb8f0c835e935a80db3275c5412",
                                                     "poster":  "http://127.0.0.1:8096/Items/80d6feb8f0c835e935a80db3275c5412/Images/Primary",
                                                     "description":  null,
@@ -638,7 +638,7 @@
                                                 {
                                                     "title":  "JamminG",
                                                     "start":  "2026-12-15T06:14:19.0000000Z",
-                                                    "stop":  "2026-12-15T07:06:22.0000000Z",
+                                                    "stop":  "2026-12-15T06:26:49.0000000Z",
                                                     "itemId":  "b2cecf0dccc5ae5acdccd615e14dc5a3",
                                                     "poster":  "http://127.0.0.1:8096/Items/b2cecf0dccc5ae5acdccd615e14dc5a3/Images/Primary",
                                                     "description":  null,
@@ -647,7 +647,7 @@
                                                 {
                                                     "title":  "Never 3Nding",
                                                     "start":  "2026-12-15T06:18:16.0000000Z",
-                                                    "stop":  "2026-12-15T06:20:28.0000000Z",
+                                                    "stop":  "2026-12-15T06:29:01.0000000Z",
                                                     "itemId":  "b0bd5e4d3bc1b6e8bf514feea3ca14b6",
                                                     "poster":  "http://127.0.0.1:8096/Items/b0bd5e4d3bc1b6e8bf514feea3ca14b6/Images/Primary",
                                                     "description":  null,
@@ -656,7 +656,7 @@
                                                 {
                                                     "title":  "Ninja Now",
                                                     "start":  "2026-12-15T06:20:28.0000000Z",
-                                                    "stop":  "2026-12-15T06:58:02.0000000Z",
+                                                    "stop":  "2026-12-15T06:29:43.0000000Z",
                                                     "itemId":  "f25fab92641c380c3ad5f0e4bd8f564f",
                                                     "poster":  "http://127.0.0.1:8096/Items/f25fab92641c380c3ad5f0e4bd8f564f/Images/Primary",
                                                     "description":  null,
@@ -665,7 +665,7 @@
                                                 {
                                                     "title":  "SSBI4649",
                                                     "start":  "2026-12-15T06:21:10.0000000Z",
-                                                    "stop":  "2026-12-15T06:21:59.0000000Z",
+                                                    "stop":  "2026-12-15T06:49:19.0000000Z",
                                                     "itemId":  null,
                                                     "poster":  null,
                                                     "description":  null,
