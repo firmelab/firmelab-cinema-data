@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-15T18:41:15.3180927Z",
+    "updated":  "2026-12-15T18:42:17.3057597Z",
     "channels":  {
                      "1":  {
                                "number":  1,
@@ -101,33 +101,24 @@
                                "number":  2,
                                "name":  "HELLA HORROR",
                                "nowPlaying":  {
-                                                  "title":  "A Nightmare on Elm Street",
-                                                  "start":  "2026-12-15T17:09:53.0000000Z",
-                                                  "stop":  "2026-12-15T18:41:16.0000000Z",
-                                                  "itemId":  "c79ef56b1b57aea8237d2575aba106ee",
-                                                  "poster":  "http://127.0.0.1:8096/Items/c79ef56b1b57aea8237d2575aba106ee/Images/Primary",
-                                                  "description":  "Teenagers in a small town are dropping like flies, apparently in the grip of mass hysteria causing their suicides. A cop\u0027s daughter, Nancy Thompson, traces the cause to child molester Fred Krueger, who was burned alive by angry parents many years before. Krueger has now come back in the dreams of his killers\u0027 children, claiming their lives as his revenge. Nancy and her boyfriend, Glen, must devise a plan to lure the monster out of the realm of nightmares and into the real world...",
-                                                  "year":  1984
+                                                  "title":  "WISHMASTER",
+                                                  "start":  "2026-12-15T18:41:16.0000000Z",
+                                                  "stop":  "2026-12-15T20:11:12.0000000Z",
+                                                  "itemId":  "58d933a690c3d71b883c09370fa30d07",
+                                                  "poster":  "http://127.0.0.1:8096/Items/58d933a690c3d71b883c09370fa30d07/Images/Primary",
+                                                  "description":  "The Djinn, having been released from his ancient prison, seeks to capture the soul of the woman who discovered him, thereby opening a portal and freeing his fellow Djinn to take over the earth.",
+                                                  "year":  1997
                                               },
                                "upNext":  {
-                                              "title":  "WISHMASTER",
-                                              "start":  "2026-12-15T18:41:16.0000000Z",
-                                              "stop":  "2026-12-15T20:11:12.0000000Z",
-                                              "itemId":  "58d933a690c3d71b883c09370fa30d07",
-                                              "poster":  "http://127.0.0.1:8096/Items/58d933a690c3d71b883c09370fa30d07/Images/Primary",
-                                              "description":  "The Djinn, having been released from his ancient prison, seeks to capture the soul of the woman who discovered him, thereby opening a portal and freeing his fellow Djinn to take over the earth.",
-                                              "year":  1997
+                                              "title":  "Critters",
+                                              "start":  "2026-12-15T20:11:12.0000000Z",
+                                              "stop":  "2026-12-15T21:37:03.0000000Z",
+                                              "itemId":  "54493e812aba3ee1edef65108ed95c05",
+                                              "poster":  "http://127.0.0.1:8096/Items/54493e812aba3ee1edef65108ed95c05/Images/Primary",
+                                              "description":  "Three bounty hunters from space fly back to the town of Grovers Bend, hoping to save local residents from a new batch of Critter eggs.",
+                                              "year":  1988
                                           },
                                "upcoming":  [
-                                                {
-                                                    "title":  "WISHMASTER",
-                                                    "start":  "2026-12-15T18:41:16.0000000Z",
-                                                    "stop":  "2026-12-15T20:11:12.0000000Z",
-                                                    "itemId":  "58d933a690c3d71b883c09370fa30d07",
-                                                    "poster":  "http://127.0.0.1:8096/Items/58d933a690c3d71b883c09370fa30d07/Images/Primary",
-                                                    "description":  "The Djinn, having been released from his ancient prison, seeks to capture the soul of the woman who discovered him, thereby opening a portal and freeing his fellow Djinn to take over the earth.",
-                                                    "year":  1997
-                                                },
                                                 {
                                                     "title":  "Critters",
                                                     "start":  "2026-12-15T20:11:12.0000000Z",
@@ -190,6 +181,15 @@
                                                     "poster":  "http://127.0.0.1:8096/Items/8bda9bd3955398694e4a57e90f6c4904/Images/Primary",
                                                     "description":  "Charley Brewster, a high school student, accidentally discovers the true and creepy nature of Jerry Dandrige, his dashing and enigmatic new neighbor; but no one seems willing to believe him.",
                                                     "year":  1985
+                                                },
+                                                {
+                                                    "title":  "Critters 3",
+                                                    "start":  "2026-12-16T09:18:00.0000000Z",
+                                                    "stop":  "2026-12-16T10:42:55.0000000Z",
+                                                    "itemId":  "f9168c1a730f0cc71fd31a7f22c4663f",
+                                                    "poster":  "http://127.0.0.1:8096/Items/f9168c1a730f0cc71fd31a7f22c4663f/Images/Primary",
+                                                    "description":  "As fanged, furious furballs viciously invade an L.A. apartment building and sink their teeth into the low-rent tenants, Josh leads the battle to beat back the conniving critters and save the planet.",
+                                                    "year":  1991
                                                 }
                                             ]
                            },
@@ -581,33 +581,24 @@
                                "number":  7,
                                "name":  "FIRMELAB MIXTAPE",
                                "nowPlaying":  {
-                                                  "title":  "Mr J-Carry",
-                                                  "start":  "2026-12-15T18:13:19.0000000Z",
-                                                  "stop":  "2026-12-15T18:41:35.0000000Z",
-                                                  "itemId":  "56c94066e018711311e81d6a3f6cc139",
-                                                  "poster":  "http://127.0.0.1:8096/Items/56c94066e018711311e81d6a3f6cc139/Images/Primary",
+                                                  "title":  "JamminG",
+                                                  "start":  "2026-12-15T18:37:50.0000000Z",
+                                                  "stop":  "2026-12-15T19:18:54.0000000Z",
+                                                  "itemId":  "b2cecf0dccc5ae5acdccd615e14dc5a3",
+                                                  "poster":  "http://127.0.0.1:8096/Items/b2cecf0dccc5ae5acdccd615e14dc5a3/Images/Primary",
                                                   "description":  null,
-                                                  "year":  2026
+                                                  "year":  null
                                               },
                                "upNext":  {
-                                              "title":  "Never 3Nding",
-                                              "start":  "2026-12-15T18:41:47.0000000Z",
-                                              "stop":  "2026-12-15T19:10:10.0000000Z",
-                                              "itemId":  "b0bd5e4d3bc1b6e8bf514feea3ca14b6",
-                                              "poster":  "http://127.0.0.1:8096/Items/b0bd5e4d3bc1b6e8bf514feea3ca14b6/Images/Primary",
+                                              "title":  "Ninja Now",
+                                              "start":  "2026-12-15T18:43:59.0000000Z",
+                                              "stop":  "2026-12-15T19:27:58.0000000Z",
+                                              "itemId":  "f25fab92641c380c3ad5f0e4bd8f564f",
+                                              "poster":  "http://127.0.0.1:8096/Items/f25fab92641c380c3ad5f0e4bd8f564f/Images/Primary",
                                               "description":  null,
-                                              "year":  2026
+                                              "year":  null
                                           },
                                "upcoming":  [
-                                                {
-                                                    "title":  "Never 3Nding",
-                                                    "start":  "2026-12-15T18:41:47.0000000Z",
-                                                    "stop":  "2026-12-15T19:10:10.0000000Z",
-                                                    "itemId":  "b0bd5e4d3bc1b6e8bf514feea3ca14b6",
-                                                    "poster":  "http://127.0.0.1:8096/Items/b0bd5e4d3bc1b6e8bf514feea3ca14b6/Images/Primary",
-                                                    "description":  null,
-                                                    "year":  2026
-                                                },
                                                 {
                                                     "title":  "Ninja Now",
                                                     "start":  "2026-12-15T18:43:59.0000000Z",
@@ -668,6 +659,15 @@
                                                     "stop":  "2026-12-15T19:31:48.0000000Z",
                                                     "itemId":  "ea55dc3bb77329e31430bf9c8f091753",
                                                     "poster":  "http://127.0.0.1:8096/Items/ea55dc3bb77329e31430bf9c8f091753/Images/Primary",
+                                                    "description":  null,
+                                                    "year":  2026
+                                                },
+                                                {
+                                                    "title":  "Chingadasos",
+                                                    "start":  "2026-12-15T18:55:12.0000000Z",
+                                                    "stop":  "2026-12-15T19:12:17.0000000Z",
+                                                    "itemId":  "8988d98fd90679aab5aff5b786344b1c",
+                                                    "poster":  "http://127.0.0.1:8096/Items/8988d98fd90679aab5aff5b786344b1c/Images/Primary",
                                                     "description":  null,
                                                     "year":  2026
                                                 }
