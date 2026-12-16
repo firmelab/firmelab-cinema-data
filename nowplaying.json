@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-16T14:01:15.4087043Z",
+    "updated":  "2026-12-16T14:02:24.8081755Z",
     "channels":  {
                      "1":  {
                                "number":  1,
@@ -227,7 +227,7 @@
                                                 {
                                                     "title":  "ROBOCOP 3",
                                                     "start":  "2026-12-16T17:07:17.0000000Z",
-                                                    "stop":  "2026-12-16T18:52:28.0000000Z",
+                                                    "stop":  "2026-12-16T18:52:08.0000000Z",
                                                     "itemId":  "f702ea47ed0b775642c709d33df0fbb7",
                                                     "poster":  "http://127.0.0.1:8096/Items/f702ea47ed0b775642c709d33df0fbb7/Images/Primary",
                                                     "description":  "The mega corporation Omni Consumer Products is still bent on creating their pet project, Delta City, to replace the rotting city of Detroit. Unfortunately, the inhabitants of the area have no intention of abandoning their homes simply for desires of the company. To this end, OCP have decided to force them to leave by employing a ruthless mercenary army to attack and harass them. An underground resistance begins and in this fight, RoboCop must decide where his loyalties lie.",
@@ -236,7 +236,7 @@
                                                 {
                                                     "title":  "Bourne Identity",
                                                     "start":  "2026-12-16T18:52:08.0000000Z",
-                                                    "stop":  "2026-12-16T20:50:24.0000000Z",
+                                                    "stop":  "2026-12-16T20:50:44.0000000Z",
                                                     "itemId":  "ad22fba25f4ceaee407d76b5620443de",
                                                     "poster":  "http://127.0.0.1:8096/Items/ad22fba25f4ceaee407d76b5620443de/Images/Primary",
                                                     "description":  "Wounded to the brink of death and suffering from amnesia, Jason Bourne is rescued at sea by a fisherman. With nothing to go on but a Swiss bank account number, he starts to reconstruct his life, but finds that many people he encounters want him dead. However, Bourne realizes that he has the combat and mental skills of a world-class spy—but who does he work for?",
@@ -272,7 +272,7 @@
                                                 {
                                                     "title":  "Brightburn",
                                                     "start":  "2026-12-17T01:40:53.0000000Z",
-                                                    "stop":  "2026-12-17T03:11:43.0000000Z",
+                                                    "stop":  "2026-12-17T03:11:23.0000000Z",
                                                     "itemId":  "a562e465a7ff31b0113aee613a779bf2",
                                                     "poster":  "http://127.0.0.1:8096/Items/a562e465a7ff31b0113aee613a779bf2/Images/Primary",
                                                     "description":  "What if a child from another world crash-landed on Earth, but instead of becoming a hero to mankind, he proved to be something far more sinister?",
@@ -281,7 +281,7 @@
                                                 {
                                                     "title":  "John Wick",
                                                     "start":  "2026-12-17T03:11:23.0000000Z",
-                                                    "stop":  "2026-12-17T04:52:36.0000000Z",
+                                                    "stop":  "2026-12-17T04:52:56.0000000Z",
                                                     "itemId":  "84b70d75a3d957b57b02cf83796504a8",
                                                     "poster":  "http://127.0.0.1:8096/Items/84b70d75a3d957b57b02cf83796504a8/Images/Primary",
                                                     "description":  "Ex-hitman John Wick comes out of retirement to track down the gangsters that took everything from him.",
@@ -581,9 +581,9 @@
                                "number":  7,
                                "name":  "FIRMELAB MIXTAPE",
                                "nowPlaying":  {
-                                                  "title":  "SSBI4649",
-                                                  "start":  "2026-12-16T13:41:48.0000000Z",
-                                                  "stop":  "2026-12-16T14:19:50.0000000Z",
+                                                  "title":  "FL MIXTAPE",
+                                                  "start":  "2026-12-16T14:00:00.0000000Z",
+                                                  "stop":  "2026-12-16T14:09:17.0000000Z",
                                                   "itemId":  null,
                                                   "poster":  null,
                                                   "description":  null,
@@ -592,7 +592,7 @@
                                "upNext":  {
                                               "title":  "MrPayo",
                                               "start":  "2026-12-16T14:02:50.0000000Z",
-                                              "stop":  "2026-12-16T14:27:37.0000000Z",
+                                              "stop":  "2026-12-16T14:03:56.0000000Z",
                                               "itemId":  "0b12be9ee205d9ce9424ae1a99da0987",
                                               "poster":  "http://127.0.0.1:8096/Items/0b12be9ee205d9ce9424ae1a99da0987/Images/Primary",
                                               "description":  null,
@@ -602,7 +602,7 @@
                                                 {
                                                     "title":  "MrPayo",
                                                     "start":  "2026-12-16T14:02:50.0000000Z",
-                                                    "stop":  "2026-12-16T14:27:37.0000000Z",
+                                                    "stop":  "2026-12-16T14:03:56.0000000Z",
                                                     "itemId":  "0b12be9ee205d9ce9424ae1a99da0987",
                                                     "poster":  "http://127.0.0.1:8096/Items/0b12be9ee205d9ce9424ae1a99da0987/Images/Primary",
                                                     "description":  null,
@@ -620,7 +620,7 @@
                                                 {
                                                     "title":  "BloodJoke",
                                                     "start":  "2026-12-16T14:05:37.0000000Z",
-                                                    "stop":  "2026-12-16T14:30:38.0000000Z",
+                                                    "stop":  "2026-12-16T14:26:04.0000000Z",
                                                     "itemId":  "ab147d9166b415b8684bbdb5457ea0c3",
                                                     "poster":  "http://127.0.0.1:8096/Items/ab147d9166b415b8684bbdb5457ea0c3/Images/Primary",
                                                     "description":  null,
@@ -629,7 +629,7 @@
                                                 {
                                                     "title":  "Carrito",
                                                     "start":  "2026-12-16T14:07:17.0000000Z",
-                                                    "stop":  "2026-12-16T14:55:34.0000000Z",
+                                                    "stop":  "2026-12-16T14:14:56.0000000Z",
                                                     "itemId":  "ed83754111f4ed370a338cab8345534d",
                                                     "poster":  "http://127.0.0.1:8096/Items/ed83754111f4ed370a338cab8345534d/Images/Primary",
                                                     "description":  null,
@@ -638,7 +638,7 @@
                                                 {
                                                     "title":  "Dancing Cobra",
                                                     "start":  "2026-12-16T14:14:56.0000000Z",
-                                                    "stop":  "2026-12-16T15:04:13.0000000Z",
+                                                    "stop":  "2026-12-16T14:24:40.0000000Z",
                                                     "itemId":  "d8d2eb04b653c09af53f616165b15809",
                                                     "poster":  "http://127.0.0.1:8096/Items/d8d2eb04b653c09af53f616165b15809/Images/Primary",
                                                     "description":  null,
@@ -647,7 +647,7 @@
                                                 {
                                                     "title":  "DnBaPCsht",
                                                     "start":  "2026-12-16T14:16:02.0000000Z",
-                                                    "stop":  "2026-12-16T14:16:48.0000000Z",
+                                                    "stop":  "2026-12-16T14:25:26.0000000Z",
                                                     "itemId":  "d2296bca99a831548bbada0bb3bac719",
                                                     "poster":  "http://127.0.0.1:8096/Items/d2296bca99a831548bbada0bb3bac719/Images/Primary",
                                                     "description":  null,
@@ -656,7 +656,7 @@
                                                 {
                                                     "title":  "Duende",
                                                     "start":  "2026-12-16T14:17:00.0000000Z",
-                                                    "stop":  "2026-12-16T14:55:01.0000000Z",
+                                                    "stop":  "2026-12-16T14:27:04.0000000Z",
                                                     "itemId":  "80d6feb8f0c835e935a80db3275c5412",
                                                     "poster":  "http://127.0.0.1:8096/Items/80d6feb8f0c835e935a80db3275c5412/Images/Primary",
                                                     "description":  null,
@@ -665,7 +665,7 @@
                                                 {
                                                     "title":  "JamminG",
                                                     "start":  "2026-12-16T14:18:41.0000000Z",
-                                                    "stop":  "2026-12-16T14:22:33.0000000Z",
+                                                    "stop":  "2026-12-16T14:49:58.0000000Z",
                                                     "itemId":  "b2cecf0dccc5ae5acdccd615e14dc5a3",
                                                     "poster":  "http://127.0.0.1:8096/Items/b2cecf0dccc5ae5acdccd615e14dc5a3/Images/Primary",
                                                     "description":  null,
