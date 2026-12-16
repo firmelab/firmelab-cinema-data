@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-16T10:42:15.1044452Z",
+    "updated":  "2026-12-16T10:43:15.1856197Z",
     "channels":  {
                      "1":  {
                                "number":  1,
@@ -101,33 +101,24 @@
                                "number":  2,
                                "name":  "HELLA HORROR",
                                "nowPlaying":  {
-                                                  "title":  "Critters 3",
-                                                  "start":  "2026-12-16T09:18:00.0000000Z",
-                                                  "stop":  "2026-12-16T10:42:55.0000000Z",
-                                                  "itemId":  "f9168c1a730f0cc71fd31a7f22c4663f",
-                                                  "poster":  "http://127.0.0.1:8096/Items/f9168c1a730f0cc71fd31a7f22c4663f/Images/Primary",
-                                                  "description":  "As fanged, furious furballs viciously invade an L.A. apartment building and sink their teeth into the low-rent tenants, Josh leads the battle to beat back the conniving critters and save the planet.",
-                                                  "year":  1991
+                                                  "title":  "CHRISTINE",
+                                                  "start":  "2026-12-16T10:42:55.0000000Z",
+                                                  "stop":  "2026-12-16T12:32:57.0000000Z",
+                                                  "itemId":  "91dc7dc3ea26a9c92725048bc480729c",
+                                                  "poster":  "http://127.0.0.1:8096/Items/91dc7dc3ea26a9c92725048bc480729c/Images/Primary",
+                                                  "description":  "Nerdy high schooler Arnie Cunningham falls for Christine, a rusty 1958 Plymouth Fury, and becomes obsessed with restoring the classic automobile to her former glory. As the car changes, so does Arnie, whose newfound confidence turns to arrogance behind the wheel of his exotic beauty. Arnie\u0027s girlfriend Leigh and best friend Dennis reach out to him, only to be met by a Fury like no other.",
+                                                  "year":  1983
                                               },
                                "upNext":  {
-                                              "title":  "CHRISTINE",
-                                              "start":  "2026-12-16T10:42:55.0000000Z",
-                                              "stop":  "2026-12-16T12:32:57.0000000Z",
-                                              "itemId":  "91dc7dc3ea26a9c92725048bc480729c",
-                                              "poster":  "http://127.0.0.1:8096/Items/91dc7dc3ea26a9c92725048bc480729c/Images/Primary",
-                                              "description":  "Nerdy high schooler Arnie Cunningham falls for Christine, a rusty 1958 Plymouth Fury, and becomes obsessed with restoring the classic automobile to her former glory. As the car changes, so does Arnie, whose newfound confidence turns to arrogance behind the wheel of his exotic beauty. Arnie\u0027s girlfriend Leigh and best friend Dennis reach out to him, only to be met by a Fury like no other.",
-                                              "year":  1983
+                                              "title":  "WISHMASTER part 2",
+                                              "start":  "2026-12-16T12:32:57.0000000Z",
+                                              "stop":  "2026-12-16T14:09:17.0000000Z",
+                                              "itemId":  null,
+                                              "poster":  null,
+                                              "description":  null,
+                                              "year":  null
                                           },
                                "upcoming":  [
-                                                {
-                                                    "title":  "CHRISTINE",
-                                                    "start":  "2026-12-16T10:42:55.0000000Z",
-                                                    "stop":  "2026-12-16T12:32:57.0000000Z",
-                                                    "itemId":  "91dc7dc3ea26a9c92725048bc480729c",
-                                                    "poster":  "http://127.0.0.1:8096/Items/91dc7dc3ea26a9c92725048bc480729c/Images/Primary",
-                                                    "description":  "Nerdy high schooler Arnie Cunningham falls for Christine, a rusty 1958 Plymouth Fury, and becomes obsessed with restoring the classic automobile to her former glory. As the car changes, so does Arnie, whose newfound confidence turns to arrogance behind the wheel of his exotic beauty. Arnie\u0027s girlfriend Leigh and best friend Dennis reach out to him, only to be met by a Fury like no other.",
-                                                    "year":  1983
-                                                },
                                                 {
                                                     "title":  "WISHMASTER part 2",
                                                     "start":  "2026-12-16T12:32:57.0000000Z",
@@ -190,6 +181,15 @@
                                                     "poster":  null,
                                                     "description":  null,
                                                     "year":  null
+                                                },
+                                                {
+                                                    "title":  "Dusk Till Dawn",
+                                                    "start":  "2026-12-16T23:54:00.0000000Z",
+                                                    "stop":  "2026-12-17T01:41:49.0000000Z",
+                                                    "itemId":  "648811d2182191a63ce32eb861ad9020",
+                                                    "poster":  "http://127.0.0.1:8096/Items/648811d2182191a63ce32eb861ad9020/Images/Primary",
+                                                    "description":  "After kidnapping a father and his two kids, the Gecko brothers head south to a seedy Mexican bar to hide out in safety, unaware of its notorious clientele.",
+                                                    "year":  1996
                                                 }
                                             ]
                            },
@@ -581,13 +581,13 @@
                                "number":  7,
                                "name":  "FIRMELAB MIXTAPE",
                                "nowPlaying":  {
-                                                  "title":  "Chingadasos",
-                                                  "start":  "2026-12-16T10:13:39.0000000Z",
-                                                  "stop":  "2026-12-16T10:42:50.0000000Z",
-                                                  "itemId":  "8988d98fd90679aab5aff5b786344b1c",
-                                                  "poster":  "http://127.0.0.1:8096/Items/8988d98fd90679aab5aff5b786344b1c/Images/Primary",
+                                                  "title":  "Duende",
+                                                  "start":  "2026-12-16T10:38:19.0000000Z",
+                                                  "stop":  "2026-12-16T11:16:41.0000000Z",
+                                                  "itemId":  "80d6feb8f0c835e935a80db3275c5412",
+                                                  "poster":  "http://127.0.0.1:8096/Items/80d6feb8f0c835e935a80db3275c5412/Images/Primary",
                                                   "description":  null,
-                                                  "year":  2026
+                                                  "year":  null
                                               },
                                "upNext":  {
                                               "title":  "Never 3Nding",
