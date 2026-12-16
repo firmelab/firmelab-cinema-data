@@ -1,37 +1,28 @@
 {
-    "updated":  "2026-12-16T22:48:16.4021159Z",
+    "updated":  "2026-12-16T22:49:15.9762591Z",
     "channels":  {
                      "1":  {
                                "number":  1,
                                "name":  "FIRMELAB CINEMA",
                                "nowPlaying":  {
-                                                  "title":  "End of Days",
-                                                  "start":  "2026-12-16T20:46:35.0000000Z",
-                                                  "stop":  "2026-12-16T22:49:01.0000000Z",
-                                                  "itemId":  "6e5ccc599868e8e4908111e8e00356ea",
-                                                  "poster":  "http://127.0.0.1:8096/Items/6e5ccc599868e8e4908111e8e00356ea/Images/Primary",
-                                                  "description":  "Cynical bodyguard Jericho is hired by a man possessed by Satan, who is in search of his bride. When Jericho realizes what is happening, he must do everything he can to save the woman and the world.",
-                                                  "year":  1999
+                                                  "title":  "A1_t00",
+                                                  "start":  "2026-12-16T22:49:01.0000000Z",
+                                                  "stop":  "2026-12-17T00:55:30.0000000Z",
+                                                  "itemId":  null,
+                                                  "poster":  null,
+                                                  "description":  null,
+                                                  "year":  null
                                               },
                                "upNext":  {
-                                              "title":  "A1_t00",
-                                              "start":  "2026-12-16T22:49:01.0000000Z",
-                                              "stop":  "2026-12-17T00:55:30.0000000Z",
+                                              "title":  "A Nightmare on Elm Street 2 Freddy\u0027s Revenge",
+                                              "start":  "2026-12-17T00:55:30.0000000Z",
+                                              "stop":  "2026-12-17T02:21:15.0000000Z",
                                               "itemId":  null,
                                               "poster":  null,
                                               "description":  null,
                                               "year":  null
                                           },
                                "upcoming":  [
-                                                {
-                                                    "title":  "A1_t00",
-                                                    "start":  "2026-12-16T22:49:01.0000000Z",
-                                                    "stop":  "2026-12-17T00:55:30.0000000Z",
-                                                    "itemId":  null,
-                                                    "poster":  null,
-                                                    "description":  null,
-                                                    "year":  null
-                                                },
                                                 {
                                                     "title":  "A Nightmare on Elm Street 2 Freddy\u0027s Revenge",
                                                     "start":  "2026-12-17T00:55:30.0000000Z",
@@ -90,6 +81,15 @@
                                                     "title":  "BULLITT_SPECIAL_EDITION_DISC_1-B4_t00",
                                                     "start":  "2026-12-17T11:11:29.0000000Z",
                                                     "stop":  "2026-12-17T13:05:25.0000000Z",
+                                                    "itemId":  null,
+                                                    "poster":  null,
+                                                    "description":  null,
+                                                    "year":  null
+                                                },
+                                                {
+                                                    "title":  "Rambo First Blood",
+                                                    "start":  "2026-12-17T13:05:25.0000000Z",
+                                                    "stop":  "2026-12-17T14:38:46.0000000Z",
                                                     "itemId":  null,
                                                     "poster":  null,
                                                     "description":  null,
@@ -590,24 +590,15 @@
                                                   "year":  null
                                               },
                                "upNext":  {
-                                              "title":  "Oz",
-                                              "start":  "2026-12-16T22:48:45.0000000Z",
-                                              "stop":  "2026-12-16T23:29:42.0000000Z",
-                                              "itemId":  "f332ba1673f9273e5349cd38b640cf51",
-                                              "poster":  "http://127.0.0.1:8096/Items/f332ba1673f9273e5349cd38b640cf51/Images/Primary",
+                                              "title":  "BloodJoke",
+                                              "start":  "2026-12-16T22:50:26.0000000Z",
+                                              "stop":  "2026-12-16T22:52:02.0000000Z",
+                                              "itemId":  "ab147d9166b415b8684bbdb5457ea0c3",
+                                              "poster":  "http://127.0.0.1:8096/Items/ab147d9166b415b8684bbdb5457ea0c3/Images/Primary",
                                               "description":  null,
-                                              "year":  2026
+                                              "year":  null
                                           },
                                "upcoming":  [
-                                                {
-                                                    "title":  "Oz",
-                                                    "start":  "2026-12-16T22:48:45.0000000Z",
-                                                    "stop":  "2026-12-16T23:29:42.0000000Z",
-                                                    "itemId":  "f332ba1673f9273e5349cd38b640cf51",
-                                                    "poster":  "http://127.0.0.1:8096/Items/f332ba1673f9273e5349cd38b640cf51/Images/Primary",
-                                                    "description":  null,
-                                                    "year":  2026
-                                                },
                                                 {
                                                     "title":  "BloodJoke",
                                                     "start":  "2026-12-16T22:50:26.0000000Z",
@@ -670,6 +661,15 @@
                                                     "poster":  "http://127.0.0.1:8096/Items/b0bd5e4d3bc1b6e8bf514feea3ca14b6/Images/Primary",
                                                     "description":  null,
                                                     "year":  2026
+                                                },
+                                                {
+                                                    "title":  "Ninja Now",
+                                                    "start":  "2026-12-16T23:09:40.0000000Z",
+                                                    "stop":  "2026-12-16T23:34:03.0000000Z",
+                                                    "itemId":  "f25fab92641c380c3ad5f0e4bd8f564f",
+                                                    "poster":  "http://127.0.0.1:8096/Items/f25fab92641c380c3ad5f0e4bd8f564f/Images/Primary",
+                                                    "description":  null,
+                                                    "year":  null
                                                 }
                                             ]
                            },
