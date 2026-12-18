@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-18T01:25:14.6741742Z",
+    "updated":  "2026-12-18T01:26:14.6912049Z",
     "channels":  {
                      "1":  {
                                "number":  1,
@@ -101,33 +101,24 @@
                                "number":  2,
                                "name":  "HELLA HORROR",
                                "nowPlaying":  {
-                                                  "title":  "FRIGHT NIGHT",
-                                                  "start":  "2026-12-17T23:39:14.0000000Z",
-                                                  "stop":  "2026-12-18T01:25:44.0000000Z",
-                                                  "itemId":  "8bda9bd3955398694e4a57e90f6c4904",
-                                                  "poster":  "http://127.0.0.1:8096/Items/8bda9bd3955398694e4a57e90f6c4904/Images/Primary",
-                                                  "description":  "Charley Brewster, a high school student, accidentally discovers the true and creepy nature of Jerry Dandrige, his dashing and enigmatic new neighbor; but no one seems willing to believe him.",
-                                                  "year":  1985
+                                                  "title":  "Critters 3",
+                                                  "start":  "2026-12-18T01:25:44.0000000Z",
+                                                  "stop":  "2026-12-18T02:50:30.0000000Z",
+                                                  "itemId":  "f9168c1a730f0cc71fd31a7f22c4663f",
+                                                  "poster":  "http://127.0.0.1:8096/Items/f9168c1a730f0cc71fd31a7f22c4663f/Images/Primary",
+                                                  "description":  "As fanged, furious furballs viciously invade an L.A. apartment building and sink their teeth into the low-rent tenants, Josh leads the battle to beat back the conniving critters and save the planet.",
+                                                  "year":  1991
                                               },
                                "upNext":  {
-                                              "title":  "Critters 3",
-                                              "start":  "2026-12-18T01:25:44.0000000Z",
-                                              "stop":  "2026-12-18T02:50:30.0000000Z",
-                                              "itemId":  "f9168c1a730f0cc71fd31a7f22c4663f",
-                                              "poster":  "http://127.0.0.1:8096/Items/f9168c1a730f0cc71fd31a7f22c4663f/Images/Primary",
-                                              "description":  "As fanged, furious furballs viciously invade an L.A. apartment building and sink their teeth into the low-rent tenants, Josh leads the battle to beat back the conniving critters and save the planet.",
-                                              "year":  1991
+                                              "title":  "Blade II",
+                                              "start":  "2026-12-18T02:50:30.0000000Z",
+                                              "stop":  "2026-12-18T04:47:30.0000000Z",
+                                              "itemId":  "74e7a571bdb0578b253598a3f8b45f12",
+                                              "poster":  "http://127.0.0.1:8096/Items/74e7a571bdb0578b253598a3f8b45f12/Images/Primary",
+                                              "description":  "Blade forms an uneasy alliance with the vampire council in order to combat the Reapers, who are feeding on vampires.",
+                                              "year":  2002
                                           },
                                "upcoming":  [
-                                                {
-                                                    "title":  "Critters 3",
-                                                    "start":  "2026-12-18T01:25:44.0000000Z",
-                                                    "stop":  "2026-12-18T02:50:30.0000000Z",
-                                                    "itemId":  "f9168c1a730f0cc71fd31a7f22c4663f",
-                                                    "poster":  "http://127.0.0.1:8096/Items/f9168c1a730f0cc71fd31a7f22c4663f/Images/Primary",
-                                                    "description":  "As fanged, furious furballs viciously invade an L.A. apartment building and sink their teeth into the low-rent tenants, Josh leads the battle to beat back the conniving critters and save the planet.",
-                                                    "year":  1991
-                                                },
                                                 {
                                                     "title":  "Blade II",
                                                     "start":  "2026-12-18T02:50:30.0000000Z",
@@ -190,6 +181,15 @@
                                                     "poster":  null,
                                                     "description":  null,
                                                     "year":  null
+                                                },
+                                                {
+                                                    "title":  "WISHMASTER",
+                                                    "start":  "2026-12-18T15:32:24.0000000Z",
+                                                    "stop":  "2026-12-18T17:02:19.0000000Z",
+                                                    "itemId":  "58d933a690c3d71b883c09370fa30d07",
+                                                    "poster":  "http://127.0.0.1:8096/Items/58d933a690c3d71b883c09370fa30d07/Images/Primary",
+                                                    "description":  "The Djinn, having been released from his ancient prison, seeks to capture the soul of the woman who discovered him, thereby opening a portal and freeing his fellow Djinn to take over the earth.",
+                                                    "year":  1997
                                                 }
                                             ]
                            },
@@ -590,24 +590,15 @@
                                                   "year":  null
                                               },
                                "upNext":  {
-                                              "title":  "Arnold Dynamite",
-                                              "start":  "2026-12-18T01:25:40.0000000Z",
-                                              "stop":  "2026-12-18T01:27:08.0000000Z",
-                                              "itemId":  "a94cc09438ee0989a8e020ffa3a9ae4f",
-                                              "poster":  "http://127.0.0.1:8096/Items/a94cc09438ee0989a8e020ffa3a9ae4f/Images/Primary",
+                                              "title":  "0Ld Sc00L",
+                                              "start":  "2026-12-18T01:27:08.0000000Z",
+                                              "stop":  "2026-12-18T01:27:56.0000000Z",
+                                              "itemId":  "1cfb20978adb7b78ed63d2c4e73b3499",
+                                              "poster":  "http://127.0.0.1:8096/Items/1cfb20978adb7b78ed63d2c4e73b3499/Images/Primary",
                                               "description":  null,
-                                              "year":  2026
+                                              "year":  null
                                           },
                                "upcoming":  [
-                                                {
-                                                    "title":  "Arnold Dynamite",
-                                                    "start":  "2026-12-18T01:25:40.0000000Z",
-                                                    "stop":  "2026-12-18T01:27:08.0000000Z",
-                                                    "itemId":  "a94cc09438ee0989a8e020ffa3a9ae4f",
-                                                    "poster":  "http://127.0.0.1:8096/Items/a94cc09438ee0989a8e020ffa3a9ae4f/Images/Primary",
-                                                    "description":  null,
-                                                    "year":  2026
-                                                },
                                                 {
                                                     "title":  "0Ld Sc00L",
                                                     "start":  "2026-12-18T01:27:08.0000000Z",
@@ -668,6 +659,15 @@
                                                     "stop":  "2026-12-18T01:38:42.0000000Z",
                                                     "itemId":  "1315943017e226076a7899408d36dec5",
                                                     "poster":  "http://127.0.0.1:8096/Items/1315943017e226076a7899408d36dec5/Images/Primary",
+                                                    "description":  null,
+                                                    "year":  2026
+                                                },
+                                                {
+                                                    "title":  "Ricardo \u0026 Mocoso",
+                                                    "start":  "2026-12-18T01:38:42.0000000Z",
+                                                    "stop":  "2026-12-18T01:40:58.0000000Z",
+                                                    "itemId":  "0e268bdc592953760cc985e16953d93d",
+                                                    "poster":  "http://127.0.0.1:8096/Items/0e268bdc592953760cc985e16953d93d/Images/Primary",
                                                     "description":  null,
                                                     "year":  2026
                                                 }
