@@ -1,17 +1,17 @@
 {
-    "updated":  "2026-12-18T22:27:05.5881763Z",
+    "updated":  "2026-12-18T22:28:05.7538758Z",
     "channels":  {
                      "1":  {
                                "number":  1,
                                "name":  "FIRMELAB CINEMA",
                                "nowPlaying":  {
-                                                  "title":  "Seventh Sign",
-                                                  "start":  "2026-12-18T20:49:55.0000000Z",
-                                                  "stop":  "2026-12-18T22:27:16.0000000Z",
-                                                  "itemId":  "ee279419a64df59247370e38f4f0deea",
-                                                  "poster":  "http://127.0.0.1:8096/Items/ee279419a64df59247370e38f4f0deea/Images/Primary",
-                                                  "description":  "Abby is a pregnant woman with a curious new boarder in the apartment over her garage. Turns out he\u0027s heaven-sent and is speeding along the Apocalypse by bloodying rivers, egging on plagues and following scripture word for word.",
-                                                  "year":  1988
+                                                  "title":  "Manhunter",
+                                                  "start":  "2026-12-18T22:27:05.0000000Z",
+                                                  "stop":  "2026-12-19T00:28:57.0000000Z",
+                                                  "itemId":  "f6b5fc1a94fb32ecc9a9bff1ff06a6a4",
+                                                  "poster":  "http://127.0.0.1:8096/Items/f6b5fc1a94fb32ecc9a9bff1ff06a6a4/Images/Primary",
+                                                  "description":  "FBI Agent Will Graham, retired after catching notorious cannibal Hannibal Lecter, returns to duty to engage in a risky cat-and-mouse game with Lecter to capture a new killer.",
+                                                  "year":  1986
                                               },
                                "upNext":  {
                                               "title":  "Critters 3",
@@ -581,13 +581,13 @@
                                "number":  7,
                                "name":  "FIRMELAB MIXTAPE",
                                "nowPlaying":  {
-                                                  "title":  "XocoBruja",
-                                                  "start":  "2026-12-18T22:05:34.0000000Z",
-                                                  "stop":  "2026-12-18T22:27:10.0000000Z",
-                                                  "itemId":  "6e690f4cd06924a9d194727a9eedc39e",
-                                                  "poster":  "http://127.0.0.1:8096/Items/6e690f4cd06924a9d194727a9eedc39e/Images/Primary",
+                                                  "title":  "Carrito",
+                                                  "start":  "2026-12-18T22:14:56.0000000Z",
+                                                  "stop":  "2026-12-18T22:50:11.0000000Z",
+                                                  "itemId":  "ed83754111f4ed370a338cab8345534d",
+                                                  "poster":  "http://127.0.0.1:8096/Items/ed83754111f4ed370a338cab8345534d/Images/Primary",
                                                   "description":  null,
-                                                  "year":  2026
+                                                  "year":  null
                                               },
                                "upNext":  {
                                               "title":  "Never 3Nding",
