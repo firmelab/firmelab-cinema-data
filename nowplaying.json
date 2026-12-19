@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-19T09:46:07.0194586Z",
+    "updated":  "2026-12-19T09:47:06.4968305Z",
     "channels":  {
                      "1":  {
                                "number":  1,
@@ -101,33 +101,24 @@
                                "number":  2,
                                "name":  "HELLA HORROR",
                                "nowPlaying":  {
-                                                  "title":  "B1_t00",
-                                                  "start":  "2026-12-19T07:42:56.0000000Z",
-                                                  "stop":  "2026-12-19T09:46:59.0000000Z",
-                                                  "itemId":  null,
-                                                  "poster":  null,
-                                                  "description":  null,
-                                                  "year":  null
+                                                  "title":  "FRIGHT NIGHT",
+                                                  "start":  "2026-12-19T09:46:59.0000000Z",
+                                                  "stop":  "2026-12-19T11:33:29.0000000Z",
+                                                  "itemId":  "8bda9bd3955398694e4a57e90f6c4904",
+                                                  "poster":  "http://127.0.0.1:8096/Items/8bda9bd3955398694e4a57e90f6c4904/Images/Primary",
+                                                  "description":  "Charley Brewster, a high school student, accidentally discovers the true and creepy nature of Jerry Dandrige, his dashing and enigmatic new neighbor; but no one seems willing to believe him.",
+                                                  "year":  1985
                                               },
                                "upNext":  {
-                                              "title":  "FRIGHT NIGHT",
-                                              "start":  "2026-12-19T09:46:59.0000000Z",
-                                              "stop":  "2026-12-19T11:33:29.0000000Z",
-                                              "itemId":  "8bda9bd3955398694e4a57e90f6c4904",
-                                              "poster":  "http://127.0.0.1:8096/Items/8bda9bd3955398694e4a57e90f6c4904/Images/Primary",
-                                              "description":  "Charley Brewster, a high school student, accidentally discovers the true and creepy nature of Jerry Dandrige, his dashing and enigmatic new neighbor; but no one seems willing to believe him.",
-                                              "year":  1985
+                                              "title":  "CANDYMAN",
+                                              "start":  "2026-12-19T11:33:29.0000000Z",
+                                              "stop":  "2026-12-19T13:12:26.0000000Z",
+                                              "itemId":  "75bc45c9af5e154aea4dd68eb38e0354",
+                                              "poster":  "http://127.0.0.1:8096/Items/75bc45c9af5e154aea4dd68eb38e0354/Images/Primary",
+                                              "description":  "A Chicago artist\u0027s sanity starts to unravel, unleashing a terrifying wave of violence when he begins to explore the macabre history of the Candyman.",
+                                              "year":  2021
                                           },
                                "upcoming":  [
-                                                {
-                                                    "title":  "FRIGHT NIGHT",
-                                                    "start":  "2026-12-19T09:46:59.0000000Z",
-                                                    "stop":  "2026-12-19T11:33:29.0000000Z",
-                                                    "itemId":  "8bda9bd3955398694e4a57e90f6c4904",
-                                                    "poster":  "http://127.0.0.1:8096/Items/8bda9bd3955398694e4a57e90f6c4904/Images/Primary",
-                                                    "description":  "Charley Brewster, a high school student, accidentally discovers the true and creepy nature of Jerry Dandrige, his dashing and enigmatic new neighbor; but no one seems willing to believe him.",
-                                                    "year":  1985
-                                                },
                                                 {
                                                     "title":  "CANDYMAN",
                                                     "start":  "2026-12-19T11:33:29.0000000Z",
@@ -190,6 +181,15 @@
                                                     "poster":  "http://127.0.0.1:8096/Items/91dc7dc3ea26a9c92725048bc480729c/Images/Primary",
                                                     "description":  "Nerdy high schooler Arnie Cunningham falls for Christine, a rusty 1958 Plymouth Fury, and becomes obsessed with restoring the classic automobile to her former glory. As the car changes, so does Arnie, whose newfound confidence turns to arrogance behind the wheel of his exotic beauty. Arnie\u0027s girlfriend Leigh and best friend Dennis reach out to him, only to be met by a Fury like no other.",
                                                     "year":  1983
+                                                },
+                                                {
+                                                    "title":  "End of Days",
+                                                    "start":  "2026-12-19T22:47:45.0000000Z",
+                                                    "stop":  "2026-12-20T00:49:59.0000000Z",
+                                                    "itemId":  "6e5ccc599868e8e4908111e8e00356ea",
+                                                    "poster":  "http://127.0.0.1:8096/Items/6e5ccc599868e8e4908111e8e00356ea/Images/Primary",
+                                                    "description":  "Cynical bodyguard Jericho is hired by a man possessed by Satan, who is in search of his bride. When Jericho realizes what is happening, he must do everything he can to save the woman and the world.",
+                                                    "year":  1999
                                                 }
                                             ]
                            },
