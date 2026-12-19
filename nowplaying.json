@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-19T17:48:05.9058477Z",
+    "updated":  "2026-12-19T17:49:05.7933278Z",
     "channels":  {
                      "1":  {
                                "number":  1,
@@ -101,33 +101,24 @@
                                "number":  2,
                                "name":  "HELLA HORROR",
                                "nowPlaying":  {
-                                                  "title":  "Critters",
-                                                  "start":  "2026-12-19T16:22:15.0000000Z",
-                                                  "stop":  "2026-12-19T17:48:07.0000000Z",
-                                                  "itemId":  "54493e812aba3ee1edef65108ed95c05",
-                                                  "poster":  "http://127.0.0.1:8096/Items/54493e812aba3ee1edef65108ed95c05/Images/Primary",
-                                                  "description":  "Three bounty hunters from space fly back to the town of Grovers Bend, hoping to save local residents from a new batch of Critter eggs.",
-                                                  "year":  1988
+                                                  "title":  "Critters 4",
+                                                  "start":  "2026-12-19T17:48:07.0000000Z",
+                                                  "stop":  "2026-12-19T19:22:33.0000000Z",
+                                                  "itemId":  "9236028cd5b40f7dab68ae6983570831",
+                                                  "poster":  "http://127.0.0.1:8096/Items/9236028cd5b40f7dab68ae6983570831/Images/Primary",
+                                                  "description":  "A super strain of genetically engineered mutants are designed to take over the universe, hungry to conquer the galaxy, with an appetite for mankind.",
+                                                  "year":  1992
                                               },
                                "upNext":  {
-                                              "title":  "Critters 4",
-                                              "start":  "2026-12-19T17:48:07.0000000Z",
-                                              "stop":  "2026-12-19T19:22:33.0000000Z",
-                                              "itemId":  "9236028cd5b40f7dab68ae6983570831",
-                                              "poster":  "http://127.0.0.1:8096/Items/9236028cd5b40f7dab68ae6983570831/Images/Primary",
-                                              "description":  "A super strain of genetically engineered mutants are designed to take over the universe, hungry to conquer the galaxy, with an appetite for mankind.",
-                                              "year":  1992
+                                              "title":  "The Blob",
+                                              "start":  "2026-12-19T19:22:33.0000000Z",
+                                              "stop":  "2026-12-19T20:57:33.0000000Z",
+                                              "itemId":  "5dc1ff349ca7c8caaf1ecfe4f830a683",
+                                              "poster":  "http://127.0.0.1:8096/Items/5dc1ff349ca7c8caaf1ecfe4f830a683/Images/Primary",
+                                              "description":  "In Arborville, California, three high school students try to protect their hometown from a gelatinous alien life form that engulfs everything it touches.",
+                                              "year":  1988
                                           },
                                "upcoming":  [
-                                                {
-                                                    "title":  "Critters 4",
-                                                    "start":  "2026-12-19T17:48:07.0000000Z",
-                                                    "stop":  "2026-12-19T19:22:33.0000000Z",
-                                                    "itemId":  "9236028cd5b40f7dab68ae6983570831",
-                                                    "poster":  "http://127.0.0.1:8096/Items/9236028cd5b40f7dab68ae6983570831/Images/Primary",
-                                                    "description":  "A super strain of genetically engineered mutants are designed to take over the universe, hungry to conquer the galaxy, with an appetite for mankind.",
-                                                    "year":  1992
-                                                },
                                                 {
                                                     "title":  "The Blob",
                                                     "start":  "2026-12-19T19:22:33.0000000Z",
@@ -190,6 +181,15 @@
                                                     "poster":  "http://127.0.0.1:8096/Items/648811d2182191a63ce32eb861ad9020/Images/Primary",
                                                     "description":  "After kidnapping a father and his two kids, the Gecko brothers head south to a seedy Mexican bar to hide out in safety, unaware of its notorious clientele.",
                                                     "year":  1996
+                                                },
+                                                {
+                                                    "title":  "Dawn of the Dead",
+                                                    "start":  "2026-12-20T07:43:46.0000000Z",
+                                                    "stop":  "2026-12-20T09:32:59.0000000Z",
+                                                    "itemId":  "81128dc83639caeaf0dc4a9ce1d693c0",
+                                                    "poster":  "http://127.0.0.1:8096/Items/81128dc83639caeaf0dc4a9ce1d693c0/Images/Primary",
+                                                    "description":  "A group of survivors take refuge in a shopping mall after the world is taken over by aggressive, flesh-eating zombies.",
+                                                    "year":  2004
                                                 }
                                             ]
                            },
