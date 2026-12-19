@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-19T00:28:05.5172592Z",
+    "updated":  "2026-12-19T00:29:05.5209680Z",
     "channels":  {
                      "1":  {
                                "number":  1,
@@ -14,24 +14,15 @@
                                                   "year":  1986
                                               },
                                "upNext":  {
-                                              "title":  "Critters 3",
-                                              "start":  "2026-12-19T00:28:57.0000000Z",
-                                              "stop":  "2026-12-19T01:53:53.0000000Z",
-                                              "itemId":  "f9168c1a730f0cc71fd31a7f22c4663f",
-                                              "poster":  "http://127.0.0.1:8096/Items/f9168c1a730f0cc71fd31a7f22c4663f/Images/Primary",
-                                              "description":  "As fanged, furious furballs viciously invade an L.A. apartment building and sink their teeth into the low-rent tenants, Josh leads the battle to beat back the conniving critters and save the planet.",
-                                              "year":  1991
+                                              "title":  "Inglorius Bastards",
+                                              "start":  "2026-12-19T01:53:53.0000000Z",
+                                              "stop":  "2026-12-19T04:27:15.0000000Z",
+                                              "itemId":  null,
+                                              "poster":  null,
+                                              "description":  null,
+                                              "year":  null
                                           },
                                "upcoming":  [
-                                                {
-                                                    "title":  "Critters 3",
-                                                    "start":  "2026-12-19T00:28:57.0000000Z",
-                                                    "stop":  "2026-12-19T01:53:53.0000000Z",
-                                                    "itemId":  "f9168c1a730f0cc71fd31a7f22c4663f",
-                                                    "poster":  "http://127.0.0.1:8096/Items/f9168c1a730f0cc71fd31a7f22c4663f/Images/Primary",
-                                                    "description":  "As fanged, furious furballs viciously invade an L.A. apartment building and sink their teeth into the low-rent tenants, Josh leads the battle to beat back the conniving critters and save the planet.",
-                                                    "year":  1991
-                                                },
                                                 {
                                                     "title":  "Inglorius Bastards",
                                                     "start":  "2026-12-19T01:53:53.0000000Z",
@@ -90,6 +81,15 @@
                                                     "title":  "FightPlan",
                                                     "start":  "2026-12-19T13:41:18.0000000Z",
                                                     "stop":  "2026-12-19T15:19:43.0000000Z",
+                                                    "itemId":  null,
+                                                    "poster":  null,
+                                                    "description":  null,
+                                                    "year":  null
+                                                },
+                                                {
+                                                    "title":  "Blade Trinity",
+                                                    "start":  "2026-12-19T15:19:32.0000000Z",
+                                                    "stop":  "2026-12-19T17:12:37.0000000Z",
                                                     "itemId":  null,
                                                     "poster":  null,
                                                     "description":  null,
