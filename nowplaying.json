@@ -1,37 +1,28 @@
 {
-    "updated":  "2026-12-19T15:19:05.7298315Z",
+    "updated":  "2026-12-19T15:20:05.6466178Z",
     "channels":  {
                      "1":  {
                                "number":  1,
                                "name":  "FIRMELAB CINEMA",
                                "nowPlaying":  {
-                                                  "title":  "FightPlan",
-                                                  "start":  "2026-12-19T13:41:18.0000000Z",
-                                                  "stop":  "2026-12-19T15:19:43.0000000Z",
+                                                  "title":  "Blade Trinity",
+                                                  "start":  "2026-12-19T15:19:32.0000000Z",
+                                                  "stop":  "2026-12-19T17:12:37.0000000Z",
                                                   "itemId":  null,
                                                   "poster":  null,
                                                   "description":  null,
                                                   "year":  null
                                               },
                                "upNext":  {
-                                              "title":  "Blade Trinity",
-                                              "start":  "2026-12-19T15:19:32.0000000Z",
-                                              "stop":  "2026-12-19T17:12:37.0000000Z",
-                                              "itemId":  null,
-                                              "poster":  null,
-                                              "description":  null,
-                                              "year":  null
+                                              "title":  "Predator",
+                                              "start":  "2026-12-19T17:12:37.0000000Z",
+                                              "stop":  "2026-12-19T18:59:35.0000000Z",
+                                              "itemId":  "9745bbd80aedfd3750130547f37af704",
+                                              "poster":  "http://127.0.0.1:8096/Items/9745bbd80aedfd3750130547f37af704/Images/Primary",
+                                              "description":  "A team of elite commandos on a secret mission in a Central American jungle come to find themselves hunted by an extraterrestrial warrior.",
+                                              "year":  1987
                                           },
                                "upcoming":  [
-                                                {
-                                                    "title":  "Blade Trinity",
-                                                    "start":  "2026-12-19T15:19:32.0000000Z",
-                                                    "stop":  "2026-12-19T17:12:37.0000000Z",
-                                                    "itemId":  null,
-                                                    "poster":  null,
-                                                    "description":  null,
-                                                    "year":  null
-                                                },
                                                 {
                                                     "title":  "Predator",
                                                     "start":  "2026-12-19T17:12:37.0000000Z",
@@ -94,6 +85,15 @@
                                                     "poster":  null,
                                                     "description":  null,
                                                     "year":  null
+                                                },
+                                                {
+                                                    "title":  "CHRISTINE",
+                                                    "start":  "2026-12-20T06:52:13.0000000Z",
+                                                    "stop":  "2026-12-20T08:42:26.0000000Z",
+                                                    "itemId":  "91dc7dc3ea26a9c92725048bc480729c",
+                                                    "poster":  "http://127.0.0.1:8096/Items/91dc7dc3ea26a9c92725048bc480729c/Images/Primary",
+                                                    "description":  "Nerdy high schooler Arnie Cunningham falls for Christine, a rusty 1958 Plymouth Fury, and becomes obsessed with restoring the classic automobile to her former glory. As the car changes, so does Arnie, whose newfound confidence turns to arrogance behind the wheel of his exotic beauty. Arnie\u0027s girlfriend Leigh and best friend Dennis reach out to him, only to be met by a Fury like no other.",
+                                                    "year":  1983
                                                 }
                                             ]
                            },
@@ -590,33 +590,15 @@
                                                   "year":  null
                                               },
                                "upNext":  {
-                                              "title":  "SSBI4649",
-                                              "start":  "2026-12-19T15:19:07.0000000Z",
-                                              "stop":  "2026-12-19T15:28:28.0000000Z",
-                                              "itemId":  null,
-                                              "poster":  null,
+                                              "title":  "0Ld Sc00L",
+                                              "start":  "2026-12-19T15:21:23.0000000Z",
+                                              "stop":  "2026-12-19T15:22:12.0000000Z",
+                                              "itemId":  "1cfb20978adb7b78ed63d2c4e73b3499",
+                                              "poster":  "http://127.0.0.1:8096/Items/1cfb20978adb7b78ed63d2c4e73b3499/Images/Primary",
                                               "description":  null,
                                               "year":  null
                                           },
                                "upcoming":  [
-                                                {
-                                                    "title":  "SSBI4649",
-                                                    "start":  "2026-12-19T15:19:07.0000000Z",
-                                                    "stop":  "2026-12-19T15:28:28.0000000Z",
-                                                    "itemId":  null,
-                                                    "poster":  null,
-                                                    "description":  null,
-                                                    "year":  null
-                                                },
-                                                {
-                                                    "title":  "Arnold Dynamite",
-                                                    "start":  "2026-12-19T15:19:56.0000000Z",
-                                                    "stop":  "2026-12-19T15:48:43.0000000Z",
-                                                    "itemId":  "a94cc09438ee0989a8e020ffa3a9ae4f",
-                                                    "poster":  "http://127.0.0.1:8096/Items/a94cc09438ee0989a8e020ffa3a9ae4f/Images/Primary",
-                                                    "description":  null,
-                                                    "year":  2026
-                                                },
                                                 {
                                                     "title":  "0Ld Sc00L",
                                                     "start":  "2026-12-19T15:21:23.0000000Z",
@@ -668,6 +650,24 @@
                                                     "stop":  "2026-12-19T15:32:25.0000000Z",
                                                     "itemId":  "56c94066e018711311e81d6a3f6cc139",
                                                     "poster":  "http://127.0.0.1:8096/Items/56c94066e018711311e81d6a3f6cc139/Images/Primary",
+                                                    "description":  null,
+                                                    "year":  2026
+                                                },
+                                                {
+                                                    "title":  "T2",
+                                                    "start":  "2026-12-19T15:32:25.0000000Z",
+                                                    "stop":  "2026-12-19T15:32:57.0000000Z",
+                                                    "itemId":  "1315943017e226076a7899408d36dec5",
+                                                    "poster":  "http://127.0.0.1:8096/Items/1315943017e226076a7899408d36dec5/Images/Primary",
+                                                    "description":  null,
+                                                    "year":  2026
+                                                },
+                                                {
+                                                    "title":  "Ricardo \u0026 Mocoso",
+                                                    "start":  "2026-12-19T15:32:57.0000000Z",
+                                                    "stop":  "2026-12-19T15:35:13.0000000Z",
+                                                    "itemId":  "0e268bdc592953760cc985e16953d93d",
+                                                    "poster":  "http://127.0.0.1:8096/Items/0e268bdc592953760cc985e16953d93d/Images/Primary",
                                                     "description":  null,
                                                     "year":  2026
                                                 }
