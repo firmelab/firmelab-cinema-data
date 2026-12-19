@@ -1,37 +1,28 @@
 {
-    "updated":  "2026-12-19T13:41:05.9979884Z",
+    "updated":  "2026-12-19T13:42:05.9405065Z",
     "channels":  {
                      "1":  {
                                "number":  1,
                                "name":  "FIRMELAB CINEMA",
                                "nowPlaying":  {
-                                                  "title":  "B1_t00",
-                                                  "start":  "2026-12-19T11:42:04.0000000Z",
-                                                  "stop":  "2026-12-19T13:41:30.0000000Z",
+                                                  "title":  "FightPlan",
+                                                  "start":  "2026-12-19T13:41:18.0000000Z",
+                                                  "stop":  "2026-12-19T15:19:32.0000000Z",
                                                   "itemId":  null,
                                                   "poster":  null,
                                                   "description":  null,
                                                   "year":  null
                                               },
                                "upNext":  {
-                                              "title":  "FightPlan",
-                                              "start":  "2026-12-19T13:41:18.0000000Z",
-                                              "stop":  "2026-12-19T15:19:32.0000000Z",
+                                              "title":  "Blade Trinity",
+                                              "start":  "2026-12-19T15:19:32.0000000Z",
+                                              "stop":  "2026-12-19T17:12:49.0000000Z",
                                               "itemId":  null,
                                               "poster":  null,
                                               "description":  null,
                                               "year":  null
                                           },
                                "upcoming":  [
-                                                {
-                                                    "title":  "FightPlan",
-                                                    "start":  "2026-12-19T13:41:18.0000000Z",
-                                                    "stop":  "2026-12-19T15:19:32.0000000Z",
-                                                    "itemId":  null,
-                                                    "poster":  null,
-                                                    "description":  null,
-                                                    "year":  null
-                                                },
                                                 {
                                                     "title":  "Blade Trinity",
                                                     "start":  "2026-12-19T15:19:32.0000000Z",
@@ -90,6 +81,15 @@
                                                     "title":  "The Count Monte Cristos",
                                                     "start":  "2026-12-20T02:28:56.0000000Z",
                                                     "stop":  "2026-12-20T04:40:34.0000000Z",
+                                                    "itemId":  null,
+                                                    "poster":  null,
+                                                    "description":  null,
+                                                    "year":  null
+                                                },
+                                                {
+                                                    "title":  "D1_t00",
+                                                    "start":  "2026-12-20T04:40:23.0000000Z",
+                                                    "stop":  "2026-12-20T06:52:13.0000000Z",
                                                     "itemId":  null,
                                                     "poster":  null,
                                                     "description":  null,
