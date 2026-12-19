@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-19T20:57:06.4019164Z",
+    "updated":  "2026-12-19T20:58:41.1999538Z",
     "channels":  {
                      "1":  {
                                "number":  1,
@@ -101,33 +101,24 @@
                                "number":  2,
                                "name":  "HELLA HORROR",
                                "nowPlaying":  {
-                                                  "title":  "The Blob",
-                                                  "start":  "2026-12-19T19:22:33.0000000Z",
-                                                  "stop":  "2026-12-19T20:57:33.0000000Z",
-                                                  "itemId":  "5dc1ff349ca7c8caaf1ecfe4f830a683",
-                                                  "poster":  "http://127.0.0.1:8096/Items/5dc1ff349ca7c8caaf1ecfe4f830a683/Images/Primary",
-                                                  "description":  "In Arborville, California, three high school students try to protect their hometown from a gelatinous alien life form that engulfs everything it touches.",
-                                                  "year":  1988
+                                                  "title":  "CHRISTINE",
+                                                  "start":  "2026-12-19T20:57:33.0000000Z",
+                                                  "stop":  "2026-12-19T22:47:45.0000000Z",
+                                                  "itemId":  "91dc7dc3ea26a9c92725048bc480729c",
+                                                  "poster":  "http://127.0.0.1:8096/Items/91dc7dc3ea26a9c92725048bc480729c/Images/Primary",
+                                                  "description":  "Nerdy high schooler Arnie Cunningham falls for Christine, a rusty 1958 Plymouth Fury, and becomes obsessed with restoring the classic automobile to her former glory. As the car changes, so does Arnie, whose newfound confidence turns to arrogance behind the wheel of his exotic beauty. Arnie\u0027s girlfriend Leigh and best friend Dennis reach out to him, only to be met by a Fury like no other.",
+                                                  "year":  1983
                                               },
                                "upNext":  {
-                                              "title":  "CHRISTINE",
-                                              "start":  "2026-12-19T20:57:33.0000000Z",
-                                              "stop":  "2026-12-19T22:47:45.0000000Z",
-                                              "itemId":  "91dc7dc3ea26a9c92725048bc480729c",
-                                              "poster":  "http://127.0.0.1:8096/Items/91dc7dc3ea26a9c92725048bc480729c/Images/Primary",
-                                              "description":  "Nerdy high schooler Arnie Cunningham falls for Christine, a rusty 1958 Plymouth Fury, and becomes obsessed with restoring the classic automobile to her former glory. As the car changes, so does Arnie, whose newfound confidence turns to arrogance behind the wheel of his exotic beauty. Arnie\u0027s girlfriend Leigh and best friend Dennis reach out to him, only to be met by a Fury like no other.",
-                                              "year":  1983
+                                              "title":  "End of Days",
+                                              "start":  "2026-12-19T22:47:45.0000000Z",
+                                              "stop":  "2026-12-20T00:49:59.0000000Z",
+                                              "itemId":  "6e5ccc599868e8e4908111e8e00356ea",
+                                              "poster":  "http://127.0.0.1:8096/Items/6e5ccc599868e8e4908111e8e00356ea/Images/Primary",
+                                              "description":  "Cynical bodyguard Jericho is hired by a man possessed by Satan, who is in search of his bride. When Jericho realizes what is happening, he must do everything he can to save the woman and the world.",
+                                              "year":  1999
                                           },
                                "upcoming":  [
-                                                {
-                                                    "title":  "CHRISTINE",
-                                                    "start":  "2026-12-19T20:57:33.0000000Z",
-                                                    "stop":  "2026-12-19T22:47:45.0000000Z",
-                                                    "itemId":  "91dc7dc3ea26a9c92725048bc480729c",
-                                                    "poster":  "http://127.0.0.1:8096/Items/91dc7dc3ea26a9c92725048bc480729c/Images/Primary",
-                                                    "description":  "Nerdy high schooler Arnie Cunningham falls for Christine, a rusty 1958 Plymouth Fury, and becomes obsessed with restoring the classic automobile to her former glory. As the car changes, so does Arnie, whose newfound confidence turns to arrogance behind the wheel of his exotic beauty. Arnie\u0027s girlfriend Leigh and best friend Dennis reach out to him, only to be met by a Fury like no other.",
-                                                    "year":  1983
-                                                },
                                                 {
                                                     "title":  "End of Days",
                                                     "start":  "2026-12-19T22:47:45.0000000Z",
@@ -190,6 +181,15 @@
                                                     "poster":  "http://127.0.0.1:8096/Items/f06f1c3339ca4b03a2778cabeda70a50/Images/Primary",
                                                     "description":  "Life for former United Nations investigator Gerry Lane and his family seems content. Suddenly, the world is plagued by a mysterious infection turning whole human populations into rampaging mindless zombies. After barely escaping the chaos, Lane is persuaded to go on a mission to investigate this disease. What follows is a perilous trek around the world where Lane must brave horrific dangers and long odds to find answers before human civilization falls.",
                                                     "year":  2013
+                                                },
+                                                {
+                                                    "title":  "Underworld Evolution",
+                                                    "start":  "2026-12-20T11:36:13.0000000Z",
+                                                    "stop":  "2026-12-20T13:22:37.0000000Z",
+                                                    "itemId":  null,
+                                                    "poster":  null,
+                                                    "description":  null,
+                                                    "year":  null
                                                 }
                                             ]
                            },
@@ -590,24 +590,15 @@
                                                   "year":  2026
                                               },
                                "upNext":  {
-                                              "title":  "Dancing Cobra",
-                                              "start":  "2026-12-19T20:58:23.0000000Z",
-                                              "stop":  "2026-12-19T20:59:29.0000000Z",
-                                              "itemId":  "d8d2eb04b653c09af53f616165b15809",
-                                              "poster":  "http://127.0.0.1:8096/Items/d8d2eb04b653c09af53f616165b15809/Images/Primary",
+                                              "title":  "DnBaPCsht",
+                                              "start":  "2026-12-19T20:59:29.0000000Z",
+                                              "stop":  "2026-12-19T21:36:29.0000000Z",
+                                              "itemId":  "d2296bca99a831548bbada0bb3bac719",
+                                              "poster":  "http://127.0.0.1:8096/Items/d2296bca99a831548bbada0bb3bac719/Images/Primary",
                                               "description":  null,
                                               "year":  null
                                           },
                                "upcoming":  [
-                                                {
-                                                    "title":  "Dancing Cobra",
-                                                    "start":  "2026-12-19T20:58:23.0000000Z",
-                                                    "stop":  "2026-12-19T20:59:29.0000000Z",
-                                                    "itemId":  "d8d2eb04b653c09af53f616165b15809",
-                                                    "poster":  "http://127.0.0.1:8096/Items/d8d2eb04b653c09af53f616165b15809/Images/Primary",
-                                                    "description":  null,
-                                                    "year":  null
-                                                },
                                                 {
                                                     "title":  "DnBaPCsht",
                                                     "start":  "2026-12-19T20:59:29.0000000Z",
@@ -670,6 +661,15 @@
                                                     "poster":  "http://127.0.0.1:8096/Items/a94cc09438ee0989a8e020ffa3a9ae4f/Images/Primary",
                                                     "description":  null,
                                                     "year":  2026
+                                                },
+                                                {
+                                                    "title":  "0Ld Sc00L",
+                                                    "start":  "2026-12-19T21:11:16.0000000Z",
+                                                    "stop":  "2026-12-19T21:52:43.0000000Z",
+                                                    "itemId":  "1cfb20978adb7b78ed63d2c4e73b3499",
+                                                    "poster":  "http://127.0.0.1:8096/Items/1cfb20978adb7b78ed63d2c4e73b3499/Images/Primary",
+                                                    "description":  null,
+                                                    "year":  null
                                                 }
                                             ]
                            },
