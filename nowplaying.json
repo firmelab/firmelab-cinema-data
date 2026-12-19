@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-19T22:47:09.3273102Z",
+    "updated":  "2026-12-19T22:48:07.6287606Z",
     "channels":  {
                      "1":  {
                                "number":  1,
@@ -101,33 +101,24 @@
                                "number":  2,
                                "name":  "HELLA HORROR",
                                "nowPlaying":  {
-                                                  "title":  "CHRISTINE",
-                                                  "start":  "2026-12-19T20:57:33.0000000Z",
-                                                  "stop":  "2026-12-19T22:47:45.0000000Z",
-                                                  "itemId":  "91dc7dc3ea26a9c92725048bc480729c",
-                                                  "poster":  "http://127.0.0.1:8096/Items/91dc7dc3ea26a9c92725048bc480729c/Images/Primary",
-                                                  "description":  "Nerdy high schooler Arnie Cunningham falls for Christine, a rusty 1958 Plymouth Fury, and becomes obsessed with restoring the classic automobile to her former glory. As the car changes, so does Arnie, whose newfound confidence turns to arrogance behind the wheel of his exotic beauty. Arnie\u0027s girlfriend Leigh and best friend Dennis reach out to him, only to be met by a Fury like no other.",
-                                                  "year":  1983
+                                                  "title":  "End of Days",
+                                                  "start":  "2026-12-19T22:47:45.0000000Z",
+                                                  "stop":  "2026-12-20T00:49:59.0000000Z",
+                                                  "itemId":  "6e5ccc599868e8e4908111e8e00356ea",
+                                                  "poster":  "http://127.0.0.1:8096/Items/6e5ccc599868e8e4908111e8e00356ea/Images/Primary",
+                                                  "description":  "Cynical bodyguard Jericho is hired by a man possessed by Satan, who is in search of his bride. When Jericho realizes what is happening, he must do everything he can to save the woman and the world.",
+                                                  "year":  1999
                                               },
                                "upNext":  {
-                                              "title":  "End of Days",
-                                              "start":  "2026-12-19T22:47:45.0000000Z",
-                                              "stop":  "2026-12-20T00:49:59.0000000Z",
-                                              "itemId":  "6e5ccc599868e8e4908111e8e00356ea",
-                                              "poster":  "http://127.0.0.1:8096/Items/6e5ccc599868e8e4908111e8e00356ea/Images/Primary",
-                                              "description":  "Cynical bodyguard Jericho is hired by a man possessed by Satan, who is in search of his bride. When Jericho realizes what is happening, he must do everything he can to save the woman and the world.",
-                                              "year":  1999
+                                              "title":  "Blade",
+                                              "start":  "2026-12-20T00:49:59.0000000Z",
+                                              "stop":  "2026-12-20T02:50:13.0000000Z",
+                                              "itemId":  "b15fb14f946bc7e00478a81aa4943fdf",
+                                              "poster":  "http://127.0.0.1:8096/Items/b15fb14f946bc7e00478a81aa4943fdf/Images/Primary",
+                                              "description":  "The Daywalker known as \"Blade\" - a half-vampire, half-mortal man - becomes the protector of humanity against an underground army of vampires.",
+                                              "year":  1998
                                           },
                                "upcoming":  [
-                                                {
-                                                    "title":  "End of Days",
-                                                    "start":  "2026-12-19T22:47:45.0000000Z",
-                                                    "stop":  "2026-12-20T00:49:59.0000000Z",
-                                                    "itemId":  "6e5ccc599868e8e4908111e8e00356ea",
-                                                    "poster":  "http://127.0.0.1:8096/Items/6e5ccc599868e8e4908111e8e00356ea/Images/Primary",
-                                                    "description":  "Cynical bodyguard Jericho is hired by a man possessed by Satan, who is in search of his bride. When Jericho realizes what is happening, he must do everything he can to save the woman and the world.",
-                                                    "year":  1999
-                                                },
                                                 {
                                                     "title":  "Blade",
                                                     "start":  "2026-12-20T00:49:59.0000000Z",
@@ -186,6 +177,15 @@
                                                     "title":  "Underworld Evolution",
                                                     "start":  "2026-12-20T11:36:13.0000000Z",
                                                     "stop":  "2026-12-20T13:22:37.0000000Z",
+                                                    "itemId":  null,
+                                                    "poster":  null,
+                                                    "description":  null,
+                                                    "year":  null
+                                                },
+                                                {
+                                                    "title":  "Blade Trinity",
+                                                    "start":  "2026-12-20T13:22:37.0000000Z",
+                                                    "stop":  "2026-12-20T15:15:39.0000000Z",
                                                     "itemId":  null,
                                                     "poster":  null,
                                                     "description":  null,
