@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-19T05:01:05.5878510Z",
+    "updated":  "2026-12-19T05:02:05.6441028Z",
     "channels":  {
                      "1":  {
                                "number":  1,
@@ -7,7 +7,7 @@
                                "nowPlaying":  {
                                                   "title":  "DEATH PROOF",
                                                   "start":  "2026-12-19T04:27:03.0000000Z",
-                                                  "stop":  "2026-12-19T06:20:48.0000000Z",
+                                                  "stop":  "2026-12-19T06:20:59.0000000Z",
                                                   "itemId":  "5220d04d46ddf5fa55aacae5d4916919",
                                                   "poster":  "http://127.0.0.1:8096/Items/5220d04d46ddf5fa55aacae5d4916919/Images/Primary",
                                                   "description":  "Austin\u0027s hottest DJ, Jungle Julia, sets out into the night to unwind with her two friends Shanna and Arlene. Covertly tracking their moves is Stuntman Mike, a scarred rebel leering from behind the wheel of his muscle car, revving just feet away.",
@@ -16,7 +16,7 @@
                                "upNext":  {
                                               "title":  "Conan The Barbarian",
                                               "start":  "2026-12-19T06:20:48.0000000Z",
-                                              "stop":  "2026-12-19T08:31:33.0000000Z",
+                                              "stop":  "2026-12-19T08:31:21.0000000Z",
                                               "itemId":  "d0a933c7f9688726a8f9a30f309399ad",
                                               "poster":  "http://127.0.0.1:8096/Items/d0a933c7f9688726a8f9a30f309399ad/Images/Primary",
                                               "description":  "A horde of rampaging warriors massacre the parents of young Conan and enslave the young child for years on The Wheel of Pain. As the sole survivor of the childhood massacre, Conan is released from slavery and taught the ancient arts of fighting. Transforming himself into a killing machine, Conan travels into the wilderness to seek vengeance on Thulsa Doom, the man responsible for killing his family. In the wilderness, Conan takes up with the thieves Valeria and Subotai. The group comes upon King Osric, who wants the trio of warriors to help rescue his daughter who has joined Doom in the hills.",
@@ -26,7 +26,7 @@
                                                 {
                                                     "title":  "Conan The Barbarian",
                                                     "start":  "2026-12-19T06:20:48.0000000Z",
-                                                    "stop":  "2026-12-19T08:31:33.0000000Z",
+                                                    "stop":  "2026-12-19T08:31:21.0000000Z",
                                                     "itemId":  "d0a933c7f9688726a8f9a30f309399ad",
                                                     "poster":  "http://127.0.0.1:8096/Items/d0a933c7f9688726a8f9a30f309399ad/Images/Primary",
                                                     "description":  "A horde of rampaging warriors massacre the parents of young Conan and enslave the young child for years on The Wheel of Pain. As the sole survivor of the childhood massacre, Conan is released from slavery and taught the ancient arts of fighting. Transforming himself into a killing machine, Conan travels into the wilderness to seek vengeance on Thulsa Doom, the man responsible for killing his family. In the wilderness, Conan takes up with the thieves Valeria and Subotai. The group comes upon King Osric, who wants the trio of warriors to help rescue his daughter who has joined Doom in the hills.",
@@ -35,7 +35,7 @@
                                                 {
                                                     "title":  "A Nightmare on Elm Street",
                                                     "start":  "2026-12-19T08:31:21.0000000Z",
-                                                    "stop":  "2026-12-19T10:02:56.0000000Z",
+                                                    "stop":  "2026-12-19T10:03:08.0000000Z",
                                                     "itemId":  "c79ef56b1b57aea8237d2575aba106ee",
                                                     "poster":  "http://127.0.0.1:8096/Items/c79ef56b1b57aea8237d2575aba106ee/Images/Primary",
                                                     "description":  "Teenagers in a small town are dropping like flies, apparently in the grip of mass hysteria causing their suicides. A cop\u0027s daughter, Nancy Thompson, traces the cause to child molester Fred Krueger, who was burned alive by angry parents many years before. Krueger has now come back in the dreams of his killers\u0027 children, claiming their lives as his revenge. Nancy and her boyfriend, Glen, must devise a plan to lure the monster out of the realm of nightmares and into the real world...",
@@ -44,7 +44,7 @@
                                                 {
                                                     "title":  "CANDYMAN",
                                                     "start":  "2026-12-19T10:02:56.0000000Z",
-                                                    "stop":  "2026-12-19T11:42:16.0000000Z",
+                                                    "stop":  "2026-12-19T11:42:04.0000000Z",
                                                     "itemId":  "75bc45c9af5e154aea4dd68eb38e0354",
                                                     "poster":  "http://127.0.0.1:8096/Items/75bc45c9af5e154aea4dd68eb38e0354/Images/Primary",
                                                     "description":  "A Chicago artist\u0027s sanity starts to unravel, unleashing a terrifying wave of violence when he begins to explore the macabre history of the Candyman.",
@@ -53,7 +53,7 @@
                                                 {
                                                     "title":  "B1_t00",
                                                     "start":  "2026-12-19T11:42:04.0000000Z",
-                                                    "stop":  "2026-12-19T13:41:18.0000000Z",
+                                                    "stop":  "2026-12-19T13:41:30.0000000Z",
                                                     "itemId":  null,
                                                     "poster":  null,
                                                     "description":  null,
@@ -62,7 +62,7 @@
                                                 {
                                                     "title":  "FightPlan",
                                                     "start":  "2026-12-19T13:41:18.0000000Z",
-                                                    "stop":  "2026-12-19T15:19:44.0000000Z",
+                                                    "stop":  "2026-12-19T15:19:32.0000000Z",
                                                     "itemId":  null,
                                                     "poster":  null,
                                                     "description":  null,
@@ -71,7 +71,7 @@
                                                 {
                                                     "title":  "Blade Trinity",
                                                     "start":  "2026-12-19T15:19:32.0000000Z",
-                                                    "stop":  "2026-12-19T17:12:37.0000000Z",
+                                                    "stop":  "2026-12-19T17:12:49.0000000Z",
                                                     "itemId":  null,
                                                     "poster":  null,
                                                     "description":  null,
@@ -80,7 +80,7 @@
                                                 {
                                                     "title":  "Predator",
                                                     "start":  "2026-12-19T17:12:37.0000000Z",
-                                                    "stop":  "2026-12-19T18:59:34.0000000Z",
+                                                    "stop":  "2026-12-19T18:59:23.0000000Z",
                                                     "itemId":  "9745bbd80aedfd3750130547f37af704",
                                                     "poster":  "http://127.0.0.1:8096/Items/9745bbd80aedfd3750130547f37af704/Images/Primary",
                                                     "description":  "A team of elite commandos on a secret mission in a Central American jungle come to find themselves hunted by an extraterrestrial warrior.",
@@ -89,7 +89,7 @@
                                                 {
                                                     "title":  "End of Days",
                                                     "start":  "2026-12-19T18:59:23.0000000Z",
-                                                    "stop":  "2026-12-19T21:01:49.0000000Z",
+                                                    "stop":  "2026-12-19T21:02:00.0000000Z",
                                                     "itemId":  "6e5ccc599868e8e4908111e8e00356ea",
                                                     "poster":  "http://127.0.0.1:8096/Items/6e5ccc599868e8e4908111e8e00356ea/Images/Primary",
                                                     "description":  "Cynical bodyguard Jericho is hired by a man possessed by Satan, who is in search of his bride. When Jericho realizes what is happening, he must do everything he can to save the woman and the world.",
@@ -227,7 +227,7 @@
                                                 {
                                                     "title":  "Conan The Barbarian",
                                                     "start":  "2026-12-19T08:03:18.0000000Z",
-                                                    "stop":  "2026-12-19T10:13:59.0000000Z",
+                                                    "stop":  "2026-12-19T10:13:39.0000000Z",
                                                     "itemId":  "d0a933c7f9688726a8f9a30f309399ad",
                                                     "poster":  "http://127.0.0.1:8096/Items/d0a933c7f9688726a8f9a30f309399ad/Images/Primary",
                                                     "description":  "A horde of rampaging warriors massacre the parents of young Conan and enslave the young child for years on The Wheel of Pain. As the sole survivor of the childhood massacre, Conan is released from slavery and taught the ancient arts of fighting. Transforming himself into a killing machine, Conan travels into the wilderness to seek vengeance on Thulsa Doom, the man responsible for killing his family. In the wilderness, Conan takes up with the thieves Valeria and Subotai. The group comes upon King Osric, who wants the trio of warriors to help rescue his daughter who has joined Doom in the hills.",
@@ -236,7 +236,7 @@
                                                 {
                                                     "title":  "ROBOCOP 2",
                                                     "start":  "2026-12-19T10:13:39.0000000Z",
-                                                    "stop":  "2026-12-19T12:10:29.0000000Z",
+                                                    "stop":  "2026-12-19T12:10:49.0000000Z",
                                                     "itemId":  "ed168cd8ea7f8fe92d65fc7fcafe4ce2",
                                                     "poster":  "http://127.0.0.1:8096/Items/ed168cd8ea7f8fe92d65fc7fcafe4ce2/Images/Primary",
                                                     "description":  "After a successful deployment of the RoboCop Law Enforcement unit, OCP sees its goal of urban pacification come closer and closer, but as this develops, a new narcotic known as \"Nuke\" invades the streets led by God-delirious leader Cane. As this menace grows, it may prove to be too much for Murphy to handle. OCP tries to replicate the success of the first unit, but ends up with failed prototypes with suicidal issues... until Dr. Faxx, a scientist straying away from OCP\u0027s path, uses Cane as the new subject for the RoboCop 2 project, a living God.",
@@ -272,7 +272,7 @@
                                                 {
                                                     "title":  "Commando",
                                                     "start":  "2026-12-19T17:26:46.0000000Z",
-                                                    "stop":  "2026-12-19T18:57:09.0000000Z",
+                                                    "stop":  "2026-12-19T18:56:59.0000000Z",
                                                     "itemId":  "4d57925cf6d4f5a046509bad0a68d29f",
                                                     "poster":  "http://127.0.0.1:8096/Items/4d57925cf6d4f5a046509bad0a68d29f/Images/Primary",
                                                     "description":  "John Matrix, the former leader of a special commando strike force that always got the toughest jobs done, is forced back into action when his young daughter is kidnapped. To find her, Matrix has to fight his way through an array of punks, killers, one of his former commandos, and a fully equipped private army. With the help of a feisty stewardess and an old friend, Matrix has only a few hours to overcome his greatest challenge: finding his daughter before she\u0027s killed.",
@@ -281,7 +281,7 @@
                                                 {
                                                     "title":  "Fast N Furious",
                                                     "start":  "2026-12-19T18:56:59.0000000Z",
-                                                    "stop":  "2026-12-19T20:44:05.0000000Z",
+                                                    "stop":  "2026-12-19T20:44:15.0000000Z",
                                                     "itemId":  null,
                                                     "poster":  null,
                                                     "description":  null,
@@ -581,18 +581,18 @@
                                "number":  7,
                                "name":  "FIRMELAB MIXTAPE",
                                "nowPlaying":  {
-                                                  "title":  "XocoBruja",
-                                                  "start":  "2026-12-19T04:39:11.0000000Z",
-                                                  "stop":  "2026-12-19T05:18:46.0000000Z",
-                                                  "itemId":  "6e690f4cd06924a9d194727a9eedc39e",
-                                                  "poster":  "http://127.0.0.1:8096/Items/6e690f4cd06924a9d194727a9eedc39e/Images/Primary",
+                                                  "title":  "JamminG",
+                                                  "start":  "2026-12-19T04:59:57.0000000Z",
+                                                  "stop":  "2026-12-19T05:12:31.0000000Z",
+                                                  "itemId":  "b2cecf0dccc5ae5acdccd615e14dc5a3",
+                                                  "poster":  "http://127.0.0.1:8096/Items/b2cecf0dccc5ae5acdccd615e14dc5a3/Images/Primary",
                                                   "description":  null,
-                                                  "year":  2026
+                                                  "year":  null
                                               },
                                "upNext":  {
                                               "title":  "Never 3Nding",
                                               "start":  "2026-12-19T05:03:54.0000000Z",
-                                              "stop":  "2026-12-19T05:22:17.0000000Z",
+                                              "stop":  "2026-12-19T05:06:06.0000000Z",
                                               "itemId":  "b0bd5e4d3bc1b6e8bf514feea3ca14b6",
                                               "poster":  "http://127.0.0.1:8096/Items/b0bd5e4d3bc1b6e8bf514feea3ca14b6/Images/Primary",
                                               "description":  null,
@@ -602,7 +602,7 @@
                                                 {
                                                     "title":  "Never 3Nding",
                                                     "start":  "2026-12-19T05:03:54.0000000Z",
-                                                    "stop":  "2026-12-19T05:22:17.0000000Z",
+                                                    "stop":  "2026-12-19T05:06:06.0000000Z",
                                                     "itemId":  "b0bd5e4d3bc1b6e8bf514feea3ca14b6",
                                                     "poster":  "http://127.0.0.1:8096/Items/b0bd5e4d3bc1b6e8bf514feea3ca14b6/Images/Primary",
                                                     "description":  null,
@@ -611,7 +611,7 @@
                                                 {
                                                     "title":  "Ninja Now",
                                                     "start":  "2026-12-19T05:06:06.0000000Z",
-                                                    "stop":  "2026-12-19T05:38:17.0000000Z",
+                                                    "stop":  "2026-12-19T05:06:49.0000000Z",
                                                     "itemId":  "f25fab92641c380c3ad5f0e4bd8f564f",
                                                     "poster":  "http://127.0.0.1:8096/Items/f25fab92641c380c3ad5f0e4bd8f564f/Images/Primary",
                                                     "description":  null,
@@ -620,7 +620,7 @@
                                                 {
                                                     "title":  "SSBI4649",
                                                     "start":  "2026-12-19T05:06:49.0000000Z",
-                                                    "stop":  "2026-12-19T05:31:19.0000000Z",
+                                                    "stop":  "2026-12-19T05:07:38.0000000Z",
                                                     "itemId":  null,
                                                     "poster":  null,
                                                     "description":  null,
@@ -629,7 +629,7 @@
                                                 {
                                                     "title":  "Arnold Dynamite",
                                                     "start":  "2026-12-19T05:07:38.0000000Z",
-                                                    "stop":  "2026-12-19T05:09:05.0000000Z",
+                                                    "stop":  "2026-12-19T05:27:46.0000000Z",
                                                     "itemId":  "a94cc09438ee0989a8e020ffa3a9ae4f",
                                                     "poster":  "http://127.0.0.1:8096/Items/a94cc09438ee0989a8e020ffa3a9ae4f/Images/Primary",
                                                     "description":  null,
@@ -638,7 +638,7 @@
                                                 {
                                                     "title":  "0Ld Sc00L",
                                                     "start":  "2026-12-19T05:09:05.0000000Z",
-                                                    "stop":  "2026-12-19T05:33:19.0000000Z",
+                                                    "stop":  "2026-12-19T05:09:54.0000000Z",
                                                     "itemId":  "1cfb20978adb7b78ed63d2c4e73b3499",
                                                     "poster":  "http://127.0.0.1:8096/Items/1cfb20978adb7b78ed63d2c4e73b3499/Images/Primary",
                                                     "description":  null,
@@ -647,7 +647,7 @@
                                                 {
                                                     "title":  "After H0uRs",
                                                     "start":  "2026-12-19T05:09:54.0000000Z",
-                                                    "stop":  "2026-12-19T05:51:21.0000000Z",
+                                                    "stop":  "2026-12-19T05:19:16.0000000Z",
                                                     "itemId":  "150bbae732cd647eeed3060cd67b032f",
                                                     "poster":  "http://127.0.0.1:8096/Items/150bbae732cd647eeed3060cd67b032f/Images/Primary",
                                                     "description":  null,
@@ -656,7 +656,7 @@
                                                 {
                                                     "title":  "Ass Kicker Bruce",
                                                     "start":  "2026-12-19T05:10:43.0000000Z",
-                                                    "stop":  "2026-12-19T06:04:50.0000000Z",
+                                                    "stop":  "2026-12-19T05:25:11.0000000Z",
                                                     "itemId":  "96ef399026bee200d406b0d57e3e2b4c",
                                                     "poster":  "http://127.0.0.1:8096/Items/96ef399026bee200d406b0d57e3e2b4c/Images/Primary",
                                                     "description":  null,
@@ -665,7 +665,7 @@
                                                 {
                                                     "title":  "Biggie Mobbing",
                                                     "start":  "2026-12-19T05:16:38.0000000Z",
-                                                    "stop":  "2026-12-19T05:17:20.0000000Z",
+                                                    "stop":  "2026-12-19T05:25:52.0000000Z",
                                                     "itemId":  "ea55dc3bb77329e31430bf9c8f091753",
                                                     "poster":  "http://127.0.0.1:8096/Items/ea55dc3bb77329e31430bf9c8f091753/Images/Primary",
                                                     "description":  null,
