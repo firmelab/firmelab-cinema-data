@@ -1,12 +1,12 @@
 {
-    "updated":  "2026-12-21T09:01:05.3906747Z",
+    "updated":  "2026-12-21T09:02:06.2706735Z",
     "channels":  {
                      "1":  {
                                "number":  1,
                                "name":  "FIRMELAB CINEMA",
                                "nowPlaying":  {
                                                   "title":  "Firmelab Cinema",
-                                                  "start":  "2026-12-21T08:00:00.0000000Z",
+                                                  "start":  "2026-12-21T09:00:00.0000000Z",
                                                   "stop":  "2026-12-21T09:15:21.0000000Z",
                                                   "itemId":  null,
                                                   "poster":  null,
@@ -581,37 +581,28 @@
                                "number":  7,
                                "name":  "FIRMELAB MIXTAPE",
                                "nowPlaying":  {
-                                                  "title":  "DnBaPCsht",
-                                                  "start":  "2026-12-21T08:42:32.0000000Z",
-                                                  "stop":  "2026-12-21T09:20:31.0000000Z",
-                                                  "itemId":  "d2296bca99a831548bbada0bb3bac719",
-                                                  "poster":  "http://127.0.0.1:8096/Items/d2296bca99a831548bbada0bb3bac719/Images/Primary",
+                                                  "title":  "Ass Kicker Bruce",
+                                                  "start":  "2026-12-21T08:55:57.0000000Z",
+                                                  "stop":  "2026-12-21T09:10:29.0000000Z",
+                                                  "itemId":  "96ef399026bee200d406b0d57e3e2b4c",
+                                                  "poster":  "http://127.0.0.1:8096/Items/96ef399026bee200d406b0d57e3e2b4c/Images/Primary",
                                                   "description":  null,
-                                                  "year":  null
+                                                  "year":  2026
                                               },
                                "upNext":  {
-                                              "title":  "Biggie Mobbing",
-                                              "start":  "2026-12-21T09:01:52.0000000Z",
-                                              "stop":  "2026-12-21T09:18:54.0000000Z",
-                                              "itemId":  "ea55dc3bb77329e31430bf9c8f091753",
-                                              "poster":  "http://127.0.0.1:8096/Items/ea55dc3bb77329e31430bf9c8f091753/Images/Primary",
+                                              "title":  "Chingadasos",
+                                              "start":  "2026-12-21T09:02:33.0000000Z",
+                                              "stop":  "2026-12-21T09:04:25.0000000Z",
+                                              "itemId":  "8988d98fd90679aab5aff5b786344b1c",
+                                              "poster":  "http://127.0.0.1:8096/Items/8988d98fd90679aab5aff5b786344b1c/Images/Primary",
                                               "description":  null,
                                               "year":  2026
                                           },
                                "upcoming":  [
                                                 {
-                                                    "title":  "Biggie Mobbing",
-                                                    "start":  "2026-12-21T09:01:52.0000000Z",
-                                                    "stop":  "2026-12-21T09:18:54.0000000Z",
-                                                    "itemId":  "ea55dc3bb77329e31430bf9c8f091753",
-                                                    "poster":  "http://127.0.0.1:8096/Items/ea55dc3bb77329e31430bf9c8f091753/Images/Primary",
-                                                    "description":  null,
-                                                    "year":  2026
-                                                },
-                                                {
                                                     "title":  "Chingadasos",
                                                     "start":  "2026-12-21T09:02:33.0000000Z",
-                                                    "stop":  "2026-12-21T09:35:07.0000000Z",
+                                                    "stop":  "2026-12-21T09:04:25.0000000Z",
                                                     "itemId":  "8988d98fd90679aab5aff5b786344b1c",
                                                     "poster":  "http://127.0.0.1:8096/Items/8988d98fd90679aab5aff5b786344b1c/Images/Primary",
                                                     "description":  null,
@@ -620,7 +611,7 @@
                                                 {
                                                     "title":  "Mr J-Carry",
                                                     "start":  "2026-12-21T09:04:25.0000000Z",
-                                                    "stop":  "2026-12-21T09:28:53.0000000Z",
+                                                    "stop":  "2026-12-21T09:05:21.0000000Z",
                                                     "itemId":  "56c94066e018711311e81d6a3f6cc139",
                                                     "poster":  "http://127.0.0.1:8096/Items/56c94066e018711311e81d6a3f6cc139/Images/Primary",
                                                     "description":  null,
@@ -629,7 +620,7 @@
                                                 {
                                                     "title":  "T2",
                                                     "start":  "2026-12-21T09:05:21.0000000Z",
-                                                    "stop":  "2026-12-21T09:05:53.0000000Z",
+                                                    "stop":  "2026-12-21T09:24:45.0000000Z",
                                                     "itemId":  "1315943017e226076a7899408d36dec5",
                                                     "poster":  "http://127.0.0.1:8096/Items/1315943017e226076a7899408d36dec5/Images/Primary",
                                                     "description":  null,
@@ -638,7 +629,7 @@
                                                 {
                                                     "title":  "Ricardo \u0026 Mocoso",
                                                     "start":  "2026-12-21T09:05:53.0000000Z",
-                                                    "stop":  "2026-12-21T09:31:49.0000000Z",
+                                                    "stop":  "2026-12-21T09:08:09.0000000Z",
                                                     "itemId":  "0e268bdc592953760cc985e16953d93d",
                                                     "poster":  "http://127.0.0.1:8096/Items/0e268bdc592953760cc985e16953d93d/Images/Primary",
                                                     "description":  null,
@@ -647,7 +638,7 @@
                                                 {
                                                     "title":  "XocoBruja",
                                                     "start":  "2026-12-21T09:08:09.0000000Z",
-                                                    "stop":  "2026-12-21T09:50:41.0000000Z",
+                                                    "stop":  "2026-12-21T09:19:32.0000000Z",
                                                     "itemId":  "6e690f4cd06924a9d194727a9eedc39e",
                                                     "poster":  "http://127.0.0.1:8096/Items/6e690f4cd06924a9d194727a9eedc39e/Images/Primary",
                                                     "description":  null,
@@ -656,7 +647,7 @@
                                                 {
                                                     "title":  "COKCE6139",
                                                     "start":  "2026-12-21T09:10:54.0000000Z",
-                                                    "stop":  "2026-12-21T10:00:36.0000000Z",
+                                                    "stop":  "2026-12-21T09:21:42.0000000Z",
                                                     "itemId":  "a2ab4a36aa1ebefb308c38359f8d0a4c",
                                                     "poster":  "http://127.0.0.1:8096/Items/a2ab4a36aa1ebefb308c38359f8d0a4c/Images/Primary",
                                                     "description":  null,
@@ -665,11 +656,20 @@
                                                 {
                                                     "title":  "MrPayo",
                                                     "start":  "2026-12-21T09:13:04.0000000Z",
-                                                    "stop":  "2026-12-21T09:14:10.0000000Z",
+                                                    "stop":  "2026-12-21T09:22:48.0000000Z",
                                                     "itemId":  "0b12be9ee205d9ce9424ae1a99da0987",
                                                     "poster":  "http://127.0.0.1:8096/Items/0b12be9ee205d9ce9424ae1a99da0987/Images/Primary",
                                                     "description":  null,
                                                     "year":  null
+                                                },
+                                                {
+                                                    "title":  "Oz",
+                                                    "start":  "2026-12-21T09:14:10.0000000Z",
+                                                    "stop":  "2026-12-21T09:43:27.0000000Z",
+                                                    "itemId":  "f332ba1673f9273e5349cd38b640cf51",
+                                                    "poster":  "http://127.0.0.1:8096/Items/f332ba1673f9273e5349cd38b640cf51/Images/Primary",
+                                                    "description":  null,
+                                                    "year":  2026
                                                 }
                                             ]
                            },
