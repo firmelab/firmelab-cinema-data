@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-21T10:52:05.3679336Z",
+    "updated":  "2026-12-21T10:53:05.2534708Z",
     "channels":  {
                      "1":  {
                                "number":  1,
@@ -101,33 +101,24 @@
                                "number":  2,
                                "name":  "HELLA HORROR",
                                "nowPlaying":  {
-                                                  "title":  "WISHMASTER",
-                                                  "start":  "2026-12-21T09:22:20.0000000Z",
-                                                  "stop":  "2026-12-21T10:52:26.0000000Z",
-                                                  "itemId":  "58d933a690c3d71b883c09370fa30d07",
-                                                  "poster":  "http://127.0.0.1:8096/Items/58d933a690c3d71b883c09370fa30d07/Images/Primary",
-                                                  "description":  "The Djinn, having been released from his ancient prison, seeks to capture the soul of the woman who discovered him, thereby opening a portal and freeing his fellow Djinn to take over the earth.",
-                                                  "year":  1997
+                                                  "title":  "D1_t00",
+                                                  "start":  "2026-12-21T10:52:26.0000000Z",
+                                                  "stop":  "2026-12-21T13:04:04.0000000Z",
+                                                  "itemId":  null,
+                                                  "poster":  null,
+                                                  "description":  null,
+                                                  "year":  null
                                               },
                                "upNext":  {
-                                              "title":  "D1_t00",
-                                              "start":  "2026-12-21T10:52:26.0000000Z",
-                                              "stop":  "2026-12-21T13:04:04.0000000Z",
+                                              "title":  "Blade Trinity",
+                                              "start":  "2026-12-21T13:04:04.0000000Z",
+                                              "stop":  "2026-12-21T14:57:06.0000000Z",
                                               "itemId":  null,
                                               "poster":  null,
                                               "description":  null,
                                               "year":  null
                                           },
                                "upcoming":  [
-                                                {
-                                                    "title":  "D1_t00",
-                                                    "start":  "2026-12-21T10:52:26.0000000Z",
-                                                    "stop":  "2026-12-21T13:04:04.0000000Z",
-                                                    "itemId":  null,
-                                                    "poster":  null,
-                                                    "description":  null,
-                                                    "year":  null
-                                                },
                                                 {
                                                     "title":  "Blade Trinity",
                                                     "start":  "2026-12-21T13:04:04.0000000Z",
@@ -186,6 +177,15 @@
                                                     "title":  "WISHMASTER part 2",
                                                     "start":  "2026-12-21T23:11:33.0000000Z",
                                                     "stop":  "2026-12-22T00:47:33.0000000Z",
+                                                    "itemId":  null,
+                                                    "poster":  null,
+                                                    "description":  null,
+                                                    "year":  null
+                                                },
+                                                {
+                                                    "title":  "Resident Evil- Apocalypse",
+                                                    "start":  "2026-12-22T00:47:33.0000000Z",
+                                                    "stop":  "2026-12-22T02:21:22.0000000Z",
                                                     "itemId":  null,
                                                     "poster":  null,
                                                     "description":  null,
@@ -590,24 +590,15 @@
                                                   "year":  2026
                                               },
                                "upNext":  {
-                                              "title":  "Dancing Cobra",
-                                              "start":  "2026-12-21T10:52:38.0000000Z",
-                                              "stop":  "2026-12-21T10:53:44.0000000Z",
-                                              "itemId":  "d8d2eb04b653c09af53f616165b15809",
-                                              "poster":  "http://127.0.0.1:8096/Items/d8d2eb04b653c09af53f616165b15809/Images/Primary",
+                                              "title":  "DnBaPCsht",
+                                              "start":  "2026-12-21T10:53:44.0000000Z",
+                                              "stop":  "2026-12-21T11:34:11.0000000Z",
+                                              "itemId":  "d2296bca99a831548bbada0bb3bac719",
+                                              "poster":  "http://127.0.0.1:8096/Items/d2296bca99a831548bbada0bb3bac719/Images/Primary",
                                               "description":  null,
                                               "year":  null
                                           },
                                "upcoming":  [
-                                                {
-                                                    "title":  "Dancing Cobra",
-                                                    "start":  "2026-12-21T10:52:38.0000000Z",
-                                                    "stop":  "2026-12-21T10:53:44.0000000Z",
-                                                    "itemId":  "d8d2eb04b653c09af53f616165b15809",
-                                                    "poster":  "http://127.0.0.1:8096/Items/d8d2eb04b653c09af53f616165b15809/Images/Primary",
-                                                    "description":  null,
-                                                    "year":  null
-                                                },
                                                 {
                                                     "title":  "DnBaPCsht",
                                                     "start":  "2026-12-21T10:53:44.0000000Z",
@@ -670,6 +661,15 @@
                                                     "poster":  "http://127.0.0.1:8096/Items/a94cc09438ee0989a8e020ffa3a9ae4f/Images/Primary",
                                                     "description":  null,
                                                     "year":  2026
+                                                },
+                                                {
+                                                    "title":  "0Ld Sc00L",
+                                                    "start":  "2026-12-21T11:05:32.0000000Z",
+                                                    "stop":  "2026-12-21T11:37:48.0000000Z",
+                                                    "itemId":  "1cfb20978adb7b78ed63d2c4e73b3499",
+                                                    "poster":  "http://127.0.0.1:8096/Items/1cfb20978adb7b78ed63d2c4e73b3499/Images/Primary",
+                                                    "description":  null,
+                                                    "year":  null
                                                 }
                                             ]
                            },
