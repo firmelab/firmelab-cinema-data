@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-21T19:46:11.6601883Z",
+    "updated":  "2026-12-21T19:47:07.6190635Z",
     "channels":  {
                      "1":  {
                                "number":  1,
@@ -101,33 +101,24 @@
                                "number":  2,
                                "name":  "HELLA HORROR",
                                "nowPlaying":  {
-                                                  "title":  "Wrong Turn",
-                                                  "start":  "2026-12-21T18:22:43.0000000Z",
-                                                  "stop":  "2026-12-21T19:46:55.0000000Z",
-                                                  "itemId":  "58d332deb67464546d571f7fda1cd63c",
-                                                  "poster":  "http://127.0.0.1:8096/Items/58d332deb67464546d571f7fda1cd63c/Images/Primary",
-                                                  "description":  "Chris crashes into a carload of other young people, and the group of stranded motorists is soon lost in the woods of West Virginia, where they\u0027re hunted by three cannibalistic mountain men who are grossly disfigured by generations of inbreeding.",
-                                                  "year":  2003
+                                                  "title":  "Critters 4",
+                                                  "start":  "2026-12-21T19:46:55.0000000Z",
+                                                  "stop":  "2026-12-21T21:21:21.0000000Z",
+                                                  "itemId":  "9236028cd5b40f7dab68ae6983570831",
+                                                  "poster":  "http://127.0.0.1:8096/Items/9236028cd5b40f7dab68ae6983570831/Images/Primary",
+                                                  "description":  "A super strain of genetically engineered mutants are designed to take over the universe, hungry to conquer the galaxy, with an appetite for mankind.",
+                                                  "year":  1992
                                               },
                                "upNext":  {
-                                              "title":  "Critters 4",
-                                              "start":  "2026-12-21T19:46:55.0000000Z",
-                                              "stop":  "2026-12-21T21:21:21.0000000Z",
-                                              "itemId":  "9236028cd5b40f7dab68ae6983570831",
-                                              "poster":  "http://127.0.0.1:8096/Items/9236028cd5b40f7dab68ae6983570831/Images/Primary",
-                                              "description":  "A super strain of genetically engineered mutants are designed to take over the universe, hungry to conquer the galaxy, with an appetite for mankind.",
-                                              "year":  1992
+                                              "title":  "CHRISTINE",
+                                              "start":  "2026-12-21T21:21:21.0000000Z",
+                                              "stop":  "2026-12-21T23:11:33.0000000Z",
+                                              "itemId":  "91dc7dc3ea26a9c92725048bc480729c",
+                                              "poster":  "http://127.0.0.1:8096/Items/91dc7dc3ea26a9c92725048bc480729c/Images/Primary",
+                                              "description":  "Nerdy high schooler Arnie Cunningham falls for Christine, a rusty 1958 Plymouth Fury, and becomes obsessed with restoring the classic automobile to her former glory. As the car changes, so does Arnie, whose newfound confidence turns to arrogance behind the wheel of his exotic beauty. Arnie\u0027s girlfriend Leigh and best friend Dennis reach out to him, only to be met by a Fury like no other.",
+                                              "year":  1983
                                           },
                                "upcoming":  [
-                                                {
-                                                    "title":  "Critters 4",
-                                                    "start":  "2026-12-21T19:46:55.0000000Z",
-                                                    "stop":  "2026-12-21T21:21:21.0000000Z",
-                                                    "itemId":  "9236028cd5b40f7dab68ae6983570831",
-                                                    "poster":  "http://127.0.0.1:8096/Items/9236028cd5b40f7dab68ae6983570831/Images/Primary",
-                                                    "description":  "A super strain of genetically engineered mutants are designed to take over the universe, hungry to conquer the galaxy, with an appetite for mankind.",
-                                                    "year":  1992
-                                                },
                                                 {
                                                     "title":  "CHRISTINE",
                                                     "start":  "2026-12-21T21:21:21.0000000Z",
@@ -190,6 +181,15 @@
                                                     "poster":  "http://127.0.0.1:8096/Items/f9168c1a730f0cc71fd31a7f22c4663f/Images/Primary",
                                                     "description":  "As fanged, furious furballs viciously invade an L.A. apartment building and sink their teeth into the low-rent tenants, Josh leads the battle to beat back the conniving critters and save the planet.",
                                                     "year":  1991
+                                                },
+                                                {
+                                                    "title":  "End of Days",
+                                                    "start":  "2026-12-22T08:27:23.0000000Z",
+                                                    "stop":  "2026-12-22T10:29:38.0000000Z",
+                                                    "itemId":  "6e5ccc599868e8e4908111e8e00356ea",
+                                                    "poster":  "http://127.0.0.1:8096/Items/6e5ccc599868e8e4908111e8e00356ea/Images/Primary",
+                                                    "description":  "Cynical bodyguard Jericho is hired by a man possessed by Satan, who is in search of his bride. When Jericho realizes what is happening, he must do everything he can to save the woman and the world.",
+                                                    "year":  1999
                                                 }
                                             ]
                            },
