@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-21T02:01:05.1947391Z",
+    "updated":  "2026-12-21T02:02:05.1847498Z",
     "channels":  {
                      "1":  {
                                "number":  1,
@@ -227,7 +227,7 @@
                                                 {
                                                     "title":  "Fast N Furious",
                                                     "start":  "2026-12-21T04:28:35.0000000Z",
-                                                    "stop":  "2026-12-21T06:16:00.0000000Z",
+                                                    "stop":  "2026-12-21T06:15:40.0000000Z",
                                                     "itemId":  null,
                                                     "poster":  null,
                                                     "description":  null,
@@ -236,7 +236,7 @@
                                                 {
                                                     "title":  "Brightburn",
                                                     "start":  "2026-12-21T06:15:40.0000000Z",
-                                                    "stop":  "2026-12-21T07:46:10.0000000Z",
+                                                    "stop":  "2026-12-21T07:46:30.0000000Z",
                                                     "itemId":  "a562e465a7ff31b0113aee613a779bf2",
                                                     "poster":  "http://127.0.0.1:8096/Items/a562e465a7ff31b0113aee613a779bf2/Images/Primary",
                                                     "description":  "What if a child from another world crash-landed on Earth, but instead of becoming a hero to mankind, he proved to be something far more sinister?",
@@ -272,7 +272,7 @@
                                                 {
                                                     "title":  "Total Recall",
                                                     "start":  "2026-12-21T13:35:57.0000000Z",
-                                                    "stop":  "2026-12-21T15:29:48.0000000Z",
+                                                    "stop":  "2026-12-21T15:29:28.0000000Z",
                                                     "itemId":  "297d6caf76aca34e37bdacb452d5b8b0",
                                                     "poster":  "http://127.0.0.1:8096/Items/297d6caf76aca34e37bdacb452d5b8b0/Images/Primary",
                                                     "description":  "Construction worker Douglas Quaid\u0027s obsession with the planet Mars leads him to visit Rekall, a virtual vacation company that manufactures memories. When something goes wrong during Quaid\u0027s memory implant procedure, his life turns upside down, leading him to question what is reality and what isn\u0027t.",
@@ -281,7 +281,7 @@
                                                 {
                                                     "title":  "Robocop",
                                                     "start":  "2026-12-21T15:29:28.0000000Z",
-                                                    "stop":  "2026-12-21T17:12:14.0000000Z",
+                                                    "stop":  "2026-12-21T17:12:34.0000000Z",
                                                     "itemId":  "3c527a6f041ff85e54c7d223fb05ecc8",
                                                     "poster":  "http://127.0.0.1:8096/Items/3c527a6f041ff85e54c7d223fb05ecc8/Images/Primary",
                                                     "description":  "In a violent, near-apocalyptic Detroit, evil corporation Omni Consumer Products wins a contract from the city government to privatize the police force. To test their crime-eradicating cyborgs, the company leads street cop Alex Murphy into an armed confrontation with crime lord Boddicker so they can use his body to support their untested RoboCop prototype. But when RoboCop learns of the company\u0027s nefarious plans, he turns on his masters.",
@@ -581,11 +581,11 @@
                                "number":  7,
                                "name":  "FIRMELAB MIXTAPE",
                                "nowPlaying":  {
-                                                  "title":  "After H0uRs",
-                                                  "start":  "2026-12-21T01:37:46.0000000Z",
-                                                  "stop":  "2026-12-21T02:15:48.0000000Z",
-                                                  "itemId":  "150bbae732cd647eeed3060cd67b032f",
-                                                  "poster":  "http://127.0.0.1:8096/Items/150bbae732cd647eeed3060cd67b032f/Images/Primary",
+                                                  "title":  "BloodJoke",
+                                                  "start":  "2026-12-21T01:58:29.0000000Z",
+                                                  "stop":  "2026-12-21T02:08:42.0000000Z",
+                                                  "itemId":  "ab147d9166b415b8684bbdb5457ea0c3",
+                                                  "poster":  "http://127.0.0.1:8096/Items/ab147d9166b415b8684bbdb5457ea0c3/Images/Primary",
                                                   "description":  null,
                                                   "year":  null
                                               },
@@ -611,7 +611,7 @@
                                                 {
                                                     "title":  "DnBaPCsht",
                                                     "start":  "2026-12-21T02:08:54.0000000Z",
-                                                    "stop":  "2026-12-21T02:33:07.0000000Z",
+                                                    "stop":  "2026-12-21T02:09:53.0000000Z",
                                                     "itemId":  "d2296bca99a831548bbada0bb3bac719",
                                                     "poster":  "http://127.0.0.1:8096/Items/d2296bca99a831548bbada0bb3bac719/Images/Primary",
                                                     "description":  null,
@@ -620,7 +620,7 @@
                                                 {
                                                     "title":  "Duende",
                                                     "start":  "2026-12-21T02:09:53.0000000Z",
-                                                    "stop":  "2026-12-21T02:51:40.0000000Z",
+                                                    "stop":  "2026-12-21T02:30:15.0000000Z",
                                                     "itemId":  "80d6feb8f0c835e935a80db3275c5412",
                                                     "poster":  "http://127.0.0.1:8096/Items/80d6feb8f0c835e935a80db3275c5412/Images/Primary",
                                                     "description":  null,
@@ -629,7 +629,7 @@
                                                 {
                                                     "title":  "JamminG",
                                                     "start":  "2026-12-21T02:11:34.0000000Z",
-                                                    "stop":  "2026-12-21T03:03:37.0000000Z",
+                                                    "stop":  "2026-12-21T02:15:31.0000000Z",
                                                     "itemId":  "b2cecf0dccc5ae5acdccd615e14dc5a3",
                                                     "poster":  "http://127.0.0.1:8096/Items/b2cecf0dccc5ae5acdccd615e14dc5a3/Images/Primary",
                                                     "description":  null,
@@ -638,7 +638,7 @@
                                                 {
                                                     "title":  "Never 3Nding",
                                                     "start":  "2026-12-21T02:15:31.0000000Z",
-                                                    "stop":  "2026-12-21T02:17:43.0000000Z",
+                                                    "stop":  "2026-12-21T02:26:16.0000000Z",
                                                     "itemId":  "b0bd5e4d3bc1b6e8bf514feea3ca14b6",
                                                     "poster":  "http://127.0.0.1:8096/Items/b0bd5e4d3bc1b6e8bf514feea3ca14b6/Images/Primary",
                                                     "description":  null,
@@ -647,7 +647,7 @@
                                                 {
                                                     "title":  "Ninja Now",
                                                     "start":  "2026-12-21T02:17:43.0000000Z",
-                                                    "stop":  "2026-12-21T02:55:17.0000000Z",
+                                                    "stop":  "2026-12-21T02:26:58.0000000Z",
                                                     "itemId":  "f25fab92641c380c3ad5f0e4bd8f564f",
                                                     "poster":  "http://127.0.0.1:8096/Items/f25fab92641c380c3ad5f0e4bd8f564f/Images/Primary",
                                                     "description":  null,
@@ -656,7 +656,7 @@
                                                 {
                                                     "title":  "SSBI4649",
                                                     "start":  "2026-12-21T02:18:25.0000000Z",
-                                                    "stop":  "2026-12-21T02:19:14.0000000Z",
+                                                    "stop":  "2026-12-21T02:27:47.0000000Z",
                                                     "itemId":  null,
                                                     "poster":  null,
                                                     "description":  null,
@@ -665,7 +665,7 @@
                                                 {
                                                     "title":  "Arnold Dynamite",
                                                     "start":  "2026-12-21T02:19:14.0000000Z",
-                                                    "stop":  "2026-12-21T02:50:00.0000000Z",
+                                                    "stop":  "2026-12-21T02:48:02.0000000Z",
                                                     "itemId":  "a94cc09438ee0989a8e020ffa3a9ae4f",
                                                     "poster":  "http://127.0.0.1:8096/Items/a94cc09438ee0989a8e020ffa3a9ae4f/Images/Primary",
                                                     "description":  null,
