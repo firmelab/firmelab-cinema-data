@@ -1,37 +1,28 @@
 {
-    "updated":  "2026-12-21T00:25:05.4133611Z",
+    "updated":  "2026-12-21T00:26:06.5567535Z",
     "channels":  {
                      "1":  {
                                "number":  1,
                                "name":  "FIRMELAB CINEMA",
                                "nowPlaying":  {
-                                                  "title":  "Jacky Brown",
-                                                  "start":  "2026-12-20T21:51:15.0000000Z",
-                                                  "stop":  "2026-12-21T00:25:59.0000000Z",
+                                                  "title":  "Brave Heart",
+                                                  "start":  "2026-12-21T00:25:47.0000000Z",
+                                                  "stop":  "2026-12-21T03:23:38.0000000Z",
                                                   "itemId":  null,
                                                   "poster":  null,
                                                   "description":  null,
                                                   "year":  null
                                               },
                                "upNext":  {
-                                              "title":  "Brave Heart",
-                                              "start":  "2026-12-21T00:25:47.0000000Z",
-                                              "stop":  "2026-12-21T03:23:38.0000000Z",
+                                              "title":  "BULLITT_SPECIAL_EDITION_DISC_1-B4_t00",
+                                              "start":  "2026-12-21T03:23:38.0000000Z",
+                                              "stop":  "2026-12-21T05:17:45.0000000Z",
                                               "itemId":  null,
                                               "poster":  null,
                                               "description":  null,
                                               "year":  null
                                           },
                                "upcoming":  [
-                                                {
-                                                    "title":  "Brave Heart",
-                                                    "start":  "2026-12-21T00:25:47.0000000Z",
-                                                    "stop":  "2026-12-21T03:23:38.0000000Z",
-                                                    "itemId":  null,
-                                                    "poster":  null,
-                                                    "description":  null,
-                                                    "year":  null
-                                                },
                                                 {
                                                     "title":  "BULLITT_SPECIAL_EDITION_DISC_1-B4_t00",
                                                     "start":  "2026-12-21T03:23:38.0000000Z",
@@ -94,6 +85,15 @@
                                                     "poster":  "http://127.0.0.1:8096/Items/760d913661074a3a3f5a58738842a2f8/Images/Primary",
                                                     "description":  "When a virus leaks from a top-secret facility, turning all resident researchers into ravenous zombies and their lab animals into mutated hounds from hell, the government sends in an elite military task force to contain the outbreak.",
                                                     "year":  2002
+                                                },
+                                                {
+                                                    "title":  "B1_t00",
+                                                    "start":  "2026-12-21T15:53:02.0000000Z",
+                                                    "stop":  "2026-12-21T17:52:18.0000000Z",
+                                                    "itemId":  null,
+                                                    "poster":  null,
+                                                    "description":  null,
+                                                    "year":  null
                                                 }
                                             ]
                            },
@@ -590,24 +590,15 @@
                                                   "year":  null
                                               },
                                "upNext":  {
-                                              "title":  "COKCE6139",
-                                              "start":  "2026-12-21T00:26:04.0000000Z",
-                                              "stop":  "2026-12-21T00:28:15.0000000Z",
-                                              "itemId":  "a2ab4a36aa1ebefb308c38359f8d0a4c",
-                                              "poster":  "http://127.0.0.1:8096/Items/a2ab4a36aa1ebefb308c38359f8d0a4c/Images/Primary",
+                                              "title":  "MrPayo",
+                                              "start":  "2026-12-21T00:28:15.0000000Z",
+                                              "stop":  "2026-12-21T00:29:20.0000000Z",
+                                              "itemId":  "0b12be9ee205d9ce9424ae1a99da0987",
+                                              "poster":  "http://127.0.0.1:8096/Items/0b12be9ee205d9ce9424ae1a99da0987/Images/Primary",
                                               "description":  null,
-                                              "year":  2026
+                                              "year":  null
                                           },
                                "upcoming":  [
-                                                {
-                                                    "title":  "COKCE6139",
-                                                    "start":  "2026-12-21T00:26:04.0000000Z",
-                                                    "stop":  "2026-12-21T00:28:15.0000000Z",
-                                                    "itemId":  "a2ab4a36aa1ebefb308c38359f8d0a4c",
-                                                    "poster":  "http://127.0.0.1:8096/Items/a2ab4a36aa1ebefb308c38359f8d0a4c/Images/Primary",
-                                                    "description":  null,
-                                                    "year":  2026
-                                                },
                                                 {
                                                     "title":  "MrPayo",
                                                     "start":  "2026-12-21T00:28:15.0000000Z",
@@ -668,6 +659,15 @@
                                                     "stop":  "2026-12-21T01:09:45.0000000Z",
                                                     "itemId":  "80d6feb8f0c835e935a80db3275c5412",
                                                     "poster":  "http://127.0.0.1:8096/Items/80d6feb8f0c835e935a80db3275c5412/Images/Primary",
+                                                    "description":  null,
+                                                    "year":  null
+                                                },
+                                                {
+                                                    "title":  "JamminG",
+                                                    "start":  "2026-12-21T00:44:06.0000000Z",
+                                                    "stop":  "2026-12-21T01:31:15.0000000Z",
+                                                    "itemId":  "b2cecf0dccc5ae5acdccd615e14dc5a3",
+                                                    "poster":  "http://127.0.0.1:8096/Items/b2cecf0dccc5ae5acdccd615e14dc5a3/Images/Primary",
                                                     "description":  null,
                                                     "year":  null
                                                 }
