@@ -1,37 +1,28 @@
 {
-    "updated":  "2026-12-21T15:52:05.9173554Z",
+    "updated":  "2026-12-21T15:53:05.9147227Z",
     "channels":  {
                      "1":  {
                                "number":  1,
                                "name":  "FIRMELAB CINEMA",
                                "nowPlaying":  {
-                                                  "title":  "Resident Evil",
-                                                  "start":  "2026-12-21T14:12:20.0000000Z",
-                                                  "stop":  "2026-12-21T15:53:02.0000000Z",
-                                                  "itemId":  "760d913661074a3a3f5a58738842a2f8",
-                                                  "poster":  "http://127.0.0.1:8096/Items/760d913661074a3a3f5a58738842a2f8/Images/Primary",
-                                                  "description":  "When a virus leaks from a top-secret facility, turning all resident researchers into ravenous zombies and their lab animals into mutated hounds from hell, the government sends in an elite military task force to contain the outbreak.",
-                                                  "year":  2002
+                                                  "title":  "B1_t00",
+                                                  "start":  "2026-12-21T15:53:02.0000000Z",
+                                                  "stop":  "2026-12-21T17:52:18.0000000Z",
+                                                  "itemId":  null,
+                                                  "poster":  null,
+                                                  "description":  null,
+                                                  "year":  null
                                               },
                                "upNext":  {
-                                              "title":  "B1_t00",
-                                              "start":  "2026-12-21T15:53:02.0000000Z",
-                                              "stop":  "2026-12-21T17:52:18.0000000Z",
-                                              "itemId":  null,
-                                              "poster":  null,
-                                              "description":  null,
-                                              "year":  null
+                                              "title":  "DEMON KNIGHT",
+                                              "start":  "2026-12-21T17:52:18.0000000Z",
+                                              "stop":  "2026-12-21T19:24:53.0000000Z",
+                                              "itemId":  "a5a1f15c45eb562ac5f7621a94c12742",
+                                              "poster":  "http://127.0.0.1:8096/Items/a5a1f15c45eb562ac5f7621a94c12742/Images/Primary",
+                                              "description":  "Ex-soldier Frank Brayker is the guardian of an ancient key that can unlock tremendous evil; the sinister Collector is a demon who wants the key so he can initiate the apocalypse. On the run from wicked mercenaries for almost 90 years, Brayker finally stops in at a boarding house in New Mexico where — with the help of its residents — he plans to face off against the Collector and his band of ghouls, preventing them from ever seizing the key.",
+                                              "year":  1995
                                           },
                                "upcoming":  [
-                                                {
-                                                    "title":  "B1_t00",
-                                                    "start":  "2026-12-21T15:53:02.0000000Z",
-                                                    "stop":  "2026-12-21T17:52:18.0000000Z",
-                                                    "itemId":  null,
-                                                    "poster":  null,
-                                                    "description":  null,
-                                                    "year":  null
-                                                },
                                                 {
                                                     "title":  "DEMON KNIGHT",
                                                     "start":  "2026-12-21T17:52:18.0000000Z",
@@ -94,6 +85,15 @@
                                                     "poster":  "http://127.0.0.1:8096/Items/81128dc83639caeaf0dc4a9ce1d693c0/Images/Primary",
                                                     "description":  "A group of survivors take refuge in a shopping mall after the world is taken over by aggressive, flesh-eating zombies.",
                                                     "year":  2004
+                                                },
+                                                {
+                                                    "title":  "Predator",
+                                                    "start":  "2026-12-22T07:35:35.0000000Z",
+                                                    "stop":  "2026-12-22T09:22:21.0000000Z",
+                                                    "itemId":  "9745bbd80aedfd3750130547f37af704",
+                                                    "poster":  "http://127.0.0.1:8096/Items/9745bbd80aedfd3750130547f37af704/Images/Primary",
+                                                    "description":  "A team of elite commandos on a secret mission in a Central American jungle come to find themselves hunted by an extraterrestrial warrior.",
+                                                    "year":  1987
                                                 }
                                             ]
                            },
