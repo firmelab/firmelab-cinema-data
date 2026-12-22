@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-22T19:01:05.3783294Z",
+    "updated":  "2026-12-22T19:02:05.3621897Z",
     "channels":  {
                      "1":  {
                                "number":  1,
@@ -227,7 +227,7 @@
                                                 {
                                                     "title":  "Total Recall",
                                                     "start":  "2026-12-22T23:07:33.0000000Z",
-                                                    "stop":  "2026-12-23T01:01:23.0000000Z",
+                                                    "stop":  "2026-12-23T01:01:03.0000000Z",
                                                     "itemId":  "297d6caf76aca34e37bdacb452d5b8b0",
                                                     "poster":  "http://127.0.0.1:8096/Items/297d6caf76aca34e37bdacb452d5b8b0/Images/Primary",
                                                     "description":  "Construction worker Douglas Quaid\u0027s obsession with the planet Mars leads him to visit Rekall, a virtual vacation company that manufactures memories. When something goes wrong during Quaid\u0027s memory implant procedure, his life turns upside down, leading him to question what is reality and what isn\u0027t.",
@@ -236,7 +236,7 @@
                                                 {
                                                     "title":  "Robocop",
                                                     "start":  "2026-12-23T01:01:03.0000000Z",
-                                                    "stop":  "2026-12-23T02:43:50.0000000Z",
+                                                    "stop":  "2026-12-23T02:44:10.0000000Z",
                                                     "itemId":  "3c527a6f041ff85e54c7d223fb05ecc8",
                                                     "poster":  "http://127.0.0.1:8096/Items/3c527a6f041ff85e54c7d223fb05ecc8/Images/Primary",
                                                     "description":  "In a violent, near-apocalyptic Detroit, evil corporation Omni Consumer Products wins a contract from the city government to privatize the police force. To test their crime-eradicating cyborgs, the company leads street cop Alex Murphy into an armed confrontation with crime lord Boddicker so they can use his body to support their untested RoboCop prototype. But when RoboCop learns of the company\u0027s nefarious plans, he turns on his masters.",
@@ -272,7 +272,7 @@
                                                 {
                                                     "title":  "Sherlock Holmes",
                                                     "start":  "2026-12-23T08:36:03.0000000Z",
-                                                    "stop":  "2026-12-23T10:44:52.0000000Z",
+                                                    "stop":  "2026-12-23T10:44:32.0000000Z",
                                                     "itemId":  "13f15ebe16c0eb3f08c61c87a837dbf9",
                                                     "poster":  "http://127.0.0.1:8096/Items/13f15ebe16c0eb3f08c61c87a837dbf9/Images/Primary",
                                                     "description":  "Eccentric consulting detective Sherlock Holmes and Doctor John Watson battle to bring down a new nemesis and unravel a deadly plot that could destroy England.",
@@ -281,7 +281,7 @@
                                                 {
                                                     "title":  "DEATH PROOF",
                                                     "start":  "2026-12-23T10:44:32.0000000Z",
-                                                    "stop":  "2026-12-23T12:38:05.0000000Z",
+                                                    "stop":  "2026-12-23T12:38:25.0000000Z",
                                                     "itemId":  "5220d04d46ddf5fa55aacae5d4916919",
                                                     "poster":  "http://127.0.0.1:8096/Items/5220d04d46ddf5fa55aacae5d4916919/Images/Primary",
                                                     "description":  "Austin\u0027s hottest DJ, Jungle Julia, sets out into the night to unwind with her two friends Shanna and Arlene. Covertly tracking their moves is Stuntman Mike, a scarred rebel leering from behind the wheel of his muscle car, revving just feet away.",
@@ -581,18 +581,18 @@
                                "number":  7,
                                "name":  "FIRMELAB MIXTAPE",
                                "nowPlaying":  {
-                                                  "title":  "XocoBruja",
-                                                  "start":  "2026-12-22T18:39:59.0000000Z",
-                                                  "stop":  "2026-12-22T19:19:34.0000000Z",
-                                                  "itemId":  "6e690f4cd06924a9d194727a9eedc39e",
-                                                  "poster":  "http://127.0.0.1:8096/Items/6e690f4cd06924a9d194727a9eedc39e/Images/Primary",
+                                                  "title":  "Duende",
+                                                  "start":  "2026-12-22T18:59:04.0000000Z",
+                                                  "stop":  "2026-12-22T19:09:23.0000000Z",
+                                                  "itemId":  "80d6feb8f0c835e935a80db3275c5412",
+                                                  "poster":  "http://127.0.0.1:8096/Items/80d6feb8f0c835e935a80db3275c5412/Images/Primary",
                                                   "description":  null,
-                                                  "year":  2026
+                                                  "year":  null
                                               },
                                "upNext":  {
                                               "title":  "Never 3Nding",
                                               "start":  "2026-12-22T19:04:43.0000000Z",
-                                              "stop":  "2026-12-22T19:23:05.0000000Z",
+                                              "stop":  "2026-12-22T19:06:55.0000000Z",
                                               "itemId":  "b0bd5e4d3bc1b6e8bf514feea3ca14b6",
                                               "poster":  "http://127.0.0.1:8096/Items/b0bd5e4d3bc1b6e8bf514feea3ca14b6/Images/Primary",
                                               "description":  null,
@@ -602,7 +602,7 @@
                                                 {
                                                     "title":  "Never 3Nding",
                                                     "start":  "2026-12-22T19:04:43.0000000Z",
-                                                    "stop":  "2026-12-22T19:23:05.0000000Z",
+                                                    "stop":  "2026-12-22T19:06:55.0000000Z",
                                                     "itemId":  "b0bd5e4d3bc1b6e8bf514feea3ca14b6",
                                                     "poster":  "http://127.0.0.1:8096/Items/b0bd5e4d3bc1b6e8bf514feea3ca14b6/Images/Primary",
                                                     "description":  null,
@@ -611,7 +611,7 @@
                                                 {
                                                     "title":  "Ninja Now",
                                                     "start":  "2026-12-22T19:06:55.0000000Z",
-                                                    "stop":  "2026-12-22T19:39:05.0000000Z",
+                                                    "stop":  "2026-12-22T19:07:37.0000000Z",
                                                     "itemId":  "f25fab92641c380c3ad5f0e4bd8f564f",
                                                     "poster":  "http://127.0.0.1:8096/Items/f25fab92641c380c3ad5f0e4bd8f564f/Images/Primary",
                                                     "description":  null,
@@ -620,7 +620,7 @@
                                                 {
                                                     "title":  "SSBI4649",
                                                     "start":  "2026-12-22T19:07:37.0000000Z",
-                                                    "stop":  "2026-12-22T19:32:07.0000000Z",
+                                                    "stop":  "2026-12-22T19:27:07.0000000Z",
                                                     "itemId":  null,
                                                     "poster":  null,
                                                     "description":  null,
@@ -638,7 +638,7 @@
                                                 {
                                                     "title":  "0Ld Sc00L",
                                                     "start":  "2026-12-22T19:09:54.0000000Z",
-                                                    "stop":  "2026-12-22T19:34:08.0000000Z",
+                                                    "stop":  "2026-12-22T19:19:15.0000000Z",
                                                     "itemId":  "1cfb20978adb7b78ed63d2c4e73b3499",
                                                     "poster":  "http://127.0.0.1:8096/Items/1cfb20978adb7b78ed63d2c4e73b3499/Images/Primary",
                                                     "description":  null,
@@ -647,7 +647,7 @@
                                                 {
                                                     "title":  "After H0uRs",
                                                     "start":  "2026-12-22T19:10:42.0000000Z",
-                                                    "stop":  "2026-12-22T19:52:10.0000000Z",
+                                                    "stop":  "2026-12-22T19:20:04.0000000Z",
                                                     "itemId":  "150bbae732cd647eeed3060cd67b032f",
                                                     "poster":  "http://127.0.0.1:8096/Items/150bbae732cd647eeed3060cd67b032f/Images/Primary",
                                                     "description":  null,
@@ -656,7 +656,7 @@
                                                 {
                                                     "title":  "Ass Kicker Bruce",
                                                     "start":  "2026-12-22T19:11:31.0000000Z",
-                                                    "stop":  "2026-12-22T20:05:38.0000000Z",
+                                                    "stop":  "2026-12-22T19:26:00.0000000Z",
                                                     "itemId":  "96ef399026bee200d406b0d57e3e2b4c",
                                                     "poster":  "http://127.0.0.1:8096/Items/96ef399026bee200d406b0d57e3e2b4c/Images/Primary",
                                                     "description":  null,
@@ -665,7 +665,7 @@
                                                 {
                                                     "title":  "Biggie Mobbing",
                                                     "start":  "2026-12-22T19:17:27.0000000Z",
-                                                    "stop":  "2026-12-22T19:18:08.0000000Z",
+                                                    "stop":  "2026-12-22T19:45:28.0000000Z",
                                                     "itemId":  "ea55dc3bb77329e31430bf9c8f091753",
                                                     "poster":  "http://127.0.0.1:8096/Items/ea55dc3bb77329e31430bf9c8f091753/Images/Primary",
                                                     "description":  null,
