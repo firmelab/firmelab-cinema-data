@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-22T00:47:06.6360374Z",
+    "updated":  "2026-12-22T00:48:09.3801702Z",
     "channels":  {
                      "1":  {
                                "number":  1,
@@ -101,33 +101,24 @@
                                "number":  2,
                                "name":  "HELLA HORROR",
                                "nowPlaying":  {
-                                                  "title":  "WISHMASTER part 2",
-                                                  "start":  "2026-12-21T23:11:33.0000000Z",
-                                                  "stop":  "2026-12-22T00:47:33.0000000Z",
+                                                  "title":  "Resident Evil- Apocalypse",
+                                                  "start":  "2026-12-22T00:47:33.0000000Z",
+                                                  "stop":  "2026-12-22T02:21:22.0000000Z",
                                                   "itemId":  null,
                                                   "poster":  null,
                                                   "description":  null,
                                                   "year":  null
                                               },
                                "upNext":  {
-                                              "title":  "Resident Evil- Apocalypse",
-                                              "start":  "2026-12-22T00:47:33.0000000Z",
-                                              "stop":  "2026-12-22T02:21:22.0000000Z",
-                                              "itemId":  null,
-                                              "poster":  null,
-                                              "description":  null,
-                                              "year":  null
+                                              "title":  "Critters",
+                                              "start":  "2026-12-22T02:21:22.0000000Z",
+                                              "stop":  "2026-12-22T03:47:13.0000000Z",
+                                              "itemId":  "54493e812aba3ee1edef65108ed95c05",
+                                              "poster":  "http://127.0.0.1:8096/Items/54493e812aba3ee1edef65108ed95c05/Images/Primary",
+                                              "description":  "Three bounty hunters from space fly back to the town of Grovers Bend, hoping to save local residents from a new batch of Critter eggs.",
+                                              "year":  1988
                                           },
                                "upcoming":  [
-                                                {
-                                                    "title":  "Resident Evil- Apocalypse",
-                                                    "start":  "2026-12-22T00:47:33.0000000Z",
-                                                    "stop":  "2026-12-22T02:21:22.0000000Z",
-                                                    "itemId":  null,
-                                                    "poster":  null,
-                                                    "description":  null,
-                                                    "year":  null
-                                                },
                                                 {
                                                     "title":  "Critters",
                                                     "start":  "2026-12-22T02:21:22.0000000Z",
@@ -190,6 +181,15 @@
                                                     "poster":  "http://127.0.0.1:8096/Items/696910e7019f27143fdc83d7dc3e26c5/Images/Primary",
                                                     "description":  "The living dead have taken over the world, and the remaining humans live in a walled city to protect themselves as they cope with the situation.",
                                                     "year":  2005
+                                                },
+                                                {
+                                                    "title":  "DEMON KNIGHT",
+                                                    "start":  "2026-12-22T13:46:59.0000000Z",
+                                                    "stop":  "2026-12-22T15:19:21.0000000Z",
+                                                    "itemId":  "a5a1f15c45eb562ac5f7621a94c12742",
+                                                    "poster":  "http://127.0.0.1:8096/Items/a5a1f15c45eb562ac5f7621a94c12742/Images/Primary",
+                                                    "description":  "Ex-soldier Frank Brayker is the guardian of an ancient key that can unlock tremendous evil; the sinister Collector is a demon who wants the key so he can initiate the apocalypse. On the run from wicked mercenaries for almost 90 years, Brayker finally stops in at a boarding house in New Mexico where — with the help of its residents — he plans to face off against the Collector and his band of ghouls, preventing them from ever seizing the key.",
+                                                    "year":  1995
                                                 }
                                             ]
                            },
@@ -590,24 +590,15 @@
                                                   "year":  null
                                               },
                                "upNext":  {
-                                              "title":  "JamminG",
-                                              "start":  "2026-12-22T00:47:22.0000000Z",
-                                              "stop":  "2026-12-22T01:30:54.0000000Z",
-                                              "itemId":  "b2cecf0dccc5ae5acdccd615e14dc5a3",
-                                              "poster":  "http://127.0.0.1:8096/Items/b2cecf0dccc5ae5acdccd615e14dc5a3/Images/Primary",
+                                              "title":  "Never 3Nding",
+                                              "start":  "2026-12-22T00:51:19.0000000Z",
+                                              "stop":  "2026-12-22T00:53:31.0000000Z",
+                                              "itemId":  "b0bd5e4d3bc1b6e8bf514feea3ca14b6",
+                                              "poster":  "http://127.0.0.1:8096/Items/b0bd5e4d3bc1b6e8bf514feea3ca14b6/Images/Primary",
                                               "description":  null,
-                                              "year":  null
+                                              "year":  2026
                                           },
                                "upcoming":  [
-                                                {
-                                                    "title":  "JamminG",
-                                                    "start":  "2026-12-22T00:47:22.0000000Z",
-                                                    "stop":  "2026-12-22T01:30:54.0000000Z",
-                                                    "itemId":  "b2cecf0dccc5ae5acdccd615e14dc5a3",
-                                                    "poster":  "http://127.0.0.1:8096/Items/b2cecf0dccc5ae5acdccd615e14dc5a3/Images/Primary",
-                                                    "description":  null,
-                                                    "year":  null
-                                                },
                                                 {
                                                     "title":  "Never 3Nding",
                                                     "start":  "2026-12-22T00:51:19.0000000Z",
@@ -668,6 +659,15 @@
                                                     "stop":  "2026-12-22T01:35:51.0000000Z",
                                                     "itemId":  "96ef399026bee200d406b0d57e3e2b4c",
                                                     "poster":  "http://127.0.0.1:8096/Items/96ef399026bee200d406b0d57e3e2b4c/Images/Primary",
+                                                    "description":  null,
+                                                    "year":  2026
+                                                },
+                                                {
+                                                    "title":  "Biggie Mobbing",
+                                                    "start":  "2026-12-22T01:04:03.0000000Z",
+                                                    "stop":  "2026-12-22T01:28:40.0000000Z",
+                                                    "itemId":  "ea55dc3bb77329e31430bf9c8f091753",
+                                                    "poster":  "http://127.0.0.1:8096/Items/ea55dc3bb77329e31430bf9c8f091753/Images/Primary",
                                                     "description":  null,
                                                     "year":  2026
                                                 }
