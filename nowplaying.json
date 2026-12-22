@@ -1,37 +1,28 @@
 {
-    "updated":  "2026-12-22T07:35:06.3402740Z",
+    "updated":  "2026-12-22T07:36:05.2230766Z",
     "channels":  {
                      "1":  {
                                "number":  1,
                                "name":  "FIRMELAB CINEMA",
                                "nowPlaying":  {
-                                                  "title":  "Dawn of the Dead",
-                                                  "start":  "2026-12-22T05:46:12.0000000Z",
-                                                  "stop":  "2026-12-22T07:35:35.0000000Z",
-                                                  "itemId":  "81128dc83639caeaf0dc4a9ce1d693c0",
-                                                  "poster":  "http://127.0.0.1:8096/Items/81128dc83639caeaf0dc4a9ce1d693c0/Images/Primary",
-                                                  "description":  "A group of survivors take refuge in a shopping mall after the world is taken over by aggressive, flesh-eating zombies.",
-                                                  "year":  2004
+                                                  "title":  "Predator",
+                                                  "start":  "2026-12-22T07:35:35.0000000Z",
+                                                  "stop":  "2026-12-22T09:22:21.0000000Z",
+                                                  "itemId":  "9745bbd80aedfd3750130547f37af704",
+                                                  "poster":  "http://127.0.0.1:8096/Items/9745bbd80aedfd3750130547f37af704/Images/Primary",
+                                                  "description":  "A team of elite commandos on a secret mission in a Central American jungle come to find themselves hunted by an extraterrestrial warrior.",
+                                                  "year":  1987
                                               },
                                "upNext":  {
-                                              "title":  "Predator",
-                                              "start":  "2026-12-22T07:35:35.0000000Z",
-                                              "stop":  "2026-12-22T09:22:21.0000000Z",
-                                              "itemId":  "9745bbd80aedfd3750130547f37af704",
-                                              "poster":  "http://127.0.0.1:8096/Items/9745bbd80aedfd3750130547f37af704/Images/Primary",
-                                              "description":  "A team of elite commandos on a secret mission in a Central American jungle come to find themselves hunted by an extraterrestrial warrior.",
-                                              "year":  1987
+                                              "title":  "Bourne Supremacy",
+                                              "start":  "2026-12-22T09:22:21.0000000Z",
+                                              "stop":  "2026-12-22T11:11:04.0000000Z",
+                                              "itemId":  "031faf0da71af121647ff2d37294b07a",
+                                              "poster":  "http://127.0.0.1:8096/Items/031faf0da71af121647ff2d37294b07a/Images/Primary",
+                                              "description":  "A CIA operation to purchase classified Russian documents is blown by a rival agent, who then shows up in the sleepy seaside village where Bourne and Marie have been living. The pair run for their lives and Bourne, who promised retaliation should anyone from his former life attempt contact, is forced to once again take up his life as a trained assassin to survive.",
+                                              "year":  2004
                                           },
                                "upcoming":  [
-                                                {
-                                                    "title":  "Predator",
-                                                    "start":  "2026-12-22T07:35:35.0000000Z",
-                                                    "stop":  "2026-12-22T09:22:21.0000000Z",
-                                                    "itemId":  "9745bbd80aedfd3750130547f37af704",
-                                                    "poster":  "http://127.0.0.1:8096/Items/9745bbd80aedfd3750130547f37af704/Images/Primary",
-                                                    "description":  "A team of elite commandos on a secret mission in a Central American jungle come to find themselves hunted by an extraterrestrial warrior.",
-                                                    "year":  1987
-                                                },
                                                 {
                                                     "title":  "Bourne Supremacy",
                                                     "start":  "2026-12-22T09:22:21.0000000Z",
@@ -90,6 +81,15 @@
                                                     "title":  "WISHMASTER part 2",
                                                     "start":  "2026-12-22T21:36:20.0000000Z",
                                                     "stop":  "2026-12-22T23:12:32.0000000Z",
+                                                    "itemId":  null,
+                                                    "poster":  null,
+                                                    "description":  null,
+                                                    "year":  null
+                                                },
+                                                {
+                                                    "title":  "Kickboxer-B1_t00",
+                                                    "start":  "2026-12-22T23:12:32.0000000Z",
+                                                    "stop":  "2026-12-23T00:50:15.0000000Z",
                                                     "itemId":  null,
                                                     "poster":  null,
                                                     "description":  null,
