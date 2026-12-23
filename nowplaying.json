@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-23T10:52:05.3400099Z",
+    "updated":  "2026-12-23T10:53:05.3490681Z",
     "channels":  {
                      "1":  {
                                "number":  1,
@@ -101,33 +101,24 @@
                                "number":  2,
                                "name":  "HELLA HORROR",
                                "nowPlaying":  {
-                                                  "title":  "Dawn of the Dead",
-                                                  "start":  "2026-12-23T09:03:25.0000000Z",
-                                                  "stop":  "2026-12-23T10:52:37.0000000Z",
-                                                  "itemId":  "81128dc83639caeaf0dc4a9ce1d693c0",
-                                                  "poster":  "http://127.0.0.1:8096/Items/81128dc83639caeaf0dc4a9ce1d693c0/Images/Primary",
-                                                  "description":  "A group of survivors take refuge in a shopping mall after the world is taken over by aggressive, flesh-eating zombies.",
-                                                  "year":  2004
+                                                  "title":  "The Blob",
+                                                  "start":  "2026-12-23T10:52:37.0000000Z",
+                                                  "stop":  "2026-12-23T12:27:37.0000000Z",
+                                                  "itemId":  "5dc1ff349ca7c8caaf1ecfe4f830a683",
+                                                  "poster":  "http://127.0.0.1:8096/Items/5dc1ff349ca7c8caaf1ecfe4f830a683/Images/Primary",
+                                                  "description":  "In Arborville, California, three high school students try to protect their hometown from a gelatinous alien life form that engulfs everything it touches.",
+                                                  "year":  1988
                                               },
                                "upNext":  {
-                                              "title":  "The Blob",
-                                              "start":  "2026-12-23T10:52:37.0000000Z",
-                                              "stop":  "2026-12-23T12:27:37.0000000Z",
-                                              "itemId":  "5dc1ff349ca7c8caaf1ecfe4f830a683",
-                                              "poster":  "http://127.0.0.1:8096/Items/5dc1ff349ca7c8caaf1ecfe4f830a683/Images/Primary",
-                                              "description":  "In Arborville, California, three high school students try to protect their hometown from a gelatinous alien life form that engulfs everything it touches.",
-                                              "year":  1988
+                                              "title":  "BORDELLO OF BLOOD",
+                                              "start":  "2026-12-23T12:27:37.0000000Z",
+                                              "stop":  "2026-12-23T13:54:08.0000000Z",
+                                              "itemId":  "b03986ae5fac22e258cf02b8c89bc7a4",
+                                              "poster":  "http://127.0.0.1:8096/Items/b03986ae5fac22e258cf02b8c89bc7a4/Images/Primary",
+                                              "description":  "Private eye Rafe Guttman is hired by repressed, born-again Katherine to find her missing bad-boy brother. The trail leads him to a whorehouse run by a thousand-year-old vampire and secretly backed by Katherine\u0027s boss, televangelist Jimmy Current.",
+                                              "year":  1996
                                           },
                                "upcoming":  [
-                                                {
-                                                    "title":  "The Blob",
-                                                    "start":  "2026-12-23T10:52:37.0000000Z",
-                                                    "stop":  "2026-12-23T12:27:37.0000000Z",
-                                                    "itemId":  "5dc1ff349ca7c8caaf1ecfe4f830a683",
-                                                    "poster":  "http://127.0.0.1:8096/Items/5dc1ff349ca7c8caaf1ecfe4f830a683/Images/Primary",
-                                                    "description":  "In Arborville, California, three high school students try to protect their hometown from a gelatinous alien life form that engulfs everything it touches.",
-                                                    "year":  1988
-                                                },
                                                 {
                                                     "title":  "BORDELLO OF BLOOD",
                                                     "start":  "2026-12-23T12:27:37.0000000Z",
@@ -190,6 +181,15 @@
                                                     "poster":  null,
                                                     "description":  null,
                                                     "year":  null
+                                                },
+                                                {
+                                                    "title":  "BORDELLO OF BLOOD",
+                                                    "start":  "2026-12-24T00:07:46.0000000Z",
+                                                    "stop":  "2026-12-24T01:34:17.0000000Z",
+                                                    "itemId":  "b03986ae5fac22e258cf02b8c89bc7a4",
+                                                    "poster":  "http://127.0.0.1:8096/Items/b03986ae5fac22e258cf02b8c89bc7a4/Images/Primary",
+                                                    "description":  "Private eye Rafe Guttman is hired by repressed, born-again Katherine to find her missing bad-boy brother. The trail leads him to a whorehouse run by a thousand-year-old vampire and secretly backed by Katherine\u0027s boss, televangelist Jimmy Current.",
+                                                    "year":  1996
                                                 }
                                             ]
                            },
