@@ -1,37 +1,28 @@
 {
-    "updated":  "2026-12-23T08:23:06.2074150Z",
+    "updated":  "2026-12-23T08:24:06.3898958Z",
     "channels":  {
                      "1":  {
                                "number":  1,
                                "name":  "FIRMELAB CINEMA",
                                "nowPlaying":  {
-                                                  "title":  "ROBOCOP 3",
-                                                  "start":  "2026-12-23T06:38:10.0000000Z",
-                                                  "stop":  "2026-12-23T08:23:12.0000000Z",
-                                                  "itemId":  "f702ea47ed0b775642c709d33df0fbb7",
-                                                  "poster":  "http://127.0.0.1:8096/Items/f702ea47ed0b775642c709d33df0fbb7/Images/Primary",
-                                                  "description":  "The mega corporation Omni Consumer Products is still bent on creating their pet project, Delta City, to replace the rotting city of Detroit. Unfortunately, the inhabitants of the area have no intention of abandoning their homes simply for desires of the company. To this end, OCP have decided to force them to leave by employing a ruthless mercenary army to attack and harass them. An underground resistance begins and in this fight, RoboCop must decide where his loyalties lie.",
-                                                  "year":  1993
+                                                  "title":  "Blade",
+                                                  "start":  "2026-12-23T08:23:12.0000000Z",
+                                                  "stop":  "2026-12-23T10:23:38.0000000Z",
+                                                  "itemId":  "b15fb14f946bc7e00478a81aa4943fdf",
+                                                  "poster":  "http://127.0.0.1:8096/Items/b15fb14f946bc7e00478a81aa4943fdf/Images/Primary",
+                                                  "description":  "The Daywalker known as \"Blade\" - a half-vampire, half-mortal man - becomes the protector of humanity against an underground army of vampires.",
+                                                  "year":  1998
                                               },
                                "upNext":  {
-                                              "title":  "Blade",
-                                              "start":  "2026-12-23T08:23:12.0000000Z",
-                                              "stop":  "2026-12-23T10:23:38.0000000Z",
-                                              "itemId":  "b15fb14f946bc7e00478a81aa4943fdf",
-                                              "poster":  "http://127.0.0.1:8096/Items/b15fb14f946bc7e00478a81aa4943fdf/Images/Primary",
-                                              "description":  "The Daywalker known as \"Blade\" - a half-vampire, half-mortal man - becomes the protector of humanity against an underground army of vampires.",
-                                              "year":  1998
+                                              "title":  "Sherlock Holmes",
+                                              "start":  "2026-12-23T10:23:38.0000000Z",
+                                              "stop":  "2026-12-23T12:32:19.0000000Z",
+                                              "itemId":  "13f15ebe16c0eb3f08c61c87a837dbf9",
+                                              "poster":  "http://127.0.0.1:8096/Items/13f15ebe16c0eb3f08c61c87a837dbf9/Images/Primary",
+                                              "description":  "Eccentric consulting detective Sherlock Holmes and Doctor John Watson battle to bring down a new nemesis and unravel a deadly plot that could destroy England.",
+                                              "year":  2009
                                           },
                                "upcoming":  [
-                                                {
-                                                    "title":  "Blade",
-                                                    "start":  "2026-12-23T08:23:12.0000000Z",
-                                                    "stop":  "2026-12-23T10:23:38.0000000Z",
-                                                    "itemId":  "b15fb14f946bc7e00478a81aa4943fdf",
-                                                    "poster":  "http://127.0.0.1:8096/Items/b15fb14f946bc7e00478a81aa4943fdf/Images/Primary",
-                                                    "description":  "The Daywalker known as \"Blade\" - a half-vampire, half-mortal man - becomes the protector of humanity against an underground army of vampires.",
-                                                    "year":  1998
-                                                },
                                                 {
                                                     "title":  "Sherlock Holmes",
                                                     "start":  "2026-12-23T10:23:38.0000000Z",
@@ -90,6 +81,15 @@
                                                     "title":  "Nightmare on Elm Street 4 Dream Master",
                                                     "start":  "2026-12-23T23:02:16.0000000Z",
                                                     "stop":  "2026-12-24T00:35:47.0000000Z",
+                                                    "itemId":  null,
+                                                    "poster":  null,
+                                                    "description":  null,
+                                                    "year":  null
+                                                },
+                                                {
+                                                    "title":  "A1_t00",
+                                                    "start":  "2026-12-24T00:35:47.0000000Z",
+                                                    "stop":  "2026-12-24T02:12:02.0000000Z",
                                                     "itemId":  null,
                                                     "poster":  null,
                                                     "description":  null,
