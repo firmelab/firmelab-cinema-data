@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-23T03:32:05.9797669Z",
+    "updated":  "2026-12-23T03:33:06.0035363Z",
     "channels":  {
                      "1":  {
                                "number":  1,
@@ -101,33 +101,24 @@
                                "number":  2,
                                "name":  "HELLA HORROR",
                                "nowPlaying":  {
-                                                  "title":  "A Nightmare on Elm Street",
-                                                  "start":  "2026-12-23T02:01:12.0000000Z",
-                                                  "stop":  "2026-12-23T03:32:36.0000000Z",
-                                                  "itemId":  "c79ef56b1b57aea8237d2575aba106ee",
-                                                  "poster":  "http://127.0.0.1:8096/Items/c79ef56b1b57aea8237d2575aba106ee/Images/Primary",
-                                                  "description":  "Teenagers in a small town are dropping like flies, apparently in the grip of mass hysteria causing their suicides. A cop\u0027s daughter, Nancy Thompson, traces the cause to child molester Fred Krueger, who was burned alive by angry parents many years before. Krueger has now come back in the dreams of his killers\u0027 children, claiming their lives as his revenge. Nancy and her boyfriend, Glen, must devise a plan to lure the monster out of the realm of nightmares and into the real world...",
-                                                  "year":  1984
+                                                  "title":  "Blade II",
+                                                  "start":  "2026-12-23T03:32:36.0000000Z",
+                                                  "stop":  "2026-12-23T05:29:26.0000000Z",
+                                                  "itemId":  "74e7a571bdb0578b253598a3f8b45f12",
+                                                  "poster":  "http://127.0.0.1:8096/Items/74e7a571bdb0578b253598a3f8b45f12/Images/Primary",
+                                                  "description":  "Blade forms an uneasy alliance with the vampire council in order to combat the Reapers, who are feeding on vampires.",
+                                                  "year":  2002
                                               },
                                "upNext":  {
-                                              "title":  "Blade II",
-                                              "start":  "2026-12-23T03:32:36.0000000Z",
-                                              "stop":  "2026-12-23T05:29:26.0000000Z",
-                                              "itemId":  "74e7a571bdb0578b253598a3f8b45f12",
-                                              "poster":  "http://127.0.0.1:8096/Items/74e7a571bdb0578b253598a3f8b45f12/Images/Primary",
-                                              "description":  "Blade forms an uneasy alliance with the vampire council in order to combat the Reapers, who are feeding on vampires.",
-                                              "year":  2002
+                                              "title":  "B1_t00",
+                                              "start":  "2026-12-23T05:29:26.0000000Z",
+                                              "stop":  "2026-12-23T07:33:29.0000000Z",
+                                              "itemId":  null,
+                                              "poster":  null,
+                                              "description":  null,
+                                              "year":  null
                                           },
                                "upcoming":  [
-                                                {
-                                                    "title":  "Blade II",
-                                                    "start":  "2026-12-23T03:32:36.0000000Z",
-                                                    "stop":  "2026-12-23T05:29:26.0000000Z",
-                                                    "itemId":  "74e7a571bdb0578b253598a3f8b45f12",
-                                                    "poster":  "http://127.0.0.1:8096/Items/74e7a571bdb0578b253598a3f8b45f12/Images/Primary",
-                                                    "description":  "Blade forms an uneasy alliance with the vampire council in order to combat the Reapers, who are feeding on vampires.",
-                                                    "year":  2002
-                                                },
                                                 {
                                                     "title":  "B1_t00",
                                                     "start":  "2026-12-23T05:29:26.0000000Z",
@@ -186,6 +177,15 @@
                                                     "title":  "Resident Evil- Apocalypse",
                                                     "start":  "2026-12-23T15:27:29.0000000Z",
                                                     "stop":  "2026-12-23T17:01:17.0000000Z",
+                                                    "itemId":  null,
+                                                    "poster":  null,
+                                                    "description":  null,
+                                                    "year":  null
+                                                },
+                                                {
+                                                    "title":  "Nightmare on Elm Street 4 Dream Master",
+                                                    "start":  "2026-12-23T17:01:17.0000000Z",
+                                                    "stop":  "2026-12-23T18:34:38.0000000Z",
                                                     "itemId":  null,
                                                     "poster":  null,
                                                     "description":  null,
@@ -590,24 +590,15 @@
                                                   "year":  2026
                                               },
                                "upNext":  {
-                                              "title":  "BloodJoke",
-                                              "start":  "2026-12-23T03:32:31.0000000Z",
-                                              "stop":  "2026-12-23T03:34:06.0000000Z",
-                                              "itemId":  "ab147d9166b415b8684bbdb5457ea0c3",
-                                              "poster":  "http://127.0.0.1:8096/Items/ab147d9166b415b8684bbdb5457ea0c3/Images/Primary",
+                                              "title":  "Carrito",
+                                              "start":  "2026-12-23T03:34:12.0000000Z",
+                                              "stop":  "2026-12-23T03:41:50.0000000Z",
+                                              "itemId":  "ed83754111f4ed370a338cab8345534d",
+                                              "poster":  "http://127.0.0.1:8096/Items/ed83754111f4ed370a338cab8345534d/Images/Primary",
                                               "description":  null,
                                               "year":  null
                                           },
                                "upcoming":  [
-                                                {
-                                                    "title":  "BloodJoke",
-                                                    "start":  "2026-12-23T03:32:31.0000000Z",
-                                                    "stop":  "2026-12-23T03:34:06.0000000Z",
-                                                    "itemId":  "ab147d9166b415b8684bbdb5457ea0c3",
-                                                    "poster":  "http://127.0.0.1:8096/Items/ab147d9166b415b8684bbdb5457ea0c3/Images/Primary",
-                                                    "description":  null,
-                                                    "year":  null
-                                                },
                                                 {
                                                     "title":  "Carrito",
                                                     "start":  "2026-12-23T03:34:12.0000000Z",
@@ -668,6 +659,15 @@
                                                     "stop":  "2026-12-23T03:52:27.0000000Z",
                                                     "itemId":  "f25fab92641c380c3ad5f0e4bd8f564f",
                                                     "poster":  "http://127.0.0.1:8096/Items/f25fab92641c380c3ad5f0e4bd8f564f/Images/Primary",
+                                                    "description":  null,
+                                                    "year":  null
+                                                },
+                                                {
+                                                    "title":  "SSBI4649",
+                                                    "start":  "2026-12-23T03:52:27.0000000Z",
+                                                    "stop":  "2026-12-23T03:53:16.0000000Z",
+                                                    "itemId":  null,
+                                                    "poster":  null,
                                                     "description":  null,
                                                     "year":  null
                                                 }
