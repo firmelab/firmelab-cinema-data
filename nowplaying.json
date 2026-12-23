@@ -1,37 +1,28 @@
 {
-    "updated":  "2026-12-23T12:32:06.1603088Z",
+    "updated":  "2026-12-23T12:33:06.1201228Z",
     "channels":  {
                      "1":  {
                                "number":  1,
                                "name":  "FIRMELAB CINEMA",
                                "nowPlaying":  {
-                                                  "title":  "Sherlock Holmes",
-                                                  "start":  "2026-12-23T10:23:38.0000000Z",
-                                                  "stop":  "2026-12-23T12:32:19.0000000Z",
-                                                  "itemId":  "13f15ebe16c0eb3f08c61c87a837dbf9",
-                                                  "poster":  "http://127.0.0.1:8096/Items/13f15ebe16c0eb3f08c61c87a837dbf9/Images/Primary",
-                                                  "description":  "Eccentric consulting detective Sherlock Holmes and Doctor John Watson battle to bring down a new nemesis and unravel a deadly plot that could destroy England.",
-                                                  "year":  2009
+                                                  "title":  "Resident Evil- Apocalypse",
+                                                  "start":  "2026-12-23T12:32:19.0000000Z",
+                                                  "stop":  "2026-12-23T14:06:17.0000000Z",
+                                                  "itemId":  null,
+                                                  "poster":  null,
+                                                  "description":  null,
+                                                  "year":  null
                                               },
                                "upNext":  {
-                                              "title":  "Resident Evil- Apocalypse",
-                                              "start":  "2026-12-23T12:32:19.0000000Z",
-                                              "stop":  "2026-12-23T14:06:17.0000000Z",
+                                              "title":  "Jacky Brown",
+                                              "start":  "2026-12-23T14:06:17.0000000Z",
+                                              "stop":  "2026-12-23T16:40:51.0000000Z",
                                               "itemId":  null,
                                               "poster":  null,
                                               "description":  null,
                                               "year":  null
                                           },
                                "upcoming":  [
-                                                {
-                                                    "title":  "Resident Evil- Apocalypse",
-                                                    "start":  "2026-12-23T12:32:19.0000000Z",
-                                                    "stop":  "2026-12-23T14:06:17.0000000Z",
-                                                    "itemId":  null,
-                                                    "poster":  null,
-                                                    "description":  null,
-                                                    "year":  null
-                                                },
                                                 {
                                                     "title":  "Jacky Brown",
                                                     "start":  "2026-12-23T14:06:17.0000000Z",
@@ -90,6 +81,15 @@
                                                     "title":  "Fast N Furious",
                                                     "start":  "2026-12-24T02:12:02.0000000Z",
                                                     "stop":  "2026-12-24T03:59:08.0000000Z",
+                                                    "itemId":  null,
+                                                    "poster":  null,
+                                                    "description":  null,
+                                                    "year":  null
+                                                },
+                                                {
+                                                    "title":  "B4_t00",
+                                                    "start":  "2026-12-24T03:59:08.0000000Z",
+                                                    "stop":  "2026-12-24T06:20:06.0000000Z",
                                                     "itemId":  null,
                                                     "poster":  null,
                                                     "description":  null,
