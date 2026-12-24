@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-24T06:22:05.7011744Z",
+    "updated":  "2026-12-24T06:23:05.6461227Z",
     "channels":  {
                      "1":  {
                                "number":  1,
@@ -101,33 +101,24 @@
                                "number":  2,
                                "name":  "HELLA HORROR",
                                "nowPlaying":  {
-                                                  "title":  "Wrong Turn",
-                                                  "start":  "2026-12-24T04:58:45.0000000Z",
-                                                  "stop":  "2026-12-24T06:22:57.0000000Z",
-                                                  "itemId":  "58d332deb67464546d571f7fda1cd63c",
-                                                  "poster":  "http://127.0.0.1:8096/Items/58d332deb67464546d571f7fda1cd63c/Images/Primary",
-                                                  "description":  "Chris crashes into a carload of other young people, and the group of stranded motorists is soon lost in the woods of West Virginia, where they\u0027re hunted by three cannibalistic mountain men who are grossly disfigured by generations of inbreeding.",
-                                                  "year":  2003
+                                                  "title":  "Resident Evil",
+                                                  "start":  "2026-12-24T06:22:57.0000000Z",
+                                                  "stop":  "2026-12-24T08:03:38.0000000Z",
+                                                  "itemId":  "760d913661074a3a3f5a58738842a2f8",
+                                                  "poster":  "http://127.0.0.1:8096/Items/760d913661074a3a3f5a58738842a2f8/Images/Primary",
+                                                  "description":  "When a virus leaks from a top-secret facility, turning all resident researchers into ravenous zombies and their lab animals into mutated hounds from hell, the government sends in an elite military task force to contain the outbreak.",
+                                                  "year":  2002
                                               },
                                "upNext":  {
-                                              "title":  "Resident Evil",
-                                              "start":  "2026-12-24T06:22:57.0000000Z",
-                                              "stop":  "2026-12-24T08:03:38.0000000Z",
-                                              "itemId":  "760d913661074a3a3f5a58738842a2f8",
-                                              "poster":  "http://127.0.0.1:8096/Items/760d913661074a3a3f5a58738842a2f8/Images/Primary",
-                                              "description":  "When a virus leaks from a top-secret facility, turning all resident researchers into ravenous zombies and their lab animals into mutated hounds from hell, the government sends in an elite military task force to contain the outbreak.",
-                                              "year":  2002
+                                              "title":  "A Nightmare on Elm Street",
+                                              "start":  "2026-12-24T08:03:38.0000000Z",
+                                              "stop":  "2026-12-24T09:35:01.0000000Z",
+                                              "itemId":  "c79ef56b1b57aea8237d2575aba106ee",
+                                              "poster":  "http://127.0.0.1:8096/Items/c79ef56b1b57aea8237d2575aba106ee/Images/Primary",
+                                              "description":  "Teenagers in a small town are dropping like flies, apparently in the grip of mass hysteria causing their suicides. A cop\u0027s daughter, Nancy Thompson, traces the cause to child molester Fred Krueger, who was burned alive by angry parents many years before. Krueger has now come back in the dreams of his killers\u0027 children, claiming their lives as his revenge. Nancy and her boyfriend, Glen, must devise a plan to lure the monster out of the realm of nightmares and into the real world...",
+                                              "year":  1984
                                           },
                                "upcoming":  [
-                                                {
-                                                    "title":  "Resident Evil",
-                                                    "start":  "2026-12-24T06:22:57.0000000Z",
-                                                    "stop":  "2026-12-24T08:03:38.0000000Z",
-                                                    "itemId":  "760d913661074a3a3f5a58738842a2f8",
-                                                    "poster":  "http://127.0.0.1:8096/Items/760d913661074a3a3f5a58738842a2f8/Images/Primary",
-                                                    "description":  "When a virus leaks from a top-secret facility, turning all resident researchers into ravenous zombies and their lab animals into mutated hounds from hell, the government sends in an elite military task force to contain the outbreak.",
-                                                    "year":  2002
-                                                },
                                                 {
                                                     "title":  "A Nightmare on Elm Street",
                                                     "start":  "2026-12-24T08:03:38.0000000Z",
@@ -190,6 +181,15 @@
                                                     "poster":  "http://127.0.0.1:8096/Items/54493e812aba3ee1edef65108ed95c05/Images/Primary",
                                                     "description":  "Three bounty hunters from space fly back to the town of Grovers Bend, hoping to save local residents from a new batch of Critter eggs.",
                                                     "year":  1988
+                                                },
+                                                {
+                                                    "title":  "CANDYMAN",
+                                                    "start":  "2026-12-24T19:12:01.0000000Z",
+                                                    "stop":  "2026-12-24T20:50:58.0000000Z",
+                                                    "itemId":  "75bc45c9af5e154aea4dd68eb38e0354",
+                                                    "poster":  "http://127.0.0.1:8096/Items/75bc45c9af5e154aea4dd68eb38e0354/Images/Primary",
+                                                    "description":  "A Chicago artist\u0027s sanity starts to unravel, unleashing a terrifying wave of violence when he begins to explore the macabre history of the Candyman.",
+                                                    "year":  2021
                                                 }
                                             ]
                            },
@@ -590,24 +590,15 @@
                                                   "year":  null
                                               },
                                "upNext":  {
-                                              "title":  "XocoBruja",
-                                              "start":  "2026-12-24T06:23:02.0000000Z",
-                                              "stop":  "2026-12-24T06:25:47.0000000Z",
-                                              "itemId":  "6e690f4cd06924a9d194727a9eedc39e",
-                                              "poster":  "http://127.0.0.1:8096/Items/6e690f4cd06924a9d194727a9eedc39e/Images/Primary",
+                                              "title":  "COKCE6139",
+                                              "start":  "2026-12-24T06:25:47.0000000Z",
+                                              "stop":  "2026-12-24T06:27:57.0000000Z",
+                                              "itemId":  "a2ab4a36aa1ebefb308c38359f8d0a4c",
+                                              "poster":  "http://127.0.0.1:8096/Items/a2ab4a36aa1ebefb308c38359f8d0a4c/Images/Primary",
                                               "description":  null,
                                               "year":  2026
                                           },
                                "upcoming":  [
-                                                {
-                                                    "title":  "XocoBruja",
-                                                    "start":  "2026-12-24T06:23:02.0000000Z",
-                                                    "stop":  "2026-12-24T06:25:47.0000000Z",
-                                                    "itemId":  "6e690f4cd06924a9d194727a9eedc39e",
-                                                    "poster":  "http://127.0.0.1:8096/Items/6e690f4cd06924a9d194727a9eedc39e/Images/Primary",
-                                                    "description":  null,
-                                                    "year":  2026
-                                                },
                                                 {
                                                     "title":  "COKCE6139",
                                                     "start":  "2026-12-24T06:25:47.0000000Z",
@@ -668,6 +659,15 @@
                                                     "stop":  "2026-12-24T07:19:09.0000000Z",
                                                     "itemId":  "d2296bca99a831548bbada0bb3bac719",
                                                     "poster":  "http://127.0.0.1:8096/Items/d2296bca99a831548bbada0bb3bac719/Images/Primary",
+                                                    "description":  null,
+                                                    "year":  null
+                                                },
+                                                {
+                                                    "title":  "Duende",
+                                                    "start":  "2026-12-24T06:42:07.0000000Z",
+                                                    "stop":  "2026-12-24T07:09:28.0000000Z",
+                                                    "itemId":  "80d6feb8f0c835e935a80db3275c5412",
+                                                    "poster":  "http://127.0.0.1:8096/Items/80d6feb8f0c835e935a80db3275c5412/Images/Primary",
                                                     "description":  null,
                                                     "year":  null
                                                 }
