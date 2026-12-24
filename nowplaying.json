@@ -1,37 +1,28 @@
 {
-    "updated":  "2026-12-24T12:06:06.2037388Z",
+    "updated":  "2026-12-24T12:07:07.4297327Z",
     "channels":  {
                      "1":  {
                                "number":  1,
                                "name":  "FIRMELAB CINEMA",
                                "nowPlaying":  {
-                                                  "title":  "FRIGHT NIGHT",
-                                                  "start":  "2026-12-24T10:20:22.0000000Z",
-                                                  "stop":  "2026-12-24T12:07:04.0000000Z",
-                                                  "itemId":  "8bda9bd3955398694e4a57e90f6c4904",
-                                                  "poster":  "http://127.0.0.1:8096/Items/8bda9bd3955398694e4a57e90f6c4904/Images/Primary",
-                                                  "description":  "Charley Brewster, a high school student, accidentally discovers the true and creepy nature of Jerry Dandrige, his dashing and enigmatic new neighbor; but no one seems willing to believe him.",
-                                                  "year":  1985
+                                                  "title":  "Dusk Till Dawn",
+                                                  "start":  "2026-12-24T12:07:04.0000000Z",
+                                                  "stop":  "2026-12-24T13:55:05.0000000Z",
+                                                  "itemId":  "648811d2182191a63ce32eb861ad9020",
+                                                  "poster":  "http://127.0.0.1:8096/Items/648811d2182191a63ce32eb861ad9020/Images/Primary",
+                                                  "description":  "After kidnapping a father and his two kids, the Gecko brothers head south to a seedy Mexican bar to hide out in safety, unaware of its notorious clientele.",
+                                                  "year":  1996
                                               },
                                "upNext":  {
-                                              "title":  "Dusk Till Dawn",
-                                              "start":  "2026-12-24T12:07:04.0000000Z",
-                                              "stop":  "2026-12-24T13:55:05.0000000Z",
-                                              "itemId":  "648811d2182191a63ce32eb861ad9020",
-                                              "poster":  "http://127.0.0.1:8096/Items/648811d2182191a63ce32eb861ad9020/Images/Primary",
-                                              "description":  "After kidnapping a father and his two kids, the Gecko brothers head south to a seedy Mexican bar to hide out in safety, unaware of its notorious clientele.",
-                                              "year":  1996
+                                              "title":  "HEAVY METAL",
+                                              "start":  "2026-12-24T13:55:05.0000000Z",
+                                              "stop":  "2026-12-24T15:25:38.0000000Z",
+                                              "itemId":  "cb02b8f1e8f5522fb0e6ae6875d2bd90",
+                                              "poster":  "http://127.0.0.1:8096/Items/cb02b8f1e8f5522fb0e6ae6875d2bd90/Images/Primary",
+                                              "description":  "The embodiment of ultimate evil, a glowing orb terrorizes a young girl with bizarre stories of dark fantasy, eroticism and horror.",
+                                              "year":  1981
                                           },
                                "upcoming":  [
-                                                {
-                                                    "title":  "Dusk Till Dawn",
-                                                    "start":  "2026-12-24T12:07:04.0000000Z",
-                                                    "stop":  "2026-12-24T13:55:05.0000000Z",
-                                                    "itemId":  "648811d2182191a63ce32eb861ad9020",
-                                                    "poster":  "http://127.0.0.1:8096/Items/648811d2182191a63ce32eb861ad9020/Images/Primary",
-                                                    "description":  "After kidnapping a father and his two kids, the Gecko brothers head south to a seedy Mexican bar to hide out in safety, unaware of its notorious clientele.",
-                                                    "year":  1996
-                                                },
                                                 {
                                                     "title":  "HEAVY METAL",
                                                     "start":  "2026-12-24T13:55:05.0000000Z",
@@ -90,6 +81,15 @@
                                                     "title":  "A1_t00",
                                                     "start":  "2026-12-25T01:45:34.0000000Z",
                                                     "stop":  "2026-12-25T03:52:03.0000000Z",
+                                                    "itemId":  null,
+                                                    "poster":  null,
+                                                    "description":  null,
+                                                    "year":  null
+                                                },
+                                                {
+                                                    "title":  "A Nightmare on Elm Street 2 Freddy\u0027s Revenge",
+                                                    "start":  "2026-12-25T03:52:03.0000000Z",
+                                                    "stop":  "2026-12-25T05:17:48.0000000Z",
                                                     "itemId":  null,
                                                     "poster":  null,
                                                     "description":  null,
@@ -590,24 +590,15 @@
                                                   "year":  null
                                               },
                                "upNext":  {
-                                              "title":  "Biggie Mobbing",
-                                              "start":  "2026-12-24T12:06:39.0000000Z",
-                                              "stop":  "2026-12-24T12:07:20.0000000Z",
-                                              "itemId":  "ea55dc3bb77329e31430bf9c8f091753",
-                                              "poster":  "http://127.0.0.1:8096/Items/ea55dc3bb77329e31430bf9c8f091753/Images/Primary",
+                                              "title":  "Chingadasos",
+                                              "start":  "2026-12-24T12:07:20.0000000Z",
+                                              "stop":  "2026-12-24T12:09:11.0000000Z",
+                                              "itemId":  "8988d98fd90679aab5aff5b786344b1c",
+                                              "poster":  "http://127.0.0.1:8096/Items/8988d98fd90679aab5aff5b786344b1c/Images/Primary",
                                               "description":  null,
                                               "year":  2026
                                           },
                                "upcoming":  [
-                                                {
-                                                    "title":  "Biggie Mobbing",
-                                                    "start":  "2026-12-24T12:06:39.0000000Z",
-                                                    "stop":  "2026-12-24T12:07:20.0000000Z",
-                                                    "itemId":  "ea55dc3bb77329e31430bf9c8f091753",
-                                                    "poster":  "http://127.0.0.1:8096/Items/ea55dc3bb77329e31430bf9c8f091753/Images/Primary",
-                                                    "description":  null,
-                                                    "year":  2026
-                                                },
                                                 {
                                                     "title":  "Chingadasos",
                                                     "start":  "2026-12-24T12:07:20.0000000Z",
@@ -670,6 +661,15 @@
                                                     "poster":  "http://127.0.0.1:8096/Items/0b12be9ee205d9ce9424ae1a99da0987/Images/Primary",
                                                     "description":  null,
                                                     "year":  null
+                                                },
+                                                {
+                                                    "title":  "Oz",
+                                                    "start":  "2026-12-24T12:18:56.0000000Z",
+                                                    "stop":  "2026-12-24T12:20:37.0000000Z",
+                                                    "itemId":  "f332ba1673f9273e5349cd38b640cf51",
+                                                    "poster":  "http://127.0.0.1:8096/Items/f332ba1673f9273e5349cd38b640cf51/Images/Primary",
+                                                    "description":  null,
+                                                    "year":  2026
                                                 }
                                             ]
                            },
