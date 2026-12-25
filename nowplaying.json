@@ -1,37 +1,28 @@
 {
-    "updated":  "2026-12-25T20:30:05.3848979Z",
+    "updated":  "2026-12-25T20:31:05.3244255Z",
     "channels":  {
                      "1":  {
                                "number":  1,
                                "name":  "FIRMELAB CINEMA",
                                "nowPlaying":  {
-                                                  "title":  "Duplex",
-                                                  "start":  "2026-12-25T19:01:16.0000000Z",
-                                                  "stop":  "2026-12-25T20:30:40.0000000Z",
-                                                  "itemId":  "e2340e07092b6de7376760916297a934",
-                                                  "poster":  "http://127.0.0.1:8096/Items/e2340e07092b6de7376760916297a934/Images/Primary",
-                                                  "description":  "When a young couple buys their dream home, they have no idea what the sweet little old lady upstairs is going to put them through!",
-                                                  "year":  2003
+                                                  "title":  "Reservor Dogs",
+                                                  "start":  "2026-12-25T20:30:40.0000000Z",
+                                                  "stop":  "2026-12-25T22:09:57.0000000Z",
+                                                  "itemId":  null,
+                                                  "poster":  null,
+                                                  "description":  null,
+                                                  "year":  null
                                               },
                                "upNext":  {
-                                              "title":  "Reservor Dogs",
-                                              "start":  "2026-12-25T20:30:40.0000000Z",
-                                              "stop":  "2026-12-25T22:09:57.0000000Z",
-                                              "itemId":  null,
-                                              "poster":  null,
-                                              "description":  null,
-                                              "year":  null
+                                              "title":  "UP IN SMOKE",
+                                              "start":  "2026-12-25T22:09:57.0000000Z",
+                                              "stop":  "2026-12-25T23:37:04.0000000Z",
+                                              "itemId":  "8cdfd7487741b0bc0664b162c33bb08a",
+                                              "poster":  "http://127.0.0.1:8096/Items/8cdfd7487741b0bc0664b162c33bb08a/Images/Primary",
+                                              "description":  "An unemployed pot-smoking slacker and amateur drummer, Anthony Stoner ditches his strict parents and hits the road, eventually meeting kindred spirit Pedro de Pacas. While the drug-ingesting duo is soon arrested for possession of marijuana, Anthony and Pedro get released on a technicality, allowing them to continue their many misadventures and ultimately compete in a rock band contest, where they perform the raucous tune \"Earache My Eye.\"",
+                                              "year":  1978
                                           },
                                "upcoming":  [
-                                                {
-                                                    "title":  "Reservor Dogs",
-                                                    "start":  "2026-12-25T20:30:40.0000000Z",
-                                                    "stop":  "2026-12-25T22:09:57.0000000Z",
-                                                    "itemId":  null,
-                                                    "poster":  null,
-                                                    "description":  null,
-                                                    "year":  null
-                                                },
                                                 {
                                                     "title":  "UP IN SMOKE",
                                                     "start":  "2026-12-25T22:09:57.0000000Z",
@@ -90,6 +81,15 @@
                                                     "title":  "Carlitos Way",
                                                     "start":  "2026-12-26T07:51:22.0000000Z",
                                                     "stop":  "2026-12-26T10:15:44.0000000Z",
+                                                    "itemId":  null,
+                                                    "poster":  null,
+                                                    "description":  null,
+                                                    "year":  null
+                                                },
+                                                {
+                                                    "title":  "Blade Trinity",
+                                                    "start":  "2026-12-26T10:15:44.0000000Z",
+                                                    "stop":  "2026-12-26T12:08:47.0000000Z",
                                                     "itemId":  null,
                                                     "poster":  null,
                                                     "description":  null,
