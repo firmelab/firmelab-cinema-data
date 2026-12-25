@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-25T17:01:05.6044265Z",
+    "updated":  "2026-12-25T17:02:05.6334738Z",
     "channels":  {
                      "1":  {
                                "number":  1,
@@ -101,33 +101,24 @@
                                "number":  2,
                                "name":  "HELLA HORROR",
                                "nowPlaying":  {
-                                                  "title":  "B1_t00",
-                                                  "start":  "2026-12-25T14:57:05.0000000Z",
-                                                  "stop":  "2026-12-25T17:01:08.0000000Z",
+                                                  "title":  "A Nightmare on Elm Street 2 Freddy\u0027s Revenge",
+                                                  "start":  "2026-12-25T17:01:08.0000000Z",
+                                                  "stop":  "2026-12-25T18:26:41.0000000Z",
                                                   "itemId":  null,
                                                   "poster":  null,
                                                   "description":  null,
                                                   "year":  null
                                               },
                                "upNext":  {
-                                              "title":  "A Nightmare on Elm Street 2 Freddy\u0027s Revenge",
-                                              "start":  "2026-12-25T17:01:08.0000000Z",
-                                              "stop":  "2026-12-25T18:26:41.0000000Z",
+                                              "title":  "WISHMASTER part 2",
+                                              "start":  "2026-12-25T18:26:41.0000000Z",
+                                              "stop":  "2026-12-25T20:02:42.0000000Z",
                                               "itemId":  null,
                                               "poster":  null,
                                               "description":  null,
                                               "year":  null
                                           },
                                "upcoming":  [
-                                                {
-                                                    "title":  "A Nightmare on Elm Street 2 Freddy\u0027s Revenge",
-                                                    "start":  "2026-12-25T17:01:08.0000000Z",
-                                                    "stop":  "2026-12-25T18:26:41.0000000Z",
-                                                    "itemId":  null,
-                                                    "poster":  null,
-                                                    "description":  null,
-                                                    "year":  null
-                                                },
                                                 {
                                                     "title":  "WISHMASTER part 2",
                                                     "start":  "2026-12-25T18:26:41.0000000Z",
@@ -190,6 +181,15 @@
                                                     "poster":  null,
                                                     "description":  null,
                                                     "year":  null
+                                                },
+                                                {
+                                                    "title":  "Dusk Till Dawn",
+                                                    "start":  "2026-12-26T06:16:04.0000000Z",
+                                                    "stop":  "2026-12-26T08:03:53.0000000Z",
+                                                    "itemId":  "648811d2182191a63ce32eb861ad9020",
+                                                    "poster":  "http://127.0.0.1:8096/Items/648811d2182191a63ce32eb861ad9020/Images/Primary",
+                                                    "description":  "After kidnapping a father and his two kids, the Gecko brothers head south to a seedy Mexican bar to hide out in safety, unaware of its notorious clientele.",
+                                                    "year":  1996
                                                 }
                                             ]
                            },
@@ -581,18 +581,18 @@
                                "number":  7,
                                "name":  "FIRMELAB MIXTAPE",
                                "nowPlaying":  {
-                                                  "title":  "COKCE6139",
-                                                  "start":  "2026-12-25T16:41:21.0000000Z",
-                                                  "stop":  "2026-12-25T17:20:45.0000000Z",
-                                                  "itemId":  "a2ab4a36aa1ebefb308c38359f8d0a4c",
-                                                  "poster":  "http://127.0.0.1:8096/Items/a2ab4a36aa1ebefb308c38359f8d0a4c/Images/Primary",
+                                                  "title":  "JamminG",
+                                                  "start":  "2026-12-25T16:59:23.0000000Z",
+                                                  "stop":  "2026-12-25T17:11:57.0000000Z",
+                                                  "itemId":  "b2cecf0dccc5ae5acdccd615e14dc5a3",
+                                                  "poster":  "http://127.0.0.1:8096/Items/b2cecf0dccc5ae5acdccd615e14dc5a3/Images/Primary",
                                                   "description":  null,
-                                                  "year":  2026
+                                                  "year":  null
                                               },
                                "upNext":  {
                                               "title":  "Never 3Nding",
                                               "start":  "2026-12-25T17:03:20.0000000Z",
-                                              "stop":  "2026-12-25T17:21:41.0000000Z",
+                                              "stop":  "2026-12-25T17:05:32.0000000Z",
                                               "itemId":  "b0bd5e4d3bc1b6e8bf514feea3ca14b6",
                                               "poster":  "http://127.0.0.1:8096/Items/b0bd5e4d3bc1b6e8bf514feea3ca14b6/Images/Primary",
                                               "description":  null,
@@ -602,7 +602,7 @@
                                                 {
                                                     "title":  "Never 3Nding",
                                                     "start":  "2026-12-25T17:03:20.0000000Z",
-                                                    "stop":  "2026-12-25T17:21:41.0000000Z",
+                                                    "stop":  "2026-12-25T17:05:32.0000000Z",
                                                     "itemId":  "b0bd5e4d3bc1b6e8bf514feea3ca14b6",
                                                     "poster":  "http://127.0.0.1:8096/Items/b0bd5e4d3bc1b6e8bf514feea3ca14b6/Images/Primary",
                                                     "description":  null,
@@ -611,7 +611,7 @@
                                                 {
                                                     "title":  "Ninja Now",
                                                     "start":  "2026-12-25T17:05:32.0000000Z",
-                                                    "stop":  "2026-12-25T17:22:25.0000000Z",
+                                                    "stop":  "2026-12-25T17:06:15.0000000Z",
                                                     "itemId":  "f25fab92641c380c3ad5f0e4bd8f564f",
                                                     "poster":  "http://127.0.0.1:8096/Items/f25fab92641c380c3ad5f0e4bd8f564f/Images/Primary",
                                                     "description":  null,
@@ -620,7 +620,7 @@
                                                 {
                                                     "title":  "SSBI4649",
                                                     "start":  "2026-12-25T17:06:15.0000000Z",
-                                                    "stop":  "2026-12-25T17:38:32.0000000Z",
+                                                    "stop":  "2026-12-25T17:07:04.0000000Z",
                                                     "itemId":  null,
                                                     "poster":  null,
                                                     "description":  null,
@@ -629,7 +629,7 @@
                                                 {
                                                     "title":  "Arnold Dynamite",
                                                     "start":  "2026-12-25T17:07:04.0000000Z",
-                                                    "stop":  "2026-12-25T17:32:13.0000000Z",
+                                                    "stop":  "2026-12-25T17:27:12.0000000Z",
                                                     "itemId":  "a94cc09438ee0989a8e020ffa3a9ae4f",
                                                     "poster":  "http://127.0.0.1:8096/Items/a94cc09438ee0989a8e020ffa3a9ae4f/Images/Primary",
                                                     "description":  null,
@@ -647,7 +647,7 @@
                                                 {
                                                     "title":  "After H0uRs",
                                                     "start":  "2026-12-25T17:09:20.0000000Z",
-                                                    "stop":  "2026-12-25T17:33:34.0000000Z",
+                                                    "stop":  "2026-12-25T17:18:41.0000000Z",
                                                     "itemId":  "150bbae732cd647eeed3060cd67b032f",
                                                     "poster":  "http://127.0.0.1:8096/Items/150bbae732cd647eeed3060cd67b032f/Images/Primary",
                                                     "description":  null,
@@ -656,7 +656,7 @@
                                                 {
                                                     "title":  "Ass Kicker Bruce",
                                                     "start":  "2026-12-25T17:10:09.0000000Z",
-                                                    "stop":  "2026-12-25T17:56:43.0000000Z",
+                                                    "stop":  "2026-12-25T17:24:37.0000000Z",
                                                     "itemId":  "96ef399026bee200d406b0d57e3e2b4c",
                                                     "poster":  "http://127.0.0.1:8096/Items/96ef399026bee200d406b0d57e3e2b4c/Images/Primary",
                                                     "description":  null,
@@ -665,7 +665,7 @@
                                                 {
                                                     "title":  "Biggie Mobbing",
                                                     "start":  "2026-12-25T17:16:04.0000000Z",
-                                                    "stop":  "2026-12-25T18:04:57.0000000Z",
+                                                    "stop":  "2026-12-25T17:25:18.0000000Z",
                                                     "itemId":  "ea55dc3bb77329e31430bf9c8f091753",
                                                     "poster":  "http://127.0.0.1:8096/Items/ea55dc3bb77329e31430bf9c8f091753/Images/Primary",
                                                     "description":  null,
