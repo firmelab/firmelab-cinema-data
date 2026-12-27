@@ -1,37 +1,28 @@
 {
-    "updated":  "2026-12-27T14:38:05.7886199Z",
+    "updated":  "2026-12-27T14:39:05.7425108Z",
     "channels":  {
                      "1":  {
                                "number":  1,
                                "name":  "FIRMELAB CINEMA",
                                "nowPlaying":  {
-                                                  "title":  "CANDYMAN",
-                                                  "start":  "2026-12-27T12:59:29.0000000Z",
-                                                  "stop":  "2026-12-27T14:38:48.0000000Z",
-                                                  "itemId":  "75bc45c9af5e154aea4dd68eb38e0354",
-                                                  "poster":  "http://127.0.0.1:8096/Items/75bc45c9af5e154aea4dd68eb38e0354/Images/Primary",
-                                                  "description":  "A Chicago artist\u0027s sanity starts to unravel, unleashing a terrifying wave of violence when he begins to explore the macabre history of the Candyman.",
-                                                  "year":  2021
+                                                  "title":  "B1_t00",
+                                                  "start":  "2026-12-27T14:38:37.0000000Z",
+                                                  "stop":  "2026-12-27T16:37:52.0000000Z",
+                                                  "itemId":  null,
+                                                  "poster":  null,
+                                                  "description":  null,
+                                                  "year":  null
                                               },
                                "upNext":  {
-                                              "title":  "B1_t00",
-                                              "start":  "2026-12-27T14:38:37.0000000Z",
-                                              "stop":  "2026-12-27T16:37:52.0000000Z",
+                                              "title":  "FightPlan",
+                                              "start":  "2026-12-27T16:37:52.0000000Z",
+                                              "stop":  "2026-12-27T18:16:17.0000000Z",
                                               "itemId":  null,
                                               "poster":  null,
                                               "description":  null,
                                               "year":  null
                                           },
                                "upcoming":  [
-                                                {
-                                                    "title":  "B1_t00",
-                                                    "start":  "2026-12-27T14:38:37.0000000Z",
-                                                    "stop":  "2026-12-27T16:37:52.0000000Z",
-                                                    "itemId":  null,
-                                                    "poster":  null,
-                                                    "description":  null,
-                                                    "year":  null
-                                                },
                                                 {
                                                     "title":  "FightPlan",
                                                     "start":  "2026-12-27T16:37:52.0000000Z",
@@ -94,6 +85,15 @@
                                                     "poster":  "http://127.0.0.1:8096/Items/ee279419a64df59247370e38f4f0deea/Images/Primary",
                                                     "description":  "Abby is a pregnant woman with a curious new boarder in the apartment over her garage. Turns out he\u0027s heaven-sent and is speeding along the Apocalypse by bloodying rivers, egging on plagues and following scripture word for word.",
                                                     "year":  1988
+                                                },
+                                                {
+                                                    "title":  "The Count Monte Cristos",
+                                                    "start":  "2026-12-28T05:25:29.0000000Z",
+                                                    "stop":  "2026-12-28T07:36:56.0000000Z",
+                                                    "itemId":  null,
+                                                    "poster":  null,
+                                                    "description":  null,
+                                                    "year":  null
                                                 }
                                             ]
                            },
@@ -590,24 +590,15 @@
                                                   "year":  null
                                               },
                                "upNext":  {
-                                              "title":  "MrPayo",
-                                              "start":  "2026-12-27T14:38:53.0000000Z",
-                                              "stop":  "2026-12-27T14:39:58.0000000Z",
-                                              "itemId":  "0b12be9ee205d9ce9424ae1a99da0987",
-                                              "poster":  "http://127.0.0.1:8096/Items/0b12be9ee205d9ce9424ae1a99da0987/Images/Primary",
+                                              "title":  "Oz",
+                                              "start":  "2026-12-27T14:39:58.0000000Z",
+                                              "stop":  "2026-12-27T14:41:40.0000000Z",
+                                              "itemId":  "f332ba1673f9273e5349cd38b640cf51",
+                                              "poster":  "http://127.0.0.1:8096/Items/f332ba1673f9273e5349cd38b640cf51/Images/Primary",
                                               "description":  null,
-                                              "year":  null
+                                              "year":  2026
                                           },
                                "upcoming":  [
-                                                {
-                                                    "title":  "MrPayo",
-                                                    "start":  "2026-12-27T14:38:53.0000000Z",
-                                                    "stop":  "2026-12-27T14:39:58.0000000Z",
-                                                    "itemId":  "0b12be9ee205d9ce9424ae1a99da0987",
-                                                    "poster":  "http://127.0.0.1:8096/Items/0b12be9ee205d9ce9424ae1a99da0987/Images/Primary",
-                                                    "description":  null,
-                                                    "year":  null
-                                                },
                                                 {
                                                     "title":  "Oz",
                                                     "start":  "2026-12-27T14:39:58.0000000Z",
@@ -670,6 +661,15 @@
                                                     "poster":  "http://127.0.0.1:8096/Items/b2cecf0dccc5ae5acdccd615e14dc5a3/Images/Primary",
                                                     "description":  null,
                                                     "year":  null
+                                                },
+                                                {
+                                                    "title":  "Never 3Nding",
+                                                    "start":  "2026-12-27T14:58:41.0000000Z",
+                                                    "stop":  "2026-12-27T15:00:53.0000000Z",
+                                                    "itemId":  "b0bd5e4d3bc1b6e8bf514feea3ca14b6",
+                                                    "poster":  "http://127.0.0.1:8096/Items/b0bd5e4d3bc1b6e8bf514feea3ca14b6/Images/Primary",
+                                                    "description":  null,
+                                                    "year":  2026
                                                 }
                                             ]
                            },
