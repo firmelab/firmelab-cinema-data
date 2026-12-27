@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-27T11:08:05.9407890Z",
+    "updated":  "2026-12-27T11:09:05.8905716Z",
     "channels":  {
                      "1":  {
                                "number":  1,
@@ -581,11 +581,11 @@
                                "number":  7,
                                "name":  "FIRMELAB MIXTAPE",
                                "nowPlaying":  {
-                                                  "title":  "FL MIXTAPE",
-                                                  "start":  "2026-12-27T11:00:00.0000000Z",
-                                                  "stop":  "2026-12-27T11:08:49.0000000Z",
-                                                  "itemId":  null,
-                                                  "poster":  null,
+                                                  "title":  "Carrito",
+                                                  "start":  "2026-12-27T11:04:40.0000000Z",
+                                                  "stop":  "2026-12-27T11:31:10.0000000Z",
+                                                  "itemId":  "ed83754111f4ed370a338cab8345534d",
+                                                  "poster":  "http://127.0.0.1:8096/Items/ed83754111f4ed370a338cab8345534d/Images/Primary",
                                                   "description":  null,
                                                   "year":  null
                                               },
