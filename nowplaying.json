@@ -1,37 +1,28 @@
 {
-    "updated":  "2026-12-28T15:03:05.4683700Z",
+    "updated":  "2026-12-28T15:04:05.4216839Z",
     "channels":  {
                      "1":  {
                                "number":  1,
                                "name":  "FIRMELAB CINEMA",
                                "nowPlaying":  {
-                                                  "title":  "Reservor Dogs",
-                                                  "start":  "2026-12-28T13:24:02.0000000Z",
-                                                  "stop":  "2026-12-28T15:03:30.0000000Z",
+                                                  "title":  "A1_t00",
+                                                  "start":  "2026-12-28T15:03:18.0000000Z",
+                                                  "stop":  "2026-12-28T16:39:33.0000000Z",
                                                   "itemId":  null,
                                                   "poster":  null,
                                                   "description":  null,
                                                   "year":  null
                                               },
                                "upNext":  {
-                                              "title":  "A1_t00",
-                                              "start":  "2026-12-28T15:03:18.0000000Z",
-                                              "stop":  "2026-12-28T16:39:33.0000000Z",
-                                              "itemId":  null,
-                                              "poster":  null,
-                                              "description":  null,
-                                              "year":  null
+                                              "title":  "Wrong Turn",
+                                              "start":  "2026-12-28T16:39:33.0000000Z",
+                                              "stop":  "2026-12-28T18:04:09.0000000Z",
+                                              "itemId":  "58d332deb67464546d571f7fda1cd63c",
+                                              "poster":  "http://127.0.0.1:8096/Items/58d332deb67464546d571f7fda1cd63c/Images/Primary",
+                                              "description":  "Chris crashes into a carload of other young people, and the group of stranded motorists is soon lost in the woods of West Virginia, where they\u0027re hunted by three cannibalistic mountain men who are grossly disfigured by generations of inbreeding.",
+                                              "year":  2003
                                           },
                                "upcoming":  [
-                                                {
-                                                    "title":  "A1_t00",
-                                                    "start":  "2026-12-28T15:03:18.0000000Z",
-                                                    "stop":  "2026-12-28T16:39:33.0000000Z",
-                                                    "itemId":  null,
-                                                    "poster":  null,
-                                                    "description":  null,
-                                                    "year":  null
-                                                },
                                                 {
                                                     "title":  "Wrong Turn",
                                                     "start":  "2026-12-28T16:39:33.0000000Z",
@@ -90,6 +81,15 @@
                                                     "title":  "Brave Heart",
                                                     "start":  "2026-12-29T03:22:21.0000000Z",
                                                     "stop":  "2026-12-29T06:20:22.0000000Z",
+                                                    "itemId":  null,
+                                                    "poster":  null,
+                                                    "description":  null,
+                                                    "year":  null
+                                                },
+                                                {
+                                                    "title":  "BULLITT_SPECIAL_EDITION_DISC_1-B4_t00",
+                                                    "start":  "2026-12-29T06:20:11.0000000Z",
+                                                    "stop":  "2026-12-29T08:14:06.0000000Z",
                                                     "itemId":  null,
                                                     "poster":  null,
                                                     "description":  null,
