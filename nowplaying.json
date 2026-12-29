@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-29T07:01:05.7405157Z",
+    "updated":  "2026-12-29T07:02:05.9821254Z",
     "channels":  {
                      "1":  {
                                "number":  1,
@@ -7,7 +7,7 @@
                                "nowPlaying":  {
                                                   "title":  "BULLITT_SPECIAL_EDITION_DISC_1-B4_t00",
                                                   "start":  "2026-12-29T06:20:11.0000000Z",
-                                                  "stop":  "2026-12-29T08:14:06.0000000Z",
+                                                  "stop":  "2026-12-29T08:14:17.0000000Z",
                                                   "itemId":  null,
                                                   "poster":  null,
                                                   "description":  null,
@@ -16,7 +16,7 @@
                                "upNext":  {
                                               "title":  "John Wick",
                                               "start":  "2026-12-29T08:14:06.0000000Z",
-                                              "stop":  "2026-12-29T09:55:55.0000000Z",
+                                              "stop":  "2026-12-29T09:55:43.0000000Z",
                                               "itemId":  "84b70d75a3d957b57b02cf83796504a8",
                                               "poster":  "http://127.0.0.1:8096/Items/84b70d75a3d957b57b02cf83796504a8/Images/Primary",
                                               "description":  "Ex-hitman John Wick comes out of retirement to track down the gangsters that took everything from him.",
@@ -26,7 +26,7 @@
                                                 {
                                                     "title":  "John Wick",
                                                     "start":  "2026-12-29T08:14:06.0000000Z",
-                                                    "stop":  "2026-12-29T09:55:55.0000000Z",
+                                                    "stop":  "2026-12-29T09:55:43.0000000Z",
                                                     "itemId":  "84b70d75a3d957b57b02cf83796504a8",
                                                     "poster":  "http://127.0.0.1:8096/Items/84b70d75a3d957b57b02cf83796504a8/Images/Primary",
                                                     "description":  "Ex-hitman John Wick comes out of retirement to track down the gangsters that took everything from him.",
@@ -35,7 +35,7 @@
                                                 {
                                                     "title":  "Firmelab Cinema",
                                                     "start":  "2026-12-29T09:55:43.0000000Z",
-                                                    "stop":  "2026-12-29T12:11:43.0000000Z",
+                                                    "stop":  "2026-12-29T12:11:55.0000000Z",
                                                     "itemId":  null,
                                                     "poster":  null,
                                                     "description":  null,
@@ -44,7 +44,7 @@
                                                 {
                                                     "title":  "Critters",
                                                     "start":  "2026-12-29T12:11:54.0000000Z",
-                                                    "stop":  "2026-12-29T13:37:58.0000000Z",
+                                                    "stop":  "2026-12-29T13:37:46.0000000Z",
                                                     "itemId":  "54493e812aba3ee1edef65108ed95c05",
                                                     "poster":  "http://127.0.0.1:8096/Items/54493e812aba3ee1edef65108ed95c05/Images/Primary",
                                                     "description":  "Three bounty hunters from space fly back to the town of Grovers Bend, hoping to save local residents from a new batch of Critter eggs.",
@@ -53,7 +53,7 @@
                                                 {
                                                     "title":  "CHRISTINE",
                                                     "start":  "2026-12-29T13:37:58.0000000Z",
-                                                    "stop":  "2026-12-29T15:27:59.0000000Z",
+                                                    "stop":  "2026-12-29T15:28:11.0000000Z",
                                                     "itemId":  "91dc7dc3ea26a9c92725048bc480729c",
                                                     "poster":  "http://127.0.0.1:8096/Items/91dc7dc3ea26a9c92725048bc480729c/Images/Primary",
                                                     "description":  "Nerdy high schooler Arnie Cunningham falls for Christine, a rusty 1958 Plymouth Fury, and becomes obsessed with restoring the classic automobile to her former glory. As the car changes, so does Arnie, whose newfound confidence turns to arrogance behind the wheel of his exotic beauty. Arnie\u0027s girlfriend Leigh and best friend Dennis reach out to him, only to be met by a Fury like no other.",
@@ -227,7 +227,7 @@
                                                 {
                                                     "title":  "Rambo First Blood",
                                                     "start":  "2026-12-29T10:34:46.0000000Z",
-                                                    "stop":  "2026-12-29T12:08:16.0000000Z",
+                                                    "stop":  "2026-12-29T12:07:56.0000000Z",
                                                     "itemId":  null,
                                                     "poster":  null,
                                                     "description":  null,
@@ -236,7 +236,7 @@
                                                 {
                                                     "title":  "Commando",
                                                     "start":  "2026-12-29T12:07:56.0000000Z",
-                                                    "stop":  "2026-12-29T13:38:09.0000000Z",
+                                                    "stop":  "2026-12-29T13:38:29.0000000Z",
                                                     "itemId":  "4d57925cf6d4f5a046509bad0a68d29f",
                                                     "poster":  "http://127.0.0.1:8096/Items/4d57925cf6d4f5a046509bad0a68d29f/Images/Primary",
                                                     "description":  "John Matrix, the former leader of a special commando strike force that always got the toughest jobs done, is forced back into action when his young daughter is kidnapped. To find her, Matrix has to fight his way through an array of punks, killers, one of his former commandos, and a fully equipped private army. With the help of a feisty stewardess and an old friend, Matrix has only a few hours to overcome his greatest challenge: finding his daughter before she\u0027s killed.",
@@ -272,7 +272,7 @@
                                                 {
                                                     "title":  "Bourne Supremacy",
                                                     "start":  "2026-12-29T18:36:58.0000000Z",
-                                                    "stop":  "2026-12-29T20:25:51.0000000Z",
+                                                    "stop":  "2026-12-29T20:25:31.0000000Z",
                                                     "itemId":  "031faf0da71af121647ff2d37294b07a",
                                                     "poster":  "http://127.0.0.1:8096/Items/031faf0da71af121647ff2d37294b07a/Images/Primary",
                                                     "description":  "A CIA operation to purchase classified Russian documents is blown by a rival agent, who then shows up in the sleepy seaside village where Bourne and Marie have been living. The pair run for their lives and Bourne, who promised retaliation should anyone from his former life attempt contact, is forced to once again take up his life as a trained assassin to survive.",
@@ -281,7 +281,7 @@
                                                 {
                                                     "title":  "BATMAN BEGINS",
                                                     "start":  "2026-12-29T20:25:31.0000000Z",
-                                                    "stop":  "2026-12-29T22:45:32.0000000Z",
+                                                    "stop":  "2026-12-29T22:45:52.0000000Z",
                                                     "itemId":  "40cf44019306b29674462340007b5e1a",
                                                     "poster":  "http://127.0.0.1:8096/Items/40cf44019306b29674462340007b5e1a/Images/Primary",
                                                     "description":  "Driven by tragedy, billionaire Bruce Wayne dedicates his life to uncovering and defeating the corruption that plagues his home, Gotham City.  Unable to work within the system, he instead creates a new identity, a symbol of fear for the criminal underworld - The Batman.",
@@ -581,18 +581,18 @@
                                "number":  7,
                                "name":  "FIRMELAB MIXTAPE",
                                "nowPlaying":  {
-                                                  "title":  "XocoBruja",
-                                                  "start":  "2026-12-29T06:39:25.0000000Z",
-                                                  "stop":  "2026-12-29T07:19:00.0000000Z",
-                                                  "itemId":  "6e690f4cd06924a9d194727a9eedc39e",
-                                                  "poster":  "http://127.0.0.1:8096/Items/6e690f4cd06924a9d194727a9eedc39e/Images/Primary",
+                                                  "title":  "FL MIXTAPE",
+                                                  "start":  "2026-12-29T07:00:00.0000000Z",
+                                                  "stop":  "2026-12-29T07:08:49.0000000Z",
+                                                  "itemId":  null,
+                                                  "poster":  null,
                                                   "description":  null,
-                                                  "year":  2026
+                                                  "year":  null
                                               },
                                "upNext":  {
                                               "title":  "Never 3Nding",
                                               "start":  "2026-12-29T07:04:09.0000000Z",
-                                              "stop":  "2026-12-29T07:22:31.0000000Z",
+                                              "stop":  "2026-12-29T07:06:21.0000000Z",
                                               "itemId":  "b0bd5e4d3bc1b6e8bf514feea3ca14b6",
                                               "poster":  "http://127.0.0.1:8096/Items/b0bd5e4d3bc1b6e8bf514feea3ca14b6/Images/Primary",
                                               "description":  null,
@@ -602,7 +602,7 @@
                                                 {
                                                     "title":  "Never 3Nding",
                                                     "start":  "2026-12-29T07:04:09.0000000Z",
-                                                    "stop":  "2026-12-29T07:22:31.0000000Z",
+                                                    "stop":  "2026-12-29T07:06:21.0000000Z",
                                                     "itemId":  "b0bd5e4d3bc1b6e8bf514feea3ca14b6",
                                                     "poster":  "http://127.0.0.1:8096/Items/b0bd5e4d3bc1b6e8bf514feea3ca14b6/Images/Primary",
                                                     "description":  null,
@@ -611,7 +611,7 @@
                                                 {
                                                     "title":  "Ninja Now",
                                                     "start":  "2026-12-29T07:06:21.0000000Z",
-                                                    "stop":  "2026-12-29T07:38:31.0000000Z",
+                                                    "stop":  "2026-12-29T07:07:03.0000000Z",
                                                     "itemId":  "f25fab92641c380c3ad5f0e4bd8f564f",
                                                     "poster":  "http://127.0.0.1:8096/Items/f25fab92641c380c3ad5f0e4bd8f564f/Images/Primary",
                                                     "description":  null,
@@ -620,7 +620,7 @@
                                                 {
                                                     "title":  "SSBI4649",
                                                     "start":  "2026-12-29T07:07:03.0000000Z",
-                                                    "stop":  "2026-12-29T07:31:33.0000000Z",
+                                                    "stop":  "2026-12-29T07:26:33.0000000Z",
                                                     "itemId":  null,
                                                     "poster":  null,
                                                     "description":  null,
@@ -638,7 +638,7 @@
                                                 {
                                                     "title":  "0Ld Sc00L",
                                                     "start":  "2026-12-29T07:09:20.0000000Z",
-                                                    "stop":  "2026-12-29T07:33:34.0000000Z",
+                                                    "stop":  "2026-12-29T07:18:41.0000000Z",
                                                     "itemId":  "1cfb20978adb7b78ed63d2c4e73b3499",
                                                     "poster":  "http://127.0.0.1:8096/Items/1cfb20978adb7b78ed63d2c4e73b3499/Images/Primary",
                                                     "description":  null,
@@ -647,7 +647,7 @@
                                                 {
                                                     "title":  "After H0uRs",
                                                     "start":  "2026-12-29T07:10:08.0000000Z",
-                                                    "stop":  "2026-12-29T07:51:36.0000000Z",
+                                                    "stop":  "2026-12-29T07:19:30.0000000Z",
                                                     "itemId":  "150bbae732cd647eeed3060cd67b032f",
                                                     "poster":  "http://127.0.0.1:8096/Items/150bbae732cd647eeed3060cd67b032f/Images/Primary",
                                                     "description":  null,
@@ -656,7 +656,7 @@
                                                 {
                                                     "title":  "Ass Kicker Bruce",
                                                     "start":  "2026-12-29T07:10:57.0000000Z",
-                                                    "stop":  "2026-12-29T08:05:04.0000000Z",
+                                                    "stop":  "2026-12-29T07:25:26.0000000Z",
                                                     "itemId":  "96ef399026bee200d406b0d57e3e2b4c",
                                                     "poster":  "http://127.0.0.1:8096/Items/96ef399026bee200d406b0d57e3e2b4c/Images/Primary",
                                                     "description":  null,
@@ -665,7 +665,7 @@
                                                 {
                                                     "title":  "Biggie Mobbing",
                                                     "start":  "2026-12-29T07:16:53.0000000Z",
-                                                    "stop":  "2026-12-29T07:17:34.0000000Z",
+                                                    "stop":  "2026-12-29T07:44:54.0000000Z",
                                                     "itemId":  "ea55dc3bb77329e31430bf9c8f091753",
                                                     "poster":  "http://127.0.0.1:8096/Items/ea55dc3bb77329e31430bf9c8f091753/Images/Primary",
                                                     "description":  null,
