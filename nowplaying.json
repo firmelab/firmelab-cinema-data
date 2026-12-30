@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-30T01:54:06.3592271Z",
+    "updated":  "2026-12-30T01:55:06.1664326Z",
     "channels":  {
                      "1":  {
                                "number":  1,
@@ -101,33 +101,24 @@
                                "number":  2,
                                "name":  "HELLA HORROR",
                                "nowPlaying":  {
-                                                  "title":  "Blade",
-                                                  "start":  "2026-12-29T23:54:10.0000000Z",
-                                                  "stop":  "2026-12-30T01:54:24.0000000Z",
-                                                  "itemId":  "b15fb14f946bc7e00478a81aa4943fdf",
-                                                  "poster":  "http://127.0.0.1:8096/Items/b15fb14f946bc7e00478a81aa4943fdf/Images/Primary",
-                                                  "description":  "The Daywalker known as \"Blade\" - a half-vampire, half-mortal man - becomes the protector of humanity against an underground army of vampires.",
-                                                  "year":  1998
+                                                  "title":  "Critters",
+                                                  "start":  "2026-12-30T01:54:24.0000000Z",
+                                                  "stop":  "2026-12-30T03:20:16.0000000Z",
+                                                  "itemId":  "54493e812aba3ee1edef65108ed95c05",
+                                                  "poster":  "http://127.0.0.1:8096/Items/54493e812aba3ee1edef65108ed95c05/Images/Primary",
+                                                  "description":  "Three bounty hunters from space fly back to the town of Grovers Bend, hoping to save local residents from a new batch of Critter eggs.",
+                                                  "year":  1988
                                               },
                                "upNext":  {
-                                              "title":  "Critters",
-                                              "start":  "2026-12-30T01:54:24.0000000Z",
-                                              "stop":  "2026-12-30T03:20:16.0000000Z",
-                                              "itemId":  "54493e812aba3ee1edef65108ed95c05",
-                                              "poster":  "http://127.0.0.1:8096/Items/54493e812aba3ee1edef65108ed95c05/Images/Primary",
-                                              "description":  "Three bounty hunters from space fly back to the town of Grovers Bend, hoping to save local residents from a new batch of Critter eggs.",
-                                              "year":  1988
+                                              "title":  "Blade Trinity",
+                                              "start":  "2026-12-30T03:20:16.0000000Z",
+                                              "stop":  "2026-12-30T05:13:08.0000000Z",
+                                              "itemId":  null,
+                                              "poster":  null,
+                                              "description":  null,
+                                              "year":  null
                                           },
                                "upcoming":  [
-                                                {
-                                                    "title":  "Critters",
-                                                    "start":  "2026-12-30T01:54:24.0000000Z",
-                                                    "stop":  "2026-12-30T03:20:16.0000000Z",
-                                                    "itemId":  "54493e812aba3ee1edef65108ed95c05",
-                                                    "poster":  "http://127.0.0.1:8096/Items/54493e812aba3ee1edef65108ed95c05/Images/Primary",
-                                                    "description":  "Three bounty hunters from space fly back to the town of Grovers Bend, hoping to save local residents from a new batch of Critter eggs.",
-                                                    "year":  1988
-                                                },
                                                 {
                                                     "title":  "Blade Trinity",
                                                     "start":  "2026-12-30T03:20:16.0000000Z",
@@ -190,6 +181,15 @@
                                                     "poster":  null,
                                                     "description":  null,
                                                     "year":  null
+                                                },
+                                                {
+                                                    "title":  "Critters 2",
+                                                    "start":  "2026-12-30T15:46:55.0000000Z",
+                                                    "stop":  "2026-12-30T17:12:40.0000000Z",
+                                                    "itemId":  "54493e812aba3ee1edef65108ed95c05",
+                                                    "poster":  "http://127.0.0.1:8096/Items/54493e812aba3ee1edef65108ed95c05/Images/Primary",
+                                                    "description":  "Three bounty hunters from space fly back to the town of Grovers Bend, hoping to save local residents from a new batch of Critter eggs.",
+                                                    "year":  1988
                                                 }
                                             ]
                            },
@@ -590,24 +590,15 @@
                                                   "year":  null
                                               },
                                "upNext":  {
-                                              "title":  "DnBaPCsht",
-                                              "start":  "2026-12-30T01:54:40.0000000Z",
-                                              "stop":  "2026-12-30T01:55:27.0000000Z",
-                                              "itemId":  "d2296bca99a831548bbada0bb3bac719",
-                                              "poster":  "http://127.0.0.1:8096/Items/d2296bca99a831548bbada0bb3bac719/Images/Primary",
+                                              "title":  "Duende",
+                                              "start":  "2026-12-30T01:55:38.0000000Z",
+                                              "stop":  "2026-12-30T01:56:47.0000000Z",
+                                              "itemId":  "80d6feb8f0c835e935a80db3275c5412",
+                                              "poster":  "http://127.0.0.1:8096/Items/80d6feb8f0c835e935a80db3275c5412/Images/Primary",
                                               "description":  null,
                                               "year":  null
                                           },
                                "upcoming":  [
-                                                {
-                                                    "title":  "DnBaPCsht",
-                                                    "start":  "2026-12-30T01:54:40.0000000Z",
-                                                    "stop":  "2026-12-30T01:55:27.0000000Z",
-                                                    "itemId":  "d2296bca99a831548bbada0bb3bac719",
-                                                    "poster":  "http://127.0.0.1:8096/Items/d2296bca99a831548bbada0bb3bac719/Images/Primary",
-                                                    "description":  null,
-                                                    "year":  null
-                                                },
                                                 {
                                                     "title":  "Duende",
                                                     "start":  "2026-12-30T01:55:38.0000000Z",
@@ -668,6 +659,15 @@
                                                     "stop":  "2026-12-30T02:30:57.0000000Z",
                                                     "itemId":  "1cfb20978adb7b78ed63d2c4e73b3499",
                                                     "poster":  "http://127.0.0.1:8096/Items/1cfb20978adb7b78ed63d2c4e73b3499/Images/Primary",
+                                                    "description":  null,
+                                                    "year":  null
+                                                },
+                                                {
+                                                    "title":  "After H0uRs",
+                                                    "start":  "2026-12-30T02:07:16.0000000Z",
+                                                    "stop":  "2026-12-30T02:08:05.0000000Z",
+                                                    "itemId":  "150bbae732cd647eeed3060cd67b032f",
+                                                    "poster":  "http://127.0.0.1:8096/Items/150bbae732cd647eeed3060cd67b032f/Images/Primary",
                                                     "description":  null,
                                                     "year":  null
                                                 }
