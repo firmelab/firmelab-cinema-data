@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-30T13:01:05.6113099Z",
+    "updated":  "2026-12-30T13:02:05.5870566Z",
     "channels":  {
                      "1":  {
                                "number":  1,
@@ -227,7 +227,7 @@
                                                 {
                                                     "title":  "ROBOCOP 3",
                                                     "start":  "2026-12-30T16:23:15.0000000Z",
-                                                    "stop":  "2026-12-30T18:08:26.0000000Z",
+                                                    "stop":  "2026-12-30T18:08:06.0000000Z",
                                                     "itemId":  "f702ea47ed0b775642c709d33df0fbb7",
                                                     "poster":  "http://127.0.0.1:8096/Items/f702ea47ed0b775642c709d33df0fbb7/Images/Primary",
                                                     "description":  "The mega corporation Omni Consumer Products is still bent on creating their pet project, Delta City, to replace the rotting city of Detroit. Unfortunately, the inhabitants of the area have no intention of abandoning their homes simply for desires of the company. To this end, OCP have decided to force them to leave by employing a ruthless mercenary army to attack and harass them. An underground resistance begins and in this fight, RoboCop must decide where his loyalties lie.",
@@ -236,7 +236,7 @@
                                                 {
                                                     "title":  "Bourne Identity",
                                                     "start":  "2026-12-30T18:08:06.0000000Z",
-                                                    "stop":  "2026-12-30T20:06:22.0000000Z",
+                                                    "stop":  "2026-12-30T20:06:42.0000000Z",
                                                     "itemId":  "ad22fba25f4ceaee407d76b5620443de",
                                                     "poster":  "http://127.0.0.1:8096/Items/ad22fba25f4ceaee407d76b5620443de/Images/Primary",
                                                     "description":  "Wounded to the brink of death and suffering from amnesia, Jason Bourne is rescued at sea by a fisherman. With nothing to go on but a Swiss bank account number, he starts to reconstruct his life, but finds that many people he encounters want him dead. However, Bourne realizes that he has the combat and mental skills of a world-class spy—but who does he work for?",
@@ -272,7 +272,7 @@
                                                 {
                                                     "title":  "Brightburn",
                                                     "start":  "2026-12-31T00:56:51.0000000Z",
-                                                    "stop":  "2026-12-31T02:27:41.0000000Z",
+                                                    "stop":  "2026-12-31T02:27:21.0000000Z",
                                                     "itemId":  "a562e465a7ff31b0113aee613a779bf2",
                                                     "poster":  "http://127.0.0.1:8096/Items/a562e465a7ff31b0113aee613a779bf2/Images/Primary",
                                                     "description":  "What if a child from another world crash-landed on Earth, but instead of becoming a hero to mankind, he proved to be something far more sinister?",
@@ -281,7 +281,7 @@
                                                 {
                                                     "title":  "John Wick",
                                                     "start":  "2026-12-31T02:27:21.0000000Z",
-                                                    "stop":  "2026-12-31T04:08:34.0000000Z",
+                                                    "stop":  "2026-12-31T04:08:54.0000000Z",
                                                     "itemId":  "84b70d75a3d957b57b02cf83796504a8",
                                                     "poster":  "http://127.0.0.1:8096/Items/84b70d75a3d957b57b02cf83796504a8/Images/Primary",
                                                     "description":  "Ex-hitman John Wick comes out of retirement to track down the gangsters that took everything from him.",
@@ -581,18 +581,18 @@
                                "number":  7,
                                "name":  "FIRMELAB MIXTAPE",
                                "nowPlaying":  {
-                                                  "title":  "BloodJoke",
-                                                  "start":  "2026-12-30T12:40:17.0000000Z",
-                                                  "stop":  "2026-12-30T13:19:05.0000000Z",
-                                                  "itemId":  "ab147d9166b415b8684bbdb5457ea0c3",
-                                                  "poster":  "http://127.0.0.1:8096/Items/ab147d9166b415b8684bbdb5457ea0c3/Images/Primary",
+                                                  "title":  "Ninja Now",
+                                                  "start":  "2026-12-30T12:59:31.0000000Z",
+                                                  "stop":  "2026-12-30T13:08:50.0000000Z",
+                                                  "itemId":  "f25fab92641c380c3ad5f0e4bd8f564f",
+                                                  "poster":  "http://127.0.0.1:8096/Items/f25fab92641c380c3ad5f0e4bd8f564f/Images/Primary",
                                                   "description":  null,
                                                   "year":  null
                                               },
                                "upNext":  {
                                               "title":  "0Ld Sc00L",
                                               "start":  "2026-12-30T13:02:30.0000000Z",
-                                              "stop":  "2026-12-30T13:19:28.0000000Z",
+                                              "stop":  "2026-12-30T13:03:18.0000000Z",
                                               "itemId":  "1cfb20978adb7b78ed63d2c4e73b3499",
                                               "poster":  "http://127.0.0.1:8096/Items/1cfb20978adb7b78ed63d2c4e73b3499/Images/Primary",
                                               "description":  null,
@@ -602,7 +602,7 @@
                                                 {
                                                     "title":  "0Ld Sc00L",
                                                     "start":  "2026-12-30T13:02:30.0000000Z",
-                                                    "stop":  "2026-12-30T13:19:28.0000000Z",
+                                                    "stop":  "2026-12-30T13:03:18.0000000Z",
                                                     "itemId":  "1cfb20978adb7b78ed63d2c4e73b3499",
                                                     "poster":  "http://127.0.0.1:8096/Items/1cfb20978adb7b78ed63d2c4e73b3499/Images/Primary",
                                                     "description":  null,
@@ -611,7 +611,7 @@
                                                 {
                                                     "title":  "After H0uRs",
                                                     "start":  "2026-12-30T13:03:18.0000000Z",
-                                                    "stop":  "2026-12-30T13:35:35.0000000Z",
+                                                    "stop":  "2026-12-30T13:22:47.0000000Z",
                                                     "itemId":  "150bbae732cd647eeed3060cd67b032f",
                                                     "poster":  "http://127.0.0.1:8096/Items/150bbae732cd647eeed3060cd67b032f/Images/Primary",
                                                     "description":  null,
@@ -620,7 +620,7 @@
                                                 {
                                                     "title":  "Ass Kicker Bruce",
                                                     "start":  "2026-12-30T13:04:07.0000000Z",
-                                                    "stop":  "2026-12-30T13:33:44.0000000Z",
+                                                    "stop":  "2026-12-30T13:10:03.0000000Z",
                                                     "itemId":  "96ef399026bee200d406b0d57e3e2b4c",
                                                     "poster":  "http://127.0.0.1:8096/Items/96ef399026bee200d406b0d57e3e2b4c/Images/Primary",
                                                     "description":  null,
@@ -629,7 +629,7 @@
                                                 {
                                                     "title":  "Biggie Mobbing",
                                                     "start":  "2026-12-30T13:10:03.0000000Z",
-                                                    "stop":  "2026-12-30T13:10:44.0000000Z",
+                                                    "stop":  "2026-12-30T13:19:17.0000000Z",
                                                     "itemId":  "ea55dc3bb77329e31430bf9c8f091753",
                                                     "poster":  "http://127.0.0.1:8096/Items/ea55dc3bb77329e31430bf9c8f091753/Images/Primary",
                                                     "description":  null,
@@ -638,7 +638,7 @@
                                                 {
                                                     "title":  "Chingadasos",
                                                     "start":  "2026-12-30T13:10:44.0000000Z",
-                                                    "stop":  "2026-12-30T13:34:56.0000000Z",
+                                                    "stop":  "2026-12-30T13:21:08.0000000Z",
                                                     "itemId":  "8988d98fd90679aab5aff5b786344b1c",
                                                     "poster":  "http://127.0.0.1:8096/Items/8988d98fd90679aab5aff5b786344b1c/Images/Primary",
                                                     "description":  null,
@@ -647,7 +647,7 @@
                                                 {
                                                     "title":  "Mr J-Carry",
                                                     "start":  "2026-12-30T13:12:35.0000000Z",
-                                                    "stop":  "2026-12-30T13:53:46.0000000Z",
+                                                    "stop":  "2026-12-30T13:22:04.0000000Z",
                                                     "itemId":  "56c94066e018711311e81d6a3f6cc139",
                                                     "poster":  "http://127.0.0.1:8096/Items/56c94066e018711311e81d6a3f6cc139/Images/Primary",
                                                     "description":  null,
@@ -656,7 +656,7 @@
                                                 {
                                                     "title":  "T2",
                                                     "start":  "2026-12-30T13:13:32.0000000Z",
-                                                    "stop":  "2026-12-30T14:02:15.0000000Z",
+                                                    "stop":  "2026-12-30T13:41:23.0000000Z",
                                                     "itemId":  "1315943017e226076a7899408d36dec5",
                                                     "poster":  "http://127.0.0.1:8096/Items/1315943017e226076a7899408d36dec5/Images/Primary",
                                                     "description":  null,
