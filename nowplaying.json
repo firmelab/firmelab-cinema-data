@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-31T17:57:06.1797173Z",
+    "updated":  "2026-12-31T17:58:06.0717629Z",
     "channels":  {
                      "1":  {
                                "number":  1,
@@ -101,33 +101,24 @@
                                "number":  2,
                                "name":  "HELLA HORROR",
                                "nowPlaying":  {
-                                                  "title":  "Dusk Till Dawn",
-                                                  "start":  "2026-12-31T16:09:23.0000000Z",
-                                                  "stop":  "2026-12-31T17:57:13.0000000Z",
-                                                  "itemId":  "648811d2182191a63ce32eb861ad9020",
-                                                  "poster":  "http://127.0.0.1:8096/Items/648811d2182191a63ce32eb861ad9020/Images/Primary",
-                                                  "description":  "After kidnapping a father and his two kids, the Gecko brothers head south to a seedy Mexican bar to hide out in safety, unaware of its notorious clientele.",
-                                                  "year":  1996
+                                                  "title":  "CANDYMAN",
+                                                  "start":  "2026-12-31T17:57:13.0000000Z",
+                                                  "stop":  "2026-12-31T19:36:10.0000000Z",
+                                                  "itemId":  "75bc45c9af5e154aea4dd68eb38e0354",
+                                                  "poster":  "http://127.0.0.1:8096/Items/75bc45c9af5e154aea4dd68eb38e0354/Images/Primary",
+                                                  "description":  "A Chicago artist\u0027s sanity starts to unravel, unleashing a terrifying wave of violence when he begins to explore the macabre history of the Candyman.",
+                                                  "year":  2021
                                               },
                                "upNext":  {
-                                              "title":  "CANDYMAN",
-                                              "start":  "2026-12-31T17:57:13.0000000Z",
-                                              "stop":  "2026-12-31T19:36:10.0000000Z",
-                                              "itemId":  "75bc45c9af5e154aea4dd68eb38e0354",
-                                              "poster":  "http://127.0.0.1:8096/Items/75bc45c9af5e154aea4dd68eb38e0354/Images/Primary",
-                                              "description":  "A Chicago artist\u0027s sanity starts to unravel, unleashing a terrifying wave of violence when he begins to explore the macabre history of the Candyman.",
-                                              "year":  2021
+                                              "title":  "Dawn of the Dead",
+                                              "start":  "2026-12-31T19:36:10.0000000Z",
+                                              "stop":  "2026-12-31T21:25:32.0000000Z",
+                                              "itemId":  "81128dc83639caeaf0dc4a9ce1d693c0",
+                                              "poster":  "http://127.0.0.1:8096/Items/81128dc83639caeaf0dc4a9ce1d693c0/Images/Primary",
+                                              "description":  "A group of survivors take refuge in a shopping mall after the world is taken over by aggressive, flesh-eating zombies.",
+                                              "year":  2004
                                           },
                                "upcoming":  [
-                                                {
-                                                    "title":  "CANDYMAN",
-                                                    "start":  "2026-12-31T17:57:13.0000000Z",
-                                                    "stop":  "2026-12-31T19:36:10.0000000Z",
-                                                    "itemId":  "75bc45c9af5e154aea4dd68eb38e0354",
-                                                    "poster":  "http://127.0.0.1:8096/Items/75bc45c9af5e154aea4dd68eb38e0354/Images/Primary",
-                                                    "description":  "A Chicago artist\u0027s sanity starts to unravel, unleashing a terrifying wave of violence when he begins to explore the macabre history of the Candyman.",
-                                                    "year":  2021
-                                                },
                                                 {
                                                     "title":  "Dawn of the Dead",
                                                     "start":  "2026-12-31T19:36:10.0000000Z",
@@ -186,6 +177,15 @@
                                                     "title":  "B1_t00",
                                                     "start":  "2027-01-01T05:51:26.0000000Z",
                                                     "stop":  "2027-01-01T07:55:29.0000000Z",
+                                                    "itemId":  null,
+                                                    "poster":  null,
+                                                    "description":  null,
+                                                    "year":  null
+                                                },
+                                                {
+                                                    "title":  "Blade Trinity",
+                                                    "start":  "2027-01-01T07:55:29.0000000Z",
+                                                    "stop":  "2027-01-01T09:48:21.0000000Z",
                                                     "itemId":  null,
                                                     "poster":  null,
                                                     "description":  null,
