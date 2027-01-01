@@ -1,37 +1,28 @@
 {
-    "updated":  "2027-01-01T01:58:05.6708821Z",
+    "updated":  "2027-01-01T01:59:05.5946331Z",
     "channels":  {
                      "1":  {
                                "number":  1,
                                "name":  "FIRMELAB CINEMA",
                                "nowPlaying":  {
-                                                  "title":  "BORDELLO OF BLOOD",
-                                                  "start":  "2027-01-01T00:32:07.0000000Z",
-                                                  "stop":  "2027-01-01T01:58:49.0000000Z",
-                                                  "itemId":  "b03986ae5fac22e258cf02b8c89bc7a4",
-                                                  "poster":  "http://127.0.0.1:8096/Items/b03986ae5fac22e258cf02b8c89bc7a4/Images/Primary",
-                                                  "description":  "Private eye Rafe Guttman is hired by repressed, born-again Katherine to find her missing bad-boy brother. The trail leads him to a whorehouse run by a thousand-year-old vampire and secretly backed by Katherine\u0027s boss, televangelist Jimmy Current.",
-                                                  "year":  1996
+                                                  "title":  "Nightmare on Elm Street 4 Dream Master",
+                                                  "start":  "2027-01-01T01:58:49.0000000Z",
+                                                  "stop":  "2027-01-01T03:32:20.0000000Z",
+                                                  "itemId":  null,
+                                                  "poster":  null,
+                                                  "description":  null,
+                                                  "year":  null
                                               },
                                "upNext":  {
-                                              "title":  "Nightmare on Elm Street 4 Dream Master",
-                                              "start":  "2027-01-01T01:58:49.0000000Z",
-                                              "stop":  "2027-01-01T03:32:20.0000000Z",
+                                              "title":  "A1_t00",
+                                              "start":  "2027-01-01T03:32:20.0000000Z",
+                                              "stop":  "2027-01-01T05:08:35.0000000Z",
                                               "itemId":  null,
                                               "poster":  null,
                                               "description":  null,
                                               "year":  null
                                           },
                                "upcoming":  [
-                                                {
-                                                    "title":  "Nightmare on Elm Street 4 Dream Master",
-                                                    "start":  "2027-01-01T01:58:49.0000000Z",
-                                                    "stop":  "2027-01-01T03:32:20.0000000Z",
-                                                    "itemId":  null,
-                                                    "poster":  null,
-                                                    "description":  null,
-                                                    "year":  null
-                                                },
                                                 {
                                                     "title":  "A1_t00",
                                                     "start":  "2027-01-01T03:32:20.0000000Z",
@@ -94,6 +85,15 @@
                                                     "poster":  "http://127.0.0.1:8096/Items/648811d2182191a63ce32eb861ad9020/Images/Primary",
                                                     "description":  "After kidnapping a father and his two kids, the Gecko brothers head south to a seedy Mexican bar to hide out in safety, unaware of its notorious clientele.",
                                                     "year":  1996
+                                                },
+                                                {
+                                                    "title":  "HEAVY METAL",
+                                                    "start":  "2027-01-01T16:51:38.0000000Z",
+                                                    "stop":  "2027-01-01T18:22:11.0000000Z",
+                                                    "itemId":  "cb02b8f1e8f5522fb0e6ae6875d2bd90",
+                                                    "poster":  "http://127.0.0.1:8096/Items/cb02b8f1e8f5522fb0e6ae6875d2bd90/Images/Primary",
+                                                    "description":  "The embodiment of ultimate evil, a glowing orb terrorizes a young girl with bizarre stories of dark fantasy, eroticism and horror.",
+                                                    "year":  1981
                                                 }
                                             ]
                            },
