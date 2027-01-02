@@ -1,5 +1,5 @@
 {
-    "updated":  "2027-01-02T06:43:10.0302980Z",
+    "updated":  "2027-01-02T06:44:17.4931221Z",
     "channels":  {
                      "1":  {
                                "number":  1,
@@ -581,13 +581,13 @@
                                "number":  7,
                                "name":  "FIRMELAB MIXTAPE",
                                "nowPlaying":  {
-                                                  "title":  "Oz",
-                                                  "start":  "2027-01-02T06:14:48.0000000Z",
-                                                  "stop":  "2027-01-02T06:44:06.0000000Z",
-                                                  "itemId":  "f332ba1673f9273e5349cd38b640cf51",
-                                                  "poster":  "http://127.0.0.1:8096/Items/f332ba1673f9273e5349cd38b640cf51/Images/Primary",
+                                                  "title":  "After H0uRs",
+                                                  "start":  "2027-01-02T06:39:30.0000000Z",
+                                                  "stop":  "2027-01-02T07:17:32.0000000Z",
+                                                  "itemId":  "150bbae732cd647eeed3060cd67b032f",
+                                                  "poster":  "http://127.0.0.1:8096/Items/150bbae732cd647eeed3060cd67b032f/Images/Primary",
                                                   "description":  null,
-                                                  "year":  2026
+                                                  "year":  null
                                               },
                                "upNext":  {
                                               "title":  "Biggie Mobbing",
