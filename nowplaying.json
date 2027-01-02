@@ -1,37 +1,28 @@
 {
-    "updated":  "2027-01-02T04:42:05.6615009Z",
+    "updated":  "2027-01-02T04:43:05.5457651Z",
     "channels":  {
                      "1":  {
                                "number":  1,
                                "name":  "FIRMELAB CINEMA",
                                "nowPlaying":  {
-                                                  "title":  "End of Days",
-                                                  "start":  "2027-01-02T02:39:41.0000000Z",
-                                                  "stop":  "2027-01-02T04:42:07.0000000Z",
-                                                  "itemId":  "6e5ccc599868e8e4908111e8e00356ea",
-                                                  "poster":  "http://127.0.0.1:8096/Items/6e5ccc599868e8e4908111e8e00356ea/Images/Primary",
-                                                  "description":  "Cynical bodyguard Jericho is hired by a man possessed by Satan, who is in search of his bride. When Jericho realizes what is happening, he must do everything he can to save the woman and the world.",
-                                                  "year":  1999
+                                                  "title":  "A1_t00",
+                                                  "start":  "2027-01-02T04:42:07.0000000Z",
+                                                  "stop":  "2027-01-02T06:48:36.0000000Z",
+                                                  "itemId":  null,
+                                                  "poster":  null,
+                                                  "description":  null,
+                                                  "year":  null
                                               },
                                "upNext":  {
-                                              "title":  "A1_t00",
-                                              "start":  "2027-01-02T04:42:07.0000000Z",
-                                              "stop":  "2027-01-02T06:48:36.0000000Z",
+                                              "title":  "A Nightmare on Elm Street 2 Freddy\u0027s Revenge",
+                                              "start":  "2027-01-02T06:48:36.0000000Z",
+                                              "stop":  "2027-01-02T08:14:21.0000000Z",
                                               "itemId":  null,
                                               "poster":  null,
                                               "description":  null,
                                               "year":  null
                                           },
                                "upcoming":  [
-                                                {
-                                                    "title":  "A1_t00",
-                                                    "start":  "2027-01-02T04:42:07.0000000Z",
-                                                    "stop":  "2027-01-02T06:48:36.0000000Z",
-                                                    "itemId":  null,
-                                                    "poster":  null,
-                                                    "description":  null,
-                                                    "year":  null
-                                                },
                                                 {
                                                     "title":  "A Nightmare on Elm Street 2 Freddy\u0027s Revenge",
                                                     "start":  "2027-01-02T06:48:36.0000000Z",
@@ -90,6 +81,15 @@
                                                     "title":  "BULLITT_SPECIAL_EDITION_DISC_1-B4_t00",
                                                     "start":  "2027-01-02T17:04:36.0000000Z",
                                                     "stop":  "2027-01-02T18:58:31.0000000Z",
+                                                    "itemId":  null,
+                                                    "poster":  null,
+                                                    "description":  null,
+                                                    "year":  null
+                                                },
+                                                {
+                                                    "title":  "Rambo First Blood",
+                                                    "start":  "2027-01-02T18:58:31.0000000Z",
+                                                    "stop":  "2027-01-02T20:31:52.0000000Z",
                                                     "itemId":  null,
                                                     "poster":  null,
                                                     "description":  null,
